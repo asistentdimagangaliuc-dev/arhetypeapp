@@ -1,0 +1,1173 @@
+{
+  "schema_version": "3.0",
+  "title": "Erskine 8 relational needs × brand archetypes × marketing niches — knowledge base",
+  "language": "ru (терминология en)",
+  "meta": {
+    "source_model_needs": "Erskine, Moursund & Trautmann (1999), Beyond Empathy — eight relational needs",
+    "source_model_archetypes": "Mark & Pearson (2001), The Hero and the Outlaw — 12 brand archetypes",
+    "validation": "RNSS (Žvelc et al. 2020): эмпирически 5 факторов, не 8 (см. erskine-8-needs-theory.md)",
+    "caveats": [
+      "Связка archetype→needs и перенос Эрскина на маркетинг — авторская интерпретация (рабочая гипотеза), не установленная наука.",
+      "Числовые показатели в источниках часто вендорские/вторичные без контролируемых исследований — не использовать как факт.",
+      "sample_ru — образцы tone of voice под матрицу, а не реальные цитаты брендов (кроме помеченных '(офиц.)')."
+    ],
+    "usage_for_agent": "needs[] — справочник; archetypes[] — профиль закрываемых потребностей и слепых зон; matrix[] — 64 записи niche×need_id с приёмом, примером и образцом. need_id/niche ссылаются на needs[]/niches[]."
+  },
+  "niches": [
+    {
+      "id": "sales",
+      "name_ru": "Продажи (Sales)"
+    },
+    {
+      "id": "communication",
+      "name_ru": "Коммуникация (Communication / messaging & copywriting)"
+    },
+    {
+      "id": "branding",
+      "name_ru": "Брендинг (Branding / brand identity)"
+    },
+    {
+      "id": "pr",
+      "name_ru": "PR и репутация (Public Relations)"
+    },
+    {
+      "id": "cx",
+      "name_ru": "Работа с клиентами / Customer Success (CX)"
+    },
+    {
+      "id": "marketing_strategy",
+      "name_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)"
+    },
+    {
+      "id": "smm",
+      "name_ru": "SMM / коммуникация в соцсетях"
+    },
+    {
+      "id": "creative",
+      "name_ru": "Креативный маркетинг (Creative / experiential marketing)"
+    }
+  ],
+  "needs": [
+    {
+      "id": "need.security",
+      "name_ru": "Безопасность",
+      "name_en": "Security",
+      "definition": "Защищённость физических и эмоциональных уязвимостей; можно быть собой без страха.",
+      "met_signal": "расслабленность, открытость, доверие",
+      "unmet_signal": "тревога, недоверие, закрытость",
+      "brand_lever": "консистентность, гарантии, прозрачность, предсказуемость"
+    },
+    {
+      "id": "need.validation",
+      "name_ru": "Валидация и значимость",
+      "name_en": "Validation / significance",
+      "definition": "Признание чувств, мыслей и опыта важными; я значим для другого.",
+      "met_signal": "рост самоценности, 'я важен'",
+      "unmet_signal": "ощущение невидимости, обесценивание",
+      "brand_lever": "признание клиента, персонализация, статусы, благодарность"
+    },
+    {
+      "id": "need.acceptance",
+      "name_ru": "Принятие надёжным другим",
+      "name_en": "Acceptance by a stable, dependable, protective other",
+      "definition": "Опора на сильного, последовательного, заботливого другого.",
+      "met_signal": "чувство опоры",
+      "unmet_signal": "покинутость, 'не на кого положиться'",
+      "brand_lever": "стабильный голос бренда, забота, безоценочный тон"
+    },
+    {
+      "id": "need.confirmation",
+      "name_ru": "Подтверждение опыта / взаимность",
+      "name_en": "Confirmation of personal experience / Mutuality",
+      "definition": "Кто-то разделяет и подтверждает твой опыт, 'прошёл через то же'.",
+      "met_signal": "'меня понимают', общность",
+      "unmet_signal": "изоляция, 'никто не понимает'",
+      "brand_lever": "язык 'мы такие же', UGC, истории клиентов, сообщество"
+    },
+    {
+      "id": "need.self_definition",
+      "name_ru": "Самоопределение",
+      "name_en": "Self-definition",
+      "definition": "Выражать свою идентичность и границы, быть принятым в уникальности.",
+      "met_signal": "свободное 'кто я' при сохранении связи",
+      "unmet_signal": "подавление себя или бунт за право быть собой",
+      "brand_lever": "идентичность через бренд, выбор, персонализация, манифесты"
+    },
+    {
+      "id": "need.impact",
+      "name_ru": "Влияние на другого",
+      "name_en": "Impact on the other",
+      "definition": "Ощущение, что ты реально воздействуешь на другого, тебя слышат.",
+      "met_signal": "'со мной считаются, я влияю'",
+      "unmet_signal": "бессилие, 'ничего не меняется'",
+      "brand_lever": "co-creation, голосования, 'вы просили — мы сделали', видимый changelog"
+    },
+    {
+      "id": "need.initiative",
+      "name_ru": "Инициатива со стороны другого",
+      "name_en": "The other taking initiative",
+      "definition": "Другой первым идёт на контакт, тянется к тебе.",
+      "met_signal": "'обо мне помнят'",
+      "unmet_signal": "'я всегда должен быть первым', усталость",
+      "brand_lever": "проактивный сервис, персональные касания, напоминания, первый шаг бренда"
+    },
+    {
+      "id": "need.expressing_love",
+      "name_ru": "Выражение любви / отдавать",
+      "name_en": "Expressing love",
+      "definition": "Потребность отдавать заботу и благодарность, и чтобы её приняли.",
+      "met_signal": "можно проявлять заботу, её берут",
+      "unmet_signal": "'моя забота не нужна'",
+      "brand_lever": "cause-маркетинг, реферальные и дарящие механики, со-участие в добре"
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "archetype.innocent",
+      "name_ru": "Простодушный",
+      "name_en": "Innocent",
+      "family": "independence",
+      "core_desire": "безопасность и счастье",
+      "primary_needs": [
+        "need.security",
+        "need.acceptance"
+      ],
+      "secondary_needs": [
+        "need.confirmation"
+      ],
+      "blind_spots": [
+        "need.impact",
+        "need.self_definition"
+      ],
+      "tone": "тёплый, простой, оптимистичный, честный",
+      "triggers": [
+        "простота",
+        "чистота",
+        "ностальгия",
+        "доверие"
+      ],
+      "marketing_levers": [
+        "ясные гарантии",
+        "прозрачность",
+        "мягкий позитив"
+      ],
+      "avoid": [
+        "цинизм",
+        "сложность",
+        "давление"
+      ],
+      "brand_examples": [
+        "Coca-Cola",
+        "Dove",
+        "Innocent Drinks"
+      ]
+    },
+    {
+      "id": "archetype.everyman",
+      "name_ru": "Свой парень",
+      "name_en": "Everyman",
+      "family": "belonging",
+      "core_desire": "принадлежать, быть ОК как есть",
+      "primary_needs": [
+        "need.acceptance",
+        "need.confirmation"
+      ],
+      "secondary_needs": [
+        "need.security"
+      ],
+      "blind_spots": [
+        "need.self_definition",
+        "need.impact"
+      ],
+      "tone": "дружелюбный, приземлённый, без пафоса",
+      "triggers": [
+        "принадлежность",
+        "'такой же как ты'",
+        "здравый смысл"
+      ],
+      "marketing_levers": [
+        "UGC",
+        "реальные истории",
+        "доступность"
+      ],
+      "avoid": [
+        "элитарность",
+        "снобизм"
+      ],
+      "brand_examples": [
+        "IKEA",
+        "Levi's",
+        "Budweiser"
+      ]
+    },
+    {
+      "id": "archetype.caregiver",
+      "name_ru": "Заботливый",
+      "name_en": "Caregiver",
+      "family": "stability",
+      "core_desire": "служить и защищать",
+      "primary_needs": [
+        "need.security",
+        "need.acceptance"
+      ],
+      "secondary_needs": [
+        "need.initiative"
+      ],
+      "blind_spots": [
+        "need.self_definition",
+        "need.impact"
+      ],
+      "tone": "заботливый, надёжный, тёплый",
+      "triggers": [
+        "защита",
+        "поддержка",
+        "'мы позаботимся'"
+      ],
+      "marketing_levers": [
+        "проактивная поддержка",
+        "гарантии",
+        "забота после продажи"
+      ],
+      "avoid": [
+        "вина",
+        "давление",
+        "холодность"
+      ],
+      "brand_examples": [
+        "Volvo",
+        "Johnson's",
+        "WWF"
+      ]
+    },
+    {
+      "id": "archetype.ruler",
+      "name_ru": "Правитель",
+      "name_en": "Ruler",
+      "family": "stability",
+      "core_desire": "контроль, порядок, статус",
+      "primary_needs": [
+        "need.security",
+        "need.validation"
+      ],
+      "secondary_needs": [
+        "need.self_definition"
+      ],
+      "blind_spots": [
+        "need.confirmation",
+        "need.expressing_love"
+      ],
+      "tone": "авторитетный, премиальный, уверенный",
+      "triggers": [
+        "статус",
+        "эксклюзивность",
+        "лидерство",
+        "качество"
+      ],
+      "marketing_levers": [
+        "премиальность",
+        "символы статуса",
+        "гарантия лидерства"
+      ],
+      "avoid": [
+        "дешевизна",
+        "хаос",
+        "фамильярность"
+      ],
+      "brand_examples": [
+        "Rolex",
+        "Mercedes-Benz",
+        "American Express"
+      ]
+    },
+    {
+      "id": "archetype.hero",
+      "name_ru": "Герой",
+      "name_en": "Hero",
+      "family": "mastery",
+      "core_desire": "мастерство, доказать силу",
+      "primary_needs": [
+        "need.impact",
+        "need.validation"
+      ],
+      "secondary_needs": [
+        "need.self_definition"
+      ],
+      "blind_spots": [
+        "need.security",
+        "need.expressing_love"
+      ],
+      "tone": "энергичный, мотивирующий, прямой",
+      "triggers": [
+        "вызов",
+        "победа",
+        "преодоление",
+        "'ты можешь'"
+      ],
+      "marketing_levers": [
+        "достижения",
+        "трекинг прогресса",
+        "истории побед"
+      ],
+      "avoid": [
+        "давление/стыд",
+        "обесценивание слабых"
+      ],
+      "brand_examples": [
+        "Nike",
+        "Adidas",
+        "Duracell"
+      ]
+    },
+    {
+      "id": "archetype.magician",
+      "name_ru": "Маг",
+      "name_en": "Magician",
+      "family": "mastery",
+      "core_desire": "трансформация",
+      "primary_needs": [
+        "need.impact",
+        "need.validation"
+      ],
+      "secondary_needs": [
+        "need.confirmation"
+      ],
+      "blind_spots": [
+        "need.security",
+        "need.acceptance"
+      ],
+      "tone": "вдохновляющий, визионерский, немного таинственный",
+      "triggers": [
+        "преображение",
+        "'магия', 'момент wow'",
+        "возможность"
+      ],
+      "marketing_levers": [
+        "до/после",
+        "обещание трансформации",
+        "эксклюзивное знание"
+      ],
+      "avoid": [
+        "пустые обещания",
+        "переобещание"
+      ],
+      "brand_examples": [
+        "Disney",
+        "Apple",
+        "Tesla"
+      ]
+    },
+    {
+      "id": "archetype.outlaw",
+      "name_ru": "Бунтарь",
+      "name_en": "Outlaw",
+      "family": "mastery",
+      "core_desire": "освобождение, сломать правила",
+      "primary_needs": [
+        "need.self_definition",
+        "need.impact"
+      ],
+      "secondary_needs": [
+        "need.confirmation"
+      ],
+      "blind_spots": [
+        "need.security",
+        "need.acceptance"
+      ],
+      "tone": "дерзкий, провокационный, честный до резкости",
+      "triggers": [
+        "бунт",
+        "свобода",
+        "против системы",
+        "'мы другие'"
+      ],
+      "marketing_levers": [
+        "манифест",
+        "антимейнстрим",
+        "сообщество 'своих'"
+      ],
+      "avoid": [
+        "конформизм",
+        "фальшь"
+      ],
+      "brand_examples": [
+        "Harley-Davidson",
+        "Diesel",
+        "Liquid Death"
+      ]
+    },
+    {
+      "id": "archetype.creator",
+      "name_ru": "Творец",
+      "name_en": "Creator",
+      "family": "stability",
+      "core_desire": "самовыражение, создать ценное",
+      "primary_needs": [
+        "need.self_definition",
+        "need.impact"
+      ],
+      "secondary_needs": [
+        "need.validation"
+      ],
+      "blind_spots": [
+        "need.security",
+        "need.initiative"
+      ],
+      "tone": "вдохновляющий, эстетичный, оригинальный",
+      "triggers": [
+        "творчество",
+        "'создай своё'",
+        "мастерство",
+        "оригинальность"
+      ],
+      "marketing_levers": [
+        "инструменты творчества",
+        "кастомизация",
+        "co-creation"
+      ],
+      "avoid": [
+        "шаблонность",
+        "посредственность"
+      ],
+      "brand_examples": [
+        "Apple",
+        "Lego",
+        "Adobe"
+      ]
+    },
+    {
+      "id": "archetype.explorer",
+      "name_ru": "Искатель",
+      "name_en": "Explorer",
+      "family": "independence",
+      "core_desire": "свобода, аутентичность",
+      "primary_needs": [
+        "need.self_definition"
+      ],
+      "secondary_needs": [
+        "need.validation"
+      ],
+      "blind_spots": [
+        "need.security",
+        "need.initiative"
+      ],
+      "tone": "свободный, аутентичный, зовущий в путь",
+      "triggers": [
+        "свобода",
+        "открытие",
+        "'найди себя'",
+        "приключение"
+      ],
+      "marketing_levers": [
+        "новый опыт",
+        "персонализация пути",
+        "аутентичность"
+      ],
+      "avoid": [
+        "ограничения",
+        "конформизм",
+        "рутина"
+      ],
+      "brand_examples": [
+        "Jeep",
+        "Patagonia",
+        "The North Face"
+      ]
+    },
+    {
+      "id": "archetype.sage",
+      "name_ru": "Мудрец",
+      "name_en": "Sage",
+      "family": "independence",
+      "core_desire": "понимание, истина",
+      "primary_needs": [
+        "need.confirmation",
+        "need.validation"
+      ],
+      "secondary_needs": [
+        "need.security"
+      ],
+      "blind_spots": [
+        "need.impact",
+        "need.expressing_love"
+      ],
+      "tone": "экспертный, спокойный, уважающий интеллект",
+      "triggers": [
+        "знание",
+        "истина",
+        "осмысление",
+        "доверие к эксперту"
+      ],
+      "marketing_levers": [
+        "образовательный контент",
+        "данные",
+        "честная экспертиза"
+      ],
+      "avoid": [
+        "манипуляции",
+        "упрощённый хайп"
+      ],
+      "brand_examples": [
+        "Google",
+        "BBC",
+        "McKinsey"
+      ]
+    },
+    {
+      "id": "archetype.lover",
+      "name_ru": "Любовник",
+      "name_en": "Lover",
+      "family": "belonging",
+      "core_desire": "близость, страсть, красота",
+      "primary_needs": [
+        "need.validation",
+        "need.expressing_love"
+      ],
+      "secondary_needs": [
+        "need.confirmation"
+      ],
+      "blind_spots": [
+        "need.security",
+        "need.self_definition"
+      ],
+      "tone": "чувственный, тёплый, эстетичный, интимный",
+      "triggers": [
+        "желанность",
+        "красота",
+        "близость",
+        "'ты особенный'"
+      ],
+      "marketing_levers": [
+        "эстетика",
+        "персональное внимание",
+        "эмоция близости"
+      ],
+      "avoid": [
+        "холодность",
+        "обезличенность"
+      ],
+      "brand_examples": [
+        "Chanel",
+        "Victoria's Secret",
+        "Magnum"
+      ]
+    },
+    {
+      "id": "archetype.jester",
+      "name_ru": "Шут",
+      "name_en": "Jester",
+      "family": "belonging",
+      "core_desire": "радость момента",
+      "primary_needs": [
+        "need.confirmation",
+        "need.acceptance"
+      ],
+      "secondary_needs": [
+        "need.validation"
+      ],
+      "blind_spots": [
+        "need.security",
+        "need.self_definition"
+      ],
+      "tone": "лёгкий, игривый, самоироничный",
+      "triggers": [
+        "юмор",
+        "совместный смех",
+        "'мы такие же'",
+        "лёгкость"
+      ],
+      "marketing_levers": [
+        "мемы",
+        "совместный юмор",
+        "вовлекающий контент"
+      ],
+      "avoid": [
+        "занудство",
+        "высокомерие",
+        "неуместность в кризисе"
+      ],
+      "brand_examples": [
+        "Old Spice",
+        "Aviasales",
+        "M&M's"
+      ]
+    }
+  ],
+  "matrix": [
+    {
+      "niche": "sales",
+      "niche_ru": "Продажи (Sales)",
+      "need_id": "need.security",
+      "need_ru": "Безопасность",
+      "tactic": "Риск-реверс (гарантия, тест, оплата за результат)",
+      "real_example": "Zappos (365 дней возврата)",
+      "sample_ru": "«Вы ничем не рискуете: 30 дней на тест, не подойдёт — вернём всё.»"
+    },
+    {
+      "niche": "sales",
+      "niche_ru": "Продажи (Sales)",
+      "need_id": "need.validation",
+      "need_ru": "Валидация",
+      "tactic": "Валидирующий discovery, активное слушание",
+      "real_example": "SPIN Selling / Salesforce",
+      "sample_ru": "«Правильно понял: сверка съедает часы? Это серьёзно — расскажите подробнее.»"
+    },
+    {
+      "niche": "sales",
+      "niche_ru": "Продажи (Sales)",
+      "need_id": "need.acceptance",
+      "need_ru": "Принятие",
+      "tactic": "Экспертная позиция + пост-продажная защита",
+      "real_example": "Ritz-Carlton ($2000), Challenger",
+      "sample_ru": "«Беру на себя. Персональный менеджер, SLA 4 часа, разруливаю лично я.»"
+    },
+    {
+      "niche": "sales",
+      "niche_ru": "Продажи (Sales)",
+      "need_id": "need.confirmation",
+      "need_ru": "Подтверждение опыта",
+      "tactic": "Social proof из сегмента клиента",
+      "real_example": "Cialdini / Social Proof, Challenger",
+      "sample_ru": "«Та же история была у [похожая компания]. Соединить вас с ними?»"
+    },
+    {
+      "niche": "sales",
+      "niche_ru": "Продажи (Sales)",
+      "need_id": "need.self_definition",
+      "need_ru": "Самоопределение",
+      "tactic": "Negative reverse selling, право на «нет»",
+      "real_example": "Sandler Selling System",
+      "sample_ru": "«Я не уговариваю. Возможно, вам не нужно — это ок. Решение за вами.»"
+    },
+    {
+      "niche": "sales",
+      "niche_ru": "Продажи (Sales)",
+      "need_id": "need.impact",
+      "need_ru": "Влияние",
+      "tactic": "Петля обратной связи, кастомизация оффера",
+      "real_example": "My Starbucks Idea",
+      "sample_ru": "«Вы просили экспорт в 1С — уже добавили. Что ещё поправить?»"
+    },
+    {
+      "niche": "sales",
+      "niche_ru": "Продажи (Sales)",
+      "need_id": "need.initiative",
+      "need_ru": "Инициатива",
+      "tactic": "Проактивный фоллоу-ап по health-сигналам",
+      "real_example": "Проактивный Customer Success",
+      "sample_ru": "«Проверяю, как первый месяц. Вижу, отчёты не подключены — настрою сам.»"
+    },
+    {
+      "niche": "sales",
+      "niche_ru": "Продажи (Sales)",
+      "need_id": "need.expressing_love",
+      "need_ru": "Выражение любви",
+      "tactic": "Бескорыстный сюрприз, reciprocity",
+      "real_example": "Chewy (портреты питомцев)",
+      "sample_ru": "«Непростая неделя — это подарок от команды. Без условий.»"
+    },
+    {
+      "niche": "communication",
+      "niche_ru": "Коммуникация (Communication / messaging & copywriting)",
+      "need_id": "need.security",
+      "need_ru": "Безопасность",
+      "tactic": "Смена тона под эмоцию, отказ от guilt-паттернов",
+      "real_example": "Mailchimp, Basecamp/37signals",
+      "sample_ru": "«Мы не списываем деньги внезапно. Передумаете — отмена в один клик.»"
+    },
+    {
+      "niche": "communication",
+      "niche_ru": "Коммуникация (Communication / messaging & copywriting)",
+      "need_id": "need.validation",
+      "need_ru": "Валидация",
+      "tactic": "Validation language, mirroring, NVC",
+      "real_example": "Customer-support practice, Mailchimp",
+      "sample_ru": "«Понимаем, это злит. Вы правы, что написали — сейчас разберёмся.»"
+    },
+    {
+      "niche": "communication",
+      "niche_ru": "Коммуникация (Communication / messaging & copywriting)",
+      "need_id": "need.acceptance",
+      "need_ru": "Принятие",
+      "tactic": "Gentle reframe провала, warm тон",
+      "real_example": "Duolingo («не совсем, попробуй ещё»)",
+      "sample_ru": "«Ошибиться нормально. Почти получилось! Давай ещё раз — я рядом.»"
+    },
+    {
+      "niche": "communication",
+      "niche_ru": "Коммуникация (Communication / messaging & copywriting)",
+      "need_id": "need.confirmation",
+      "need_ru": "Подтверждение опыта",
+      "tactic": "Self-disclosure, тон равного",
+      "real_example": "Mailchimp, Oatly",
+      "sample_ru": "«Мы сами вели бизнес и помним, каково в два ночи сводить отчёт.»"
+    },
+    {
+      "niche": "communication",
+      "niche_ru": "Коммуникация (Communication / messaging & copywriting)",
+      "need_id": "need.self_definition",
+      "need_ru": "Самоопределение",
+      "tactic": "Distinctive POV, поляризация",
+      "real_example": "Oatly, 37signals",
+      "sample_ru": "«Да, у нас меньше функций. Намеренно. Простой инструмент лучше сложного.»"
+    },
+    {
+      "niche": "communication",
+      "niche_ru": "Коммуникация (Communication / messaging & copywriting)",
+      "need_id": "need.impact",
+      "need_ru": "Влияние",
+      "tactic": "Closing the feedback loop",
+      "real_example": "Basecamp/37signals",
+      "sample_ru": "«Вы просили тёмную тему — сделали. Без вашего письма не заметили бы.»"
+    },
+    {
+      "niche": "communication",
+      "niche_ru": "Коммуникация (Communication / messaging & copywriting)",
+      "need_id": "need.initiative",
+      "need_ru": "Инициатива",
+      "tactic": "Proactive first-move messaging",
+      "real_example": "Duolingo (Duo инициирует)",
+      "sample_ru": "«Заметили, вы давно не заходили. Всё в порядке? Скучаем 🦉»"
+    },
+    {
+      "niche": "communication",
+      "niche_ru": "Коммуникация (Communication / messaging & copywriting)",
+      "need_id": "need.expressing_love",
+      "need_ru": "Выражение любви",
+      "tactic": "Celebration, genuine gratitude",
+      "real_example": "Mailchimp, Duolingo",
+      "sample_ru": "«Спасибо, что вы с нами третий год. Вот месяц в подарок, просто так.»"
+    },
+    {
+      "niche": "branding",
+      "niche_ru": "Брендинг (Branding / brand identity)",
+      "need_id": "need.security",
+      "need_ru": "Безопасность",
+      "tactic": "Consistency + brand promise защиты",
+      "real_example": "Volvo (For Life)",
+      "sample_ru": "«Volvo. Ради жизни»; открытые краш-тесты (иллюстр.)"
+    },
+    {
+      "niche": "branding",
+      "niche_ru": "Брендинг (Branding / brand identity)",
+      "need_id": "need.validation",
+      "need_ru": "Валидация",
+      "tactic": "Brand promise самоценности",
+      "real_example": "L'Oréal Paris",
+      "sample_ru": "«Ведь ты этого достойна» (офиц.)"
+    },
+    {
+      "niche": "branding",
+      "niche_ru": "Брендинг (Branding / brand identity)",
+      "need_id": "need.acceptance",
+      "need_ru": "Принятие",
+      "tactic": "Purpose безусловного принятия, без ретуши",
+      "real_example": "Dove",
+      "sample_ru": "«Ты прекраснее, чем думаешь» (офиц. линия)"
+    },
+    {
+      "niche": "branding",
+      "niche_ru": "Брендинг (Branding / brand identity)",
+      "need_id": "need.confirmation",
+      "need_ru": "Подтверждение опыта",
+      "tactic": "Community/belonging, ритуалы",
+      "real_example": "Harley-Davidson (H.O.G.)",
+      "sample_ru": "«Мы — одна семья на дороге» (иллюстр.)"
+    },
+    {
+      "niche": "branding",
+      "niche_ru": "Брендинг (Branding / brand identity)",
+      "need_id": "need.self_definition",
+      "need_ru": "Самоопределение",
+      "tactic": "Identity signaling, visual identity",
+      "real_example": "Apple / Nike",
+      "sample_ru": "«Думай иначе» / «Просто сделай это» (офиц.)"
+    },
+    {
+      "niche": "branding",
+      "niche_ru": "Брендинг (Branding / brand identity)",
+      "need_id": "need.impact",
+      "need_ru": "Влияние",
+      "tactic": "Co-creation, голосование, роялти",
+      "real_example": "LEGO Ideas (1% авторам)",
+      "sample_ru": "«Твоя идея станет набором LEGO» (иллюстр.)"
+    },
+    {
+      "niche": "branding",
+      "niche_ru": "Брендинг (Branding / brand identity)",
+      "need_id": "need.initiative",
+      "need_ru": "Инициатива",
+      "tactic": "Проактивная персонализация-сюрприз",
+      "real_example": "Spotify Wrapped",
+      "sample_ru": "«Твой год в Spotify готов» (иллюстр.)"
+    },
+    {
+      "niche": "branding",
+      "niche_ru": "Брендинг (Branding / brand identity)",
+      "need_id": "need.expressing_love",
+      "need_ru": "Выражение любви",
+      "tactic": "Cause-branding, buy-one-give-one",
+      "real_example": "TOMS / Patagonia",
+      "sample_ru": "«Покупаешь пару — даришь пару» (иллюстр.)"
+    },
+    {
+      "niche": "pr",
+      "niche_ru": "PR и репутация (Public Relations)",
+      "need_id": "need.security",
+      "need_ru": "Безопасность",
+      "tactic": "«Rebuild» (SCCT): отзыв + corrective action",
+      "real_example": "J&J Tylenol (1982)",
+      "sample_ru": "«Ваша безопасность — приоритет. Немедленно отзываем всю партию.»"
+    },
+    {
+      "niche": "pr",
+      "niche_ru": "PR и репутация (Public Relations)",
+      "need_id": "need.validation",
+      "need_ru": "Валидация",
+      "tactic": "Признание эмоций до оправданий",
+      "real_example": "Dove «Real Beauty» (2004)",
+      "sample_ru": "«Мы слышим вас. Ваши чувства важнее наших оправданий.»"
+    },
+    {
+      "niche": "pr",
+      "niche_ru": "PR и репутация (Public Relations)",
+      "need_id": "need.acceptance",
+      "need_ru": "Принятие",
+      "tactic": "Инклюзия, тренинг, принятие вины",
+      "real_example": "Starbucks, Филадельфия (2018)",
+      "sample_ru": "«Это недопустимо. У нас рады каждому. Меняем правила.»"
+    },
+    {
+      "niche": "pr",
+      "niche_ru": "PR и репутация (Public Relations)",
+      "need_id": "need.confirmation",
+      "need_ru": "Подтверждение опыта",
+      "tactic": "Искреннее извинение, самоирония",
+      "real_example": "KFC «FCK» (2018)",
+      "sample_ru": "«Честно, мы облажались, и это неловко. Понимаем ваше раздражение.»"
+    },
+    {
+      "niche": "pr",
+      "niche_ru": "PR и репутация (Public Relations)",
+      "need_id": "need.self_definition",
+      "need_ru": "Самоопределение",
+      "tactic": "Адвокация вопреки выгоде",
+      "real_example": "Patagonia «Don't Buy This Jacket»",
+      "sample_ru": "«Говорим прямо, даже если это не продаёт. Это наша позиция.»"
+    },
+    {
+      "niche": "pr",
+      "niche_ru": "PR и репутация (Public Relations)",
+      "need_id": "need.impact",
+      "need_ru": "Влияние",
+      "tactic": "Публичный разворот под давлением",
+      "real_example": "Gap, разворот логотипа (2010)",
+      "sample_ru": "«Вы высказались — мы услышали. Возвращаем прежнее решение.»"
+    },
+    {
+      "niche": "pr",
+      "niche_ru": "PR и репутация (Public Relations)",
+      "need_id": "need.initiative",
+      "need_ru": "Инициатива",
+      "tactic": "Stealing thunder, проактивная прозрачность",
+      "real_example": "Domino's «Pizza Turnaround»",
+      "sample_ru": "«Не дожидаясь вопросов: здесь мы были плохи. Уже всё переделали.»"
+    },
+    {
+      "niche": "pr",
+      "niche_ru": "PR и репутация (Public Relations)",
+      "need_id": "need.expressing_love",
+      "need_ru": "Выражение любви",
+      "tactic": "CSR как структурная отдача",
+      "real_example": "Patagonia (траст, 2022)",
+      "sample_ru": "«Отдаём, потому что иначе не можем: прибыль — туда, где нужнее.»"
+    },
+    {
+      "niche": "cx",
+      "niche_ru": "Работа с клиентами / Customer Success (CX)",
+      "need_id": "need.security",
+      "need_ru": "Безопасность",
+      "tactic": "Прозрачные политики, низкий CES",
+      "real_example": "Zappos (365 дней)",
+      "sample_ru": "«Не подойдёт — вернём за 365 дней без вопросов, доставку на нас.»"
+    },
+    {
+      "niche": "cx",
+      "niche_ru": "Работа с клиентами / Customer Success (CX)",
+      "need_id": "need.validation",
+      "need_ru": "Валидация",
+      "tactic": "Эмпатия-первой в скриптах",
+      "real_example": "Ritz-Carlton ($2000)",
+      "sample_ru": "«Понимаю, почему вы злитесь — вы правы. Решу лично сегодня.»"
+    },
+    {
+      "niche": "cx",
+      "niche_ru": "Работа с клиентами / Customer Success (CX)",
+      "need_id": "need.acceptance",
+      "need_ru": "Принятие",
+      "tactic": "Отказ от AHT, named agent",
+      "real_example": "Zappos (звонок 10 ч 43 мин)",
+      "sample_ru": "«Пишите сколько нужно — \"глупых\" вопросов не бывает.»"
+    },
+    {
+      "niche": "cx",
+      "niche_ru": "Работа с клиентами / Customer Success (CX)",
+      "need_id": "need.confirmation",
+      "need_ru": "Подтверждение опыта",
+      "tactic": "Feedback-борды со счётчиками голосов",
+      "real_example": "Canny/Featurebase",
+      "sample_ru": "«Вы не одни — за это проголосовали ещё 340 человек.»"
+    },
+    {
+      "niche": "cx",
+      "niche_ru": "Работа с клиентами / Customer Success (CX)",
+      "need_id": "need.self_definition",
+      "need_ru": "Самоопределение",
+      "tactic": "Preference center, персонализация",
+      "real_example": "Spotify Wrapped, Sephora",
+      "sample_ru": "«Собрали ваш год — это про вас. Подстроим всё под ваш стиль.»"
+    },
+    {
+      "niche": "cx",
+      "niche_ru": "Работа с клиентами / Customer Success (CX)",
+      "need_id": "need.impact",
+      "need_ru": "Влияние",
+      "tactic": "Closed loop, уведомление автору",
+      "real_example": "LaunchNotes/Canny",
+      "sample_ru": "«Вы просили экспорт в Excel — выпустили именно поэтому.»"
+    },
+    {
+      "niche": "cx",
+      "niche_ru": "Работа с клиентами / Customer Success (CX)",
+      "need_id": "need.initiative",
+      "need_ru": "Инициатива",
+      "tactic": "Проактивные возвраты без запроса",
+      "real_example": "Amazon (возвраты, 2012)",
+      "sample_ru": "«Сами заметили, что видео подтормаживало. Уже вернули оплату.»"
+    },
+    {
+      "niche": "cx",
+      "niche_ru": "Работа с клиентами / Customer Success (CX)",
+      "need_id": "need.expressing_love",
+      "need_ru": "Выражение любви",
+      "tactic": "Surprise & delight, жесты в вехах",
+      "real_example": "Chewy, Ritz-Carlton",
+      "sample_ru": "«Жаль, что [питомца] нет. Возврат оформили — и знак памяти.»"
+    },
+    {
+      "niche": "marketing_strategy",
+      "niche_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)",
+      "need_id": "need.security",
+      "need_ru": "Безопасность",
+      "tactic": "«Спокойствие»; «не допусти катастрофы»; Caregiver+Ruler",
+      "real_example": "Volvo, Allstate",
+      "sample_ru": "«Автомобиль, спроектированный, чтобы вы вернулись домой.»"
+    },
+    {
+      "niche": "marketing_strategy",
+      "niche_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)",
+      "need_id": "need.validation",
+      "need_ru": "Валидация",
+      "tactic": "Бренд-зеркало ценности; Ruler+Lover",
+      "real_example": "L'Oréal «Worth It»",
+      "sample_ru": "«Твоя ценность не на обсуждении. Потому что ты этого достойна.»"
+    },
+    {
+      "niche": "marketing_strategy",
+      "niche_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)",
+      "need_id": "need.acceptance",
+      "need_ru": "Принятие",
+      "tactic": "Переопределение нормы; Caregiver+Everyman",
+      "real_example": "Dove «Real Beauty»",
+      "sample_ru": "«Красота — это ты, без ретуши. Мы принимаем.»"
+    },
+    {
+      "niche": "marketing_strategy",
+      "niche_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)",
+      "need_id": "need.confirmation",
+      "need_ru": "Подтверждение опыта",
+      "tactic": "Связующее звено; Everyman+Lover",
+      "real_example": "Coca-Cola «Share a Coke»",
+      "sample_ru": "«Назови бутылку именем близкого — радость существует, когда ею делятся.»"
+    },
+    {
+      "niche": "marketing_strategy",
+      "niche_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)",
+      "need_id": "need.self_definition",
+      "need_ru": "Самоопределение",
+      "tactic": "Декларация идентичности; Creator/Outlaw",
+      "real_example": "Apple «Think Different»",
+      "sample_ru": "«Способ заявить, кто ты. Думай иначе — и пусть это видно.»"
+    },
+    {
+      "niche": "marketing_strategy",
+      "niche_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)",
+      "need_id": "need.impact",
+      "need_ru": "Влияние",
+      "tactic": "Усилитель воли; Hero+Magician",
+      "real_example": "Nike «Just Do It»",
+      "sample_ru": "«Твой предел — это начало. Просто сделай это.»"
+    },
+    {
+      "niche": "marketing_strategy",
+      "niche_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)",
+      "need_id": "need.initiative",
+      "need_ru": "Инициатива",
+      "tactic": "Бренд делает первый шаг; Lover+Caregiver",
+      "real_example": "Coca-Cola «Share a Coke»",
+      "sample_ru": "«Мы приходим раньше, чем ты успеваешь спросить.»"
+    },
+    {
+      "niche": "marketing_strategy",
+      "niche_ru": "Маркетинг и бренд-стратегия (Marketing & Brand Strategy)",
+      "need_id": "need.expressing_love",
+      "need_ru": "Выражение любви",
+      "tactic": "Покупка как отдавание; Caregiver+Lover",
+      "real_example": "TOMS «One for One»",
+      "sample_ru": "«Купи пару — подари пару. Любовь — это действие.»"
+    },
+    {
+      "niche": "smm",
+      "niche_ru": "SMM / коммуникация в соцсетях",
+      "need_id": "need.security",
+      "need_ru": "Безопасность",
+      "tactic": "Стабильный тон, «можно быть неидеальным»",
+      "real_example": "ВкусВилл («хотим быть другом»)",
+      "sample_ru": "«Тут можно спрашивать что угодно. Вернёмся сегодня 💚»"
+    },
+    {
+      "niche": "smm",
+      "niche_ru": "SMM / коммуникация в соцсетях",
+      "need_id": "need.validation",
+      "need_ru": "Валидация",
+      "tactic": "Replying first, лайк/pin комментариев",
+      "real_example": "Duolingo TikTok",
+      "sample_ru": "«Это лучший коммент недели 😭 Дуо вас заметил 🦉»"
+    },
+    {
+      "niche": "smm",
+      "niche_ru": "SMM / коммуникация в соцсетях",
+      "need_id": "need.acceptance",
+      "need_ru": "Принятие",
+      "tactic": "Бренд-персонаж как друг, relatable-юмор",
+      "real_example": "Duolingo (Дуо — «назойливый друг»)",
+      "sample_ru": "«Мы те, кто в 23:47 тоже ест вторую пачку печенья. Ты среди своих 🫶»"
+    },
+    {
+      "niche": "smm",
+      "niche_ru": "SMM / коммуникация в соцсетях",
+      "need_id": "need.confirmation",
+      "need_ru": "Подтверждение опыта",
+      "tactic": "Relatable-мемы, комменты как фокус-группа",
+      "real_example": "Glossier / Into the Gloss",
+      "sample_ru": "«\"Отпуск, чтоб отдохнуть от отдыха\" — узнали себя. У кого так же? 👇»"
+    },
+    {
+      "niche": "smm",
+      "niche_ru": "SMM / коммуникация в соцсетях",
+      "need_id": "need.self_definition",
+      "need_ru": "Самоопределение",
+      "tactic": "Shareable-артефакты идентичности",
+      "real_example": "Spotify Wrapped",
+      "sample_ru": "«Твой год — жанр, который ты никому не объяснишь. Выложи топ 🎧»"
+    },
+    {
+      "niche": "smm",
+      "niche_ru": "SMM / коммуникация в соцсетях",
+      "need_id": "need.impact",
+      "need_ru": "Влияние",
+      "tactic": "Голосования с видимым результатом",
+      "real_example": "LEGO Ideas (10 000 голосов → 1%)",
+      "sample_ru": "«Вы писали \"верните вкус\". Мы послушали. Это сделали вы 👏»"
+    },
+    {
+      "niche": "smm",
+      "niche_ru": "SMM / коммуникация в соцсетях",
+      "need_id": "need.initiative",
+      "need_ru": "Инициатива",
+      "tactic": "Бренд пишет первым, персональные видео",
+      "real_example": "Old Spice «The Response» (186 видео)",
+      "sample_ru": "«Остановились на вашем сторис ☕ Хорошего дня от нас лично 🙌»"
+    },
+    {
+      "niche": "smm",
+      "niche_ru": "SMM / коммуникация в соцсетях",
+      "need_id": "need.expressing_love",
+      "need_ru": "Выражение любви",
+      "tactic": "Surprise & delight, благодарность комьюнити",
+      "real_example": "International Delight «Random Acts»",
+      "sample_ru": "«Вы с нами 5 лет. Выслали 20 посылок самым тёплым, от души ❤️»"
+    },
+    {
+      "niche": "creative",
+      "niche_ru": "Креативный маркетинг (Creative / experiential marketing)",
+      "need_id": "need.security",
+      "need_ru": "Безопасность",
+      "tactic": "Сторителлинг о заботе + ритуальная предсказуемость",
+      "real_example": "Thai Life Insurance; John Lewis «Monty»",
+      "sample_ru": "«Мы будем рядом — как всегда»"
+    },
+    {
+      "niche": "creative",
+      "niche_ru": "Креативный маркетинг (Creative / experiential marketing)",
+      "need_id": "need.validation",
+      "need_ru": "Валидация",
+      "tactic": "Reframe/зеркало, соц-эксперимент",
+      "real_example": "Dove «Real Beauty Sketches»; Always «#LikeAGirl»",
+      "sample_ru": "«Ты недооцениваешь себя»"
+    },
+    {
+      "niche": "creative",
+      "niche_ru": "Креативный маркетинг (Creative / experiential marketing)",
+      "need_id": "need.acceptance",
+      "need_ru": "Принятие",
+      "tactic": "Нарратив принадлежности + символ",
+      "real_example": "Airbnb «Belong Anywhere» / «We Accept»",
+      "sample_ru": "«Ты уже свой»"
+    },
+    {
+      "niche": "creative",
+      "niche_ru": "Креативный маркетинг (Creative / experiential marketing)",
+      "need_id": "need.confirmation",
+      "need_ru": "Подтверждение опыта",
+      "tactic": "Коллективная эмоция + live co-presence",
+      "real_example": "John Lewis «Monty»; Coca-Cola «Small World Machines»",
+      "sample_ru": "«Мы чувствуем то же самое»"
+    },
+    {
+      "niche": "creative",
+      "niche_ru": "Креативный маркетинг (Creative / experiential marketing)",
+      "need_id": "need.self_definition",
+      "need_ru": "Самоопределение",
+      "tactic": "Data-as-identity + шеринг-бейдж",
+      "real_example": "Spotify Wrapped; Coca-Cola «Share a Coke»",
+      "sample_ru": "«Это — ты в цифрах»"
+    },
+    {
+      "niche": "creative",
+      "niche_ru": "Креативный маркетинг (Creative / experiential marketing)",
+      "need_id": "need.impact",
+      "need_ru": "Влияние",
+      "tactic": "Бренд-активизм + видимая реакция",
+      "real_example": "Nike «Dream Crazy» (Каперник)",
+      "sample_ru": "«Вы изменили нас»"
+    },
+    {
+      "niche": "creative",
+      "niche_ru": "Креативный маркетинг (Creative / experiential marketing)",
+      "need_id": "need.initiative",
+      "need_ru": "Инициатива",
+      "tactic": "Real-time giving, surprise & delight",
+      "real_example": "WestJet «Christmas Miracle»",
+      "sample_ru": "«Мы подумали о тебе первыми»"
+    },
+    {
+      "niche": "creative",
+      "niche_ru": "Креативный маркетинг (Creative / experiential marketing)",
+      "need_id": "need.expressing_love",
+      "need_ru": "Выражение любви",
+      "tactic": "Cause marketing «клиент ГИВИТ»",
+      "real_example": "Patagonia «Don't Buy This Jacket»; TOMS",
+      "sample_ru": "«Купи меньше — отдай больше»"
+    }
+  ]
+}
