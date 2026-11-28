@@ -269,3 +269,56 @@
 ### Cited Findings
 - NN/g (Kate Moran, 17.07.2016) выделяет четыре оси: formal–casual, serious–funny, respectful–irreverent, matter-of-fact–enthusiastic. — [NN/g](https://www.nngroup.com/articles/tone-of-voice-dimensions/)
 - Психология цвета: Fernández-Vázquez (2011) пишет, что «no specific color attracts all audiences». Warner & Franzen предупреждают, что «experimental findings must not be taken as universally true». Часть утверждений помечена «failed verification». — [Wikipedia: Color psychology](https://en.wikipedia.org/wiki/Color_psychology)
+
+## 6. Дополнение 28.11.2026 (сессия v2: прикладной файл 02-archetypes/01-innocent.md)
+
+### 6.1. Источник книги и сверка с карточкой B
+- В разделе 1 выше книга Mark & Pearson сверялась по цифровой копии silo.pub. Это неавторизованная копия: в итоговом файле на неё не ссылаемся и URL не приводим. Ссылки на сканы archive.org (в карточке B они есть в списке источников) тоже не используем. Книга везде цитируется библиографически: Mark, M., Pearson, C. S. *The Hero and the Outlaw*. McGraw-Hill, 2001, с. N [первоисточник].
+- Сверка полей с карточкой B (`02-cards/01-innocent.md`, поля сверены по экземпляру владельца 2026-10-22):
+  - Core desire «to experience paradise», Goal «to be happy», Fear «doing something wrong or bad that will provoke punishment», Strategy «do things right», Gift «faith and optimism» — с. 54. Совпадает с заметками.
+  - **Поля Trap во врезке нет** — единственный из 12 архетипов. В заметках это не было отмечено. «Boring for all their naive innocence» и дар «to get to paradise» — из популярного списка К. Голдена (jaced.com, 2014), не из книги.
+  - Врезка «Levels of the Innocent» — с. 55–56 (в заметках было «с. 55»). Уровень 3 у B: «an almost mystical sense of oneness… being, not doing».
+  - «Also known as» — с. 55, совпадает.
+- Страницы, подтверждённые B или журналом покрытия книги (`_notes/books/the-hero-and-the-outlaw-coverage.md`): с. 2 (Мег Райан, Том Хэнкс), с. 13 (рис. 1.1), с. 42 («one—and only one—archetype»), с. 49 и 52 (часть II), с. 53–70 (гл. 4 прочитана целиком), с. 54–56 (врезки), с. 60–61 (Coke, по указателю), с. 62–63 (Ivory), с. 274–275 (Ivory против Dove, Pepsi против «sanctimonious Innocent Coke»), с. 335–336 (Fresh Start ушёл от Невинного своей категории и провалился).
+- Остальные страницы из раздела 1 (с. 5, 25, 27–28, 57, 58, 59, 64, 66, 67–68, 70) с экземпляром владельца **не сверены** → в итоговом файле с пометкой ⚠.
+- Хартвелл и Чен: семья Innocent = Child, Dreamer, Idealist, Muse — **подтверждено по книге** (журнал B `archetypes-in-branding-coverage.md`, гл. 5). Гл. 4: VW Fun Theory — «Child»; Chipotle — «Citizen (secondary Innocent)». Пробел из раздела 1 («книга недоступна») закрыт. В книге прямо допускаются «wings» — вторичный и третичный архетипы (гл. 6).
+- Putnam, подтипы Innocent: Eternal Faith and Optimism; Purity and Wholesome; Nostalgia (B, `01-systems.md`).
+
+### 6.2. Новые факты по кампаниям (с URL)
+- Coca-Cola, белые медведи: первый ролик «Northern Lights» (1993), кампания «Always Coca-Cola» от Creative Artists Agency, позже Edge Creative; автор Кен Стюарт; анимация Rhythm & Hues. Стюарт хотел «create a character that's innocent, fun and reflects the best attributes we like to call 'human'». — https://www.coca-colacompany.com/about-us/history/coca-colas-polar-bears [первоисточник]
+- Белые медведи, Википедия: 2011 — $2 млн WWF; праздничные белые банки вернули в красный цвет через месяц после протестов потребителей. — https://en.wikipedia.org/wiki/Coca-Cola_polar_bears [популярный]
+- «Hey Kid, Catch!» (Mean Joe Greene): эфир 01.10.1979, McCann Erickson, режиссёр N. Lee Lacy, копирайтер Penny Hawkey, джингл «Coke and a Smile», Clio 1979; переснят с Марадоной и Зико. — https://en.wikipedia.org/wiki/Hey_Kid,_Catch! [популярный]
+- «Holidays Are Coming» (1995): W.B. Doner (Саутфилд, Мичиган) и Industrial Light & Magic — по выдаче поиска (The Drum 2022 «World's best ads ever #21», страница вернула 403). ⚠ по первоисточнику не сверено. — https://www.thedrum.com/news/2022/06/14/world-s-best-ads-ever-21-coca-cola-ushers-the-holidays-with-cheery-truck-caravan
+- ИИ-ремейк «Holidays Are Coming» (ноябрь 2024): System1 — «overwhelmingly positive», балл 5,9 в США и Великобритании; затем критика: ИИ «sucked the warmth and joy out of a holiday classic». Adweek, номер от 17.12.2024. — https://www.adweek.com/creativity/how-coca-colas-ai-holiday-ad-went-from-praise-to-rage/ [профессиональный]. Студии Secret Level, Silverside AI, The Wild Card — только по выдаче поиска ⚠.
+- «Open Happiness»: пресс-релиз 21.01.2009; W+K — глобальное агентство Coca-Cola с 2006 г.; эволюция «Coke Side of Life»; К. Бейн: «open a Coke and share a little happiness». — https://investors.coca-colacompany.com/news-events/press-releases/detail/328/open-happiness-and-enjoy-lifes-simple-pleasures-with-coca-cola [первоисточник]
+- Санта Coca-Cola: Хэддон Сандблом писал Санту для Coca-Cola с 1931 г. 33 года; часто ошибочно считается создателем современного образа. — https://en.wikipedia.org/wiki/Haddon_Sundblom [популярный]
+- Evian «Baby & Me» (2013): WARC (11.03.2014) — более 20 млн просмотров за 48 часов, более 135 млн просмотров и 6,9 млн репостов, 26 млн «baby-me», 4,5 млн из них опубликованы; отметка Gold WARC Prize for Social Strategy. — https://www.warc.com/content/article/evian_babyamp;me/101425 [профессиональный]. Агентство BETC — по заголовку CB News «BETC surfe sur les bébés d'Evian» (https://www.cbnews.fr/marques/betc-surfe-les-bebes-evian), страницу не открывал ⚠.
+- Evian «Roller Babies» (2009): Gold London International Awards 2009 за визуальные эффекты. — https://en.wikipedia.org/wiki/Evian [популярный]
+- Dove «The Code» (09.04.2024): обещание никогда не использовать ИИ для изображения реальных женщин; агентство Soko (Бразилия), Media.Monks — гайд Real Beauty Prompt Guidelines. — https://www.marketingdive.com/news/dove-pledges-no-generative-ai-models-real-beauty-campaign/712652/ [профессиональный]
+- Dove CfRB (2004): Ogilvy (Дюссельдорф и Лондон), Edelman, Harbinger. — https://en.wikipedia.org/wiki/Dove_Campaign_for_Real_Beauty [популярный]
+- Ivory: продаётся с 1879 г.; «It Floats!» — 1891; «99 44/100% Pure» — к 1895 г.; название из Псалма 45 («out of the ivory palaces»); оригинальную плавающую формулу сняли в 2013 г. — https://en.wikipedia.org/wiki/Ivory_(soap) [популярный]
+- Innocent «Little Drinks, Big Dreams»: 19.05.2021, Mother London, продакшн Blink; в феврале 2022 г. ASA запретила ролик за «misleading» экологические заявления. — https://www.itsnicethat.com/news/mother-london-blink-matt-blease-innocent-little-drinks-big-dreams-advertising-animation-190521 [профессиональный]
+- Innocent «Chain of Good»: старт 06.01.2014, £3,5 млн, агентство 101, тезис о 10% прибыли на благотворительность — по выдаче поиска (The Drum, LBB; страницы 403) ⚠.
+- Innocent, упаковка: Packaging Europe 02.10.2024 — 18 рынков, раскатка с октября 2024 по февраль 2025; «Dude» перерисован и снова в центре; цитата «Our dude is a beacon of goodness». — https://www.packagingeurope.com/innocent-drinks-refreshes-labels-to-showcase-products-and-guide-consumers.md [профессиональный]
+- Wii: Grand Effie 2008 (40-я премия Effie); Leo Burnett, Starcom Worldwide, Golin Harris; цель — «casual gamer and family gamer». — https://www.nintendoworldreport.com/news/16102/wii-would-like-to-play-ad-campaign-wins-effie-award [популярный]
+
+### 6.3. Русскоязычные кампании
+- Яндекс Лавка, ребрендинг 01.06.2023: концепцию выбрали у внутренней команды (в тендере четыре крупных агентства и инхаус); сердце — «знак заботы и любви», внутри «Лавки» спрятано Love, перевёрнутое сердце даёт «Л»; голубой стал ярче; шесть паттернов; В. Примак о миссии: «доставкой поводов влюбляться в жизнь». — https://www.sostav.ru/publication/yandeks-lavka-60929.html [профессиональный]. Слоган первой кампании «Вот это жизнь» — по выдаче поиска (retail.ru, m24) ⚠.
+- «Простоквашино рядом» (Sostav, 04.12.2025): Rodcher Creative; владелец «Логика молока»; «Мурки-сёстры» с региональными чертами (Казань, Самара, Урал, Сибирь); задача — «показать, что мы свои, мы рядом». По данным компании и агентства: 85% видевших рекламу её запомнили, продажи в семи регионах в мае–июле выросли в среднем на 32%. — https://www.sostav.ru/publication/prostokvashino-ryadom-kak-federalnyj-brend-stal-svoim-dlya-raznykh-regionov-80144.html [профессиональный]
+- ФрутоНяня, 2016: агентство SLAVA, продакшн Stink Moscow, режиссёр Simon Levene, слоган «В помощь маме! И папе!». — https://www.sostav.ru/publication/frutonyanya-22266.html [профессиональный]
+- ФрутоНяня, 2019: Rodcher Creative, продакшн ACTION, режиссёр Stephen Pipe, эфир с 03.05.2019; платформа на «простых, понятных каждому родителю радостях»; слоган «"ФрутоНяня" — в помощь счастью мамы. И папы». — https://www.sostav.ru/publication/frutonyanya-zapustila-reklamu-posvyashchennuyu-teme-schastlivogo-roditelstva-37278.html [профессиональный]
+- Milka, Россия: Depot, сдано в декабре 2025 г., клиент ООО «Монделис Русь»; подарочная упаковка Milka MAX для промо «Скажи нежнее» со словами «радуюсь», «обнимаю», «люблю», «я рядом». — https://workspace.ru/cases/milka-razrabotka-dizayna-upakovki-shokolada-dlya-promoakcii-skazhi-nezhnee/ [профессиональный]. Кампания «Решись быть нежным» — только по Inc. Russia (через карточку B), агентство и год не найдены ⚠.
+
+### 6.4. Право РФ (consultant.ru, ред. от 04.08.2026)
+- 38-ФЗ ст. 5 ч. 3 п. 2: недостоверна реклама с несоответствующими действительности сведениями «о любых характеристиках товара, в том числе о его природе, составе, способе и дате изготовления», а также о месте происхождения. Риск для обещаний «натурально», «фермерское», «из деревни».
+- Ст. 6: в рекламе нельзя побуждать детей уговаривать родителей купить (п. 2), создавать впечатление превосходства над сверстниками (п. 4), вызывать чувство неполноценности (п. 5).
+- Ст. 25 ч. 2: реклама заменителей грудного молока и продуктов первого года жизни должна содержать утверждение о преимуществах грудного вскармливания, возрастные ограничения и предупреждение о консультации специалистов.
+
+### 6.5. Журнал веб-поиска этой сессии (12 запросов из 20)
+1. Evian «Live young» BETC «Baby & Me» 2013. 2. Coca-Cola polar bears «Northern Lights» 1993 CAA. 3. «Holidays Are Coming» 1995 W.B. Doner. 4. «Wii would like to play» агентство. 5. Простоквашино ребрендинг 2019 агентство (статьи 2019 г. не нашлось; найдена кампания 2025 г.). 6. Milka «Решись быть нежным» (точного совпадения нет). 7. Яндекс Лавка ребрендинг 2023. 8. Innocent «Chain of Goodness» агентство. 9. Coca-Cola ИИ-ролик 2024, реакция. 10. ФрутоНяня агентства. 11. Русскоязычный блогер с атрибуцией «Простодушный» (ничего не найдено). 12. Dove «The Code» 2024.
+
+### 6.6. Оставшиеся пробелы
+- Русскоязычного источника, который относил бы конкретного блогера или персону к Простодушному, по-прежнему нет: все примеры в таблице 8.4 — ⚠.
+- Агентство и год кампании Milka «Решись быть нежным» не установлены.
+- Агентство W.B. Doner (1995) и состав студий ИИ-ролика 2024 года известны только по выдаче поиска.
+- Страницы гл. 4 Mark & Pearson для цитат о ностальгии, пастели, темпе роликов, «когда подходит» (с. 57–70) с экземпляром владельца не сверены.
