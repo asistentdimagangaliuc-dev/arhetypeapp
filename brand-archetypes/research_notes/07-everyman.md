@@ -105,3 +105,14 @@
 
 ## 6. ToV
 - Четыре оси NN/g, Kate Moran (2016): «Formal vs. casual», «Serious vs. funny», «Respectful vs. irreverent», «Matter-of-fact vs. enthusiastic» — [NN/g](https://www.nngroup.com/articles/tone-of-voice-dimensions/)
+
+## Сверка с B (партия 3), 28.11.2026
+
+Сверено с карточкой B `02-cards/07-regular-guy.md` и журналом чтения книги. Правки в `02-archetypes/07-everyman.md`:
+- **Названия и метки.** «# Славный малый (Regular Guy/Gal, Everyman)» → «# Regular Guy/Gal, Everyman (Славный малый)»; первое упоминание в «Коротко», ось и таблицы разделов 8–9 приведены к виду «EN (RU)». Метки [П]/[Ш]/[В] заменены на полные.
+- **Поля Mark & Pearson.** Желание, цель, страх, стратегия, ловушка, дар и тень совпадают с B (с. 166). Уточнено, что поле в книге называется Fears (мн. ч.). Уровни: с. 169 → с. 169–170. Рис. 1.4 — с. 18. Рис. 7.7 помечен ⚠ (страница не сверена). Ось: «Принадлежность и наслаждение (Belonging & Enjoyment)» → Belonging/People (с. 14), пересказ помечен как популярный. Противоположный квадрант — Independence/Self-Actualization.
+- **Список «also known as».** Исправлен по книге (с. 166): добавлены regular Joe и Everyman, убран «the good neighbor». Он вместе с «the silent majority» взят из списка Голдена, это помечено.
+- **«being a "chicken"».** Проверено по оригиналу Голдена (treeoflifecounseling.life, открыт 28.11.2026). Фраза стоит у **Героя**, в поле Greatest fear: «weakness, vulnerability, being a "chicken"». У Regular Guy/Gal её нет: его Weakness — «losing one's own self in an effort to blend in…». **Ошибка в B:** в карточке `07-regular-guy.md` и в журнале покрытия (п. 8) сказано, что Голден добавил «chicken» в Weakness Славного малого. В нашем файле этой фразы не было, добавлена короткая оговорка с источником [50].
+- **Источник [1].** Библиографическая ссылка с перечнем сверенных страниц. Несверенные (10, 86–87, 163, 167, 170–177, 181, 200, 261–262, 278, 343) помечены ⚠. Ссылок на сканы не было.
+- **Атрибуции.** Строки, которые есть и у нас, и в B (Билайн — Славный малый у Craftum и Inc. Russia, Шут у Plenum; Harley как вторичный), не противоречат друг другу. Понижений и повышений нет.
+- **«Билайн», 2021.** По ru.wikipedia со ссылкой на vc.ru: смена логотипа и слогана в 10.2021, впервые за 16 лет. Кампанию готовил Leo Burnett Moscow (Publicis Groupe Russia), шрифт — Contrast Foundry, бренд разрабатывали сотрудники компании при участии Contrapunto (BBDO). Наш текст верен.

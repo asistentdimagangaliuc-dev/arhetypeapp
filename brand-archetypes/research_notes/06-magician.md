@@ -5,10 +5,10 @@
 ## 1. Что говорит первоисточник: Mark & Pearson (2001), глава 9 «The Magician»
 
 ### Takeaway
-Полный текст книги доступен (silo.pub). Глава 9 (с. 140–160) даёт паспорт архетипа, уровни, тень, чек-лист пригодности и десятки рекламных примеров. Mastercard «Priceless» разобран как «A Marketing Masterpiece». Apple в книге — Бунтарь, Disney — Простодушный.
+Текст книги сверялся по неавторизованной электронной копии (ссылка удалена при сверке 28.11.2026). Глава 9 (с. 140–160) даёт паспорт архетипа, уровни, тень, чек-лист пригодности и десятки рекламных примеров. Mastercard «Priceless» разобран как «A Marketing Masterpiece». Apple в книге — Бунтарь, Disney — Простодушный.
 
 ### Cited Findings
-- Девиз: «Motto: "It can happen!"» — [Mark & Pearson, гл. 9](https://silo.pub/the-hero-and-the-outlaw-building-extraordinary-brands-through-the-power-of-archetypes.html)
+- Девиз: «Motto: "It can happen!"» — Mark & Pearson, гл. 9
 - Паспорт (врезка): «Core desire: knowledge of the fundamental laws of how the world or universe works; Goal: make dreams come true; Fear: unanticipated negative consequences; Strategy: develop vision and live it; Trap: becoming manipulative; Gift: finding win-win outcomes» — там же
 - Роли: «The Magician can be known as the visionary, catalyst, innovator, charismatic leader, mediator, shaman, healer, or medicine man or woman» — там же
 - Уровни: «Call: hunches, extrasensory or synchronistic experiences; Level One: magical moments and experiences of transformation; Level Two: the experience of flow; Level Three: miracles, moving from vision to manifestation; Shadow: manipulation, sorcery» — там же
@@ -119,3 +119,15 @@
 - Ст. 24 ч. 1: п. 7 «создавать впечатление ненужности обращения к врачу»; п. 8 «гарантировать положительное действие объекта рекламирования»; п. 10 — эффективность «гарантированы его естественным происхождением» — [КонсультантПлюс](https://www.consultant.ru/document/cons_doc_LAW_58968/8fbc3d05dbc778e17bfc1b45fb7339df525c1985/)
 - NN/g: четыре измерения ToV — formal vs casual, serious vs funny, respectful vs irreverent, matter-of-fact vs enthusiastic (Kate Moran, 2016) — [NN/g](https://www.nngroup.com/articles/tone-of-voice-dimensions/)
 - Психология цвета: «the literature on color and psychological functioning is at a nascent stage of development»; эмпирика «fraught with major methodological problems» — [Elliot, 2015, Frontiers in Psychology](https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00368/full)
+
+## Сверка с B (партия 3), 28.11.2026
+
+Сверено с карточкой B `02-cards/06-magician.md` и журналом чтения книги. Правки в `02-archetypes/06-magician.md`:
+- **Названия и метки.** «# Маг (Magician)» → «# Magician (Маг)»; первое упоминание в «Коротко», ось и таблицы разделов 8–9 приведены к виду «EN (RU)». Метки [П]/[Ш]/[В] заменены на полные.
+- **Поля Mark & Pearson.** Все 7 полей совпадают с B. Добавлены страницы: врезка — с. 141, уровни — с. 146, рис. 1.1 — с. 13. Ось: «Риск и мастерство (Mastery)» → Risk/Mastery (с. 14). Чек-лист помечен ⚠ (страница не сверена). Добавлено происхождение популярных формулировок: «win-win solutions», «unintended negative consequences» и «I make things happen» взяты у К. Голдена, а не из книги.
+- **Сканы.** Из источника [1] удалена ссылка на silo.pub, дана библиографическая ссылка с перечнем сверенных страниц. В заметках удалены 2 ссылки на silo.pub. Hartwell & Chen: Adams Media → HOW Books (F+W Media).
+- **Атрибуции.** Понижены до ⚠ три строки. amoCRM/АМОКОНФ и Токовинин: в примечании к статье Дяченко пишет, что сейчас «точно нет» не привёл бы АмоКонф в пример (статья открыта 28.11.2026). Deepak Chopra: у M&P он «as much a Sage brand as MIT is», это пограничный случай Мудрец/Маг. Повышен до ✅ Tony Robbins (Kaye Putnam, «Real-life Magicians»). У Mr. Proper подтверждён Workspace/ИСКРА (страница открыта) и добавлен второй источник — Дяченко, 2026, вариация «Волшебник». У Steve Jobs добавлен Kaye Putnam. В «Отклонённых кандидатах» указано, что Яндекс к Магу относит Gromov Branding. Ozon (Plenum, hr-mar, Craftum) совпадает с B.
+- **Дуров.** Как в главе о Бунтаре: обвинение 29.07.2026 и перечень Росфинмониторинга 30.07.2026 подтверждены «Медузой» [42][43]. Дата возбуждения дела (24.02.2026) есть только в ru.wikipedia, поэтому помечена «⚠ по данным ru.wikipedia».
+- **Блиновская.** РБК подтверждает: 03.03.2025 Савёловский суд приговорил её к 5 годам колонии и штрафу 1 млн руб.; 13.10.2025 Мосгорсуд смягчил наказание до 4,5 лет и 950 тыс. руб. Уточнено, что статьи названы как статьи обвинения: по РБК, это ч. 2 ст. 198, п. «б» ч. 4 ст. 174.1 и ч. 1 ст. 187 УК РФ. Статьи приговора в источнике не названы. Вину в неуплате налогов и отмывании она признала. Добавлены [44] и [45].
+- **Mastercard «Priceless».** 1997 год подтверждён en.wikipedia «Mastercard» («It started in 1997»). McCann-Erickson подтверждён en.wikipedia «McCann» и 4A's [46]. Знак без названия с 01.2019 тоже подтверждён.
+- **Остаётся.** Страницы цитат главы 9 вне с. 140–160 и цитаты глав 1–2 не сверены. Дуров, Волож и Греф — по-прежнему без профильной атрибуции.
