@@ -688,5 +688,5 @@
 105. vc.ru — «Разбор личного бренда Павла Дурова» (2024). https://vc.ru/marketing/1424024-razbor-lichnogo-brenda-pavla-durova [профессиональный]
 106. Википедия — «Инфоцыгане». https://ru.wikipedia.org/wiki/Инфоцыгане [популярный]
 107. Википедия — «Шабутдинов, Аяз Рифатович». https://ru.wikipedia.org/wiki/Шабутдинов,_Аяз_Рифатович [популярный]
-108. Gromov Branding — «Архетипы бренда: полный гайд с примерами российских и мировых компаний». https://gromovbranding.ru/branding-blog/arhetipy-brenda-polnyy-gayd-primerami-rossiyskih-mirovyh [популярный]
+108. Gromov Branding — «Архетипы бренда: полный гайд с примерами российских и мировых компаний». https://gromovbranding.ru/branding-blog/arhetipy-brenda-polnyy-gayd-primerami-rossiyskih-mirovyh [профессиональный]
 109. Шустрая, Ю. — «В поисках свободы: речевой архетип Бунтаря» (2025). https://shustraya.ru/tpost/188rzomxk1-v-poiskah-svobodi-rechevoi-arhetip-bunta [популярный]
