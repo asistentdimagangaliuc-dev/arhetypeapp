@@ -1,13 +1,13 @@
-# Бунтарь (Outlaw / Rebel)
+# Outlaw (Бунтарь)
 
 **Коротко**
-- Бунтарь продаёт освобождение от конкретного правила. По Mark & Pearson его базовое желание — «месть или революция», страх — оказаться бессильным и незначительным, стратегия — «подорвать, разрушить или шокировать» [1].
+- Outlaw (Бунтарь) продаёт освобождение от конкретного правила. По Mark & Pearson его базовое желание — «месть или революция», страх — оказаться бессильным и незначительным, стратегия — «подорвать, разрушить или шокировать» [1].
 - Архетип работает, если у бренда есть настоящий враг в категории и продуктовое доказательство разрыва с ним: Apple против «Большого брата», Тинькофф без отделений [1][11][48]. Без поступка остаётся поза: «Архетип без действий — пустота» [49].
 - Аудитория шире подростков. По Mark & Pearson, большинство людей, которые идентифицируют себя с этим архетипом, — «ответственные, добропорядочные граждане». Бунтарский бренд даёт им «выпустить пар» [1].
 - Тон: максимум дерзости по оси NN/g «почтительный — дерзкий» (respectful vs irreverent), разговорный регистр, сдержанная подача без восторгов [9].
 - В РФ архетип ограничен законом. Реклама не может побуждать к противоправным действиям, осуждать тех, кто не пользуется товаром, использовать бранные слова и непристойные образы (ст. 5 закона № 38-ФЗ «О рекламе») [10].
 - Главные провалы — бунт без права на голос: Pepsi с Кендалл Дженнер (2017), Reebok Россия (2019) [31][33]. Главный системный риск — бунтарь, ставший мейнстримом. Vice оценивали в $5,7 млрд в 2017 году, в 2023-м компания обанкротилась [36].
-- Лучшие напарники — Шут, Творец и Искатель. Конфликтные — Правитель, Славный малый и Простодушный [1].
+- Лучшие напарники — Jester (Шут), Creator (Творец) и Explorer (Искатель). Конфликтные — Ruler (Правитель), Regular Guy/Gal, Everyman (Славный малый) и Innocent (Невинный / Простодушный / Дитя) [1].
 
 ## 1. Суть архетипа
 
@@ -21,14 +21,16 @@
 | Стратегия | "disrupt, destroy, or shock" [1, с. 124] | подорвать, разрушить или шокировать |
 | Ловушка | "to go over to the dark side, criminality" [1, с. 124] | перейти на тёмную сторону, в криминал |
 | Дар | "outrageousness, radical freedom" [1, с. 124] | эпатаж, радикальная свобода |
-| Призыв (call) | "feeling powerless, angry, mistreated, under siege" [1, с. 130] | бессилие, злость, ощущение несправедливости и осады |
-| Тень | "criminal or evil behavior" [1, с. 130] | преступное или злое поведение |
-| Мотивационная ось | Риск и мастерство (Risk & Mastery), вместе с Героем и Магом [5] | см. [теорию](../01-theory.md) |
+| Призыв (call) | "feeling powerless, angry, mistreated, under siege" [1, с. 129] | бессилие, злость, ощущение несправедливости и осады |
+| Тень | "criminal or evil behavior" [1, с. 129] | преступное или злое поведение |
+| Мотивационная ось | Risk/Mastery (риск и мастерство; книжная подпись, с. 14), вместе с Hero (Герой) и Magician (Маг) | [1, с. 14]; см. [теорию](../01-theory.md) |
 
-Во вторичных источниках девиз часто звучит как "Rules were made to be broken" [7]. Русские разборы переводят его так: «Правила созданы, чтобы их нарушать» [47][51].
+Врезка полей (с. 124) и врезка «Levels of the Outlaw» (с. 129) сверены с экземпляром владельца. Номера других страниц в файле, кроме с. 9–10, 13–14, 125 (Calvin Klein), 131 (Hard Candy) и 135–136 (Apple), взяты из заметок октября: ⚠ страница не сверена с экземпляром владельца.
+
+Во вторичных источниках девиз часто звучит как "Rules were made to be broken" [7]. Вариант «Rules are made to be broken» — из популярного списка К. Голдена (2014), а не из книги [63]. В самой книге «Rules Are Made to Be Broken» — подзаголовок в главе о Шуте (с. 197), что добавляет путаницы [1]. Русские разборы переводят девиз так: «Правила созданы, чтобы их нарушать» [47][51].
 
 ### 1.2 Уровни архетипа
-Mark & Pearson выделяют три уровня и тень [1, с. 130]:
+Mark & Pearson выделяют три уровня и тень [1, с. 129]:
 1. **Уровень 1 — аутсайдер.** Человек или бренд отказывается от ценностей группы и общепринятой морали. На языке бренда: «мы не такие, как все».
 2. **Уровень 2 — провокатор:** "behaving in shocking or disruptive ways" (шокирующее, подрывное поведение). Бренд шокирует и ломает ритуалы.
 3. **Уровень 3 — революционер:** "becoming a rebel or a revolutionary". Бренд меняет правила категории.
@@ -42,9 +44,10 @@ Mark & Pearson выделяют три уровня и тень [1, с. 130]:
 - Практический вывод: Герой защищает систему ценностей сообщества, Бунтарь ставит под вопрос саму систему. Подробнее о Герое — в файле [Герой](04-hero.md).
 
 ### 1.4 Названия и родословная
-- **Канон RU:** Бунтарь. **Другие варианты:** Изгой, Разрушитель, Революционер.
-- Агентство The Desmond Company собрало англоязычные синонимы: Activist, Challenger, Iconoclast, Liberator, Maverick, Misfit, Rebel, Reformer, Revolutionary, Villain, Wild Man/Woman [5].
-- **Родословная.** В системе Кэрол Пирсон «Awakening the Heroes Within» (1991) ближайший аналог — Разрушитель (Destroyer) [4]. Mark & Pearson (2001) переносят эту фигуру в брендинг как Outlaw [1]. Прямого указания «Destroyer переименован в Outlaw» в этом исследовании не найдено. В части русских разборов Бунтарь так и подписан — «The Destroyer» [45].
+- **Канон RU:** Бунтарь — так архетип назван в обоих русских изданиях книги «Герой и бунтарь» («Питер», 2005; «Бомбора», 2023) [1]. **Другие варианты:** Разрушитель, Революционер. Имя «Изгой» в найденных источниках не встречается ⚠.
+- Строка «also known as» в книге (с. 124): the rebel, the revolutionary, the villain, the wild man or woman, the misfit, the enemy, the iconoclast [1]. Список К. Голдена («rebel, revolutionary, wild man, misfit, iconoclast») — её сокращённый пересказ [63].
+- Агентство The Desmond Company расширило список синонимов: Activist, Challenger, Iconoclast, Liberator, Maverick, Misfit, Rebel, Reformer, Revolutionary, Villain, Wild Man/Woman [5]. Это не текст книги.
+- **Родословная.** В системе Кэрол Пирсон «Awakening the Heroes Within» (1991) ближайший аналог — Разрушитель (Destroyer) [4]. Mark & Pearson (2001) переносят эту фигуру в брендинг как Outlaw [1]. Сама Пирсон пишет, что имя Destroyer в брендинге «would really not work», маркетологи предпочли Outlaw, а в индикаторе PMAI архетип стал Revolutionary [64]. В части русских разборов Бунтарь так и подписан — «The Destroyer» [45].
 - Юнг не составлял список из 12 брендовых архетипов. Подробнее — в [теории](../01-theory.md).
 
 ### 1.5 Подархетипы (Hartwell & Chen, 2012)
@@ -303,22 +306,22 @@ Mark & Pearson пишут, что изображения Бунтаря быва
 ### 8.1 Глобальные бренды (англоязычное пространство)
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Harley-Davidson | У Mark & Pearson Outlaw = "Break the rules", пример — Harley. В 1915 году бренд спонсировал гоночную команду The Wrecking Crew, его логотип — самая популярная татуировка в США. Слоган "Screw it, let's ride" (2008, Carmichael Lynch) | Искатель | ✅ | [1][5][6][7][16] |
-| Apple (эпоха «1984» и «Think different») | «1984» (Chiat/Day, Ridley Scott) против антиутопии; "Think different" (1997–2002, TBWA\Chiat\Day). Mark & Pearson: "constructive, independent Outlaw" | Творец, Маг | ✅ | [1][6][11][13] |
-| MTV | Mark & Pearson: "kids tend to love it and parents worry about it" («детям нравится, родители тревожатся»). «I Want My MTV» (1982, George Lois, Мик Джаггер) | Шут | ✅ | [1][7][14] |
-| Virgin | Танк на Таймс-сквер при запуске Virgin Cola (1998). По делу о «грязных трюках» British Airways выплатила £500 000 Брэнсону и £110 000 авиакомпании | Искатель, Шут | ✅ | [5][6][25][28][48] |
-| Diesel | «Be Stupid» (2010, Anomaly): Гран-при Cannes Lions в категории Outdoor, два постера запрещены ASA после 33 жалоб. Ироничный слоган "For Successful Living" | Любовник, Шут | ✅ | [6][20][21][48] |
-| Liquid Death | Вода в банке, как у энергетика; "Murder your thirst"; альбом «Greatest Hates» (2020); ролик на Super Bowl LVI (2022). Оценка $1,4 млрд (2024) | Шут | ✅ | [8][23][24] |
-| Vice | Начинался в 1994 году как панк-журнал в Монреале. В 2017 году оценён в $5,7 млрд, в мае 2023-го подал на банкротство по Chapter 11 | Искатель | ⚠ | [36][37] |
+| Harley-Davidson | У Mark & Pearson Outlaw = "Break the rules", пример — Harley. В 1915 году бренд спонсировал гоночную команду The Wrecking Crew, его логотип — самая популярная татуировка в США. Слоган "Screw it, let's ride" (2008, Carmichael Lynch) | Explorer (Искатель) | ✅ | [1][5][6][7][16] |
+| Apple (эпоха «1984» и «Think different») | «1984» (Chiat/Day, Ridley Scott) против антиутопии; "Think different" (1997–2002, TBWA\Chiat\Day). Mark & Pearson: "constructive, independent Outlaw" | Creator (Творец), Magician (Маг) | ✅ | [1][6][11][13] |
+| MTV | Mark & Pearson: "kids tend to love it and parents worry about it" («детям нравится, родители тревожатся»). «I Want My MTV» (1982, George Lois, Мик Джаггер) | Jester (Шут) | ✅ | [1][7][14] |
+| Virgin | Танк на Таймс-сквер при запуске Virgin Cola (1998). По делу о «грязных трюках» British Airways выплатила £500 000 Брэнсону и £110 000 авиакомпании | Explorer (Искатель), Jester (Шут) | ✅ | [5][6][25][28][48] |
+| Diesel | «Be Stupid» (2010, Anomaly): Гран-при Cannes Lions в категории Outdoor, два постера запрещены ASA после 33 жалоб. Ироничный слоган "For Successful Living" | Lover (Любовник), Jester (Шут) | ✅ | [6][20][21][48] |
+| Liquid Death | Вода в банке, как у энергетика; "Murder your thirst"; альбом «Greatest Hates» (2020); ролик на Super Bowl LVI (2022). Оценка $1,4 млрд (2024) | Jester (Шут) | ✅ | [8][23][24] |
+| Vice | Начинался в 1994 году как панк-журнал в Монреале. В 2017 году оценён в $5,7 млрд, в мае 2023-го подал на банкротство по Chapter 11 | Explorer (Искатель) | ⚠ | [36][37] |
 
 ### 8.2 Русскоязычные бренды
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Тинькофф (2006 — 2010-е; с 2024 — Т-Банк) | Банк без отделений, вся работа онлайн. Основан в ноябре 2006 года, с 05.06.2024 называется «Т-Банк». В 2022 году доля основателя продана «Интерросу». По оценке fdrv.pro, бунтарство «размылось» | Маг, со временем дрейф к Правителю | ✅ | [44][45][46][48][49][52] |
-| Burger King Россия | В разборах провокационные послания названы фирменным приёмом бренда. В РФ с 20.01.2010; мастер-франчайзи — «Бургер Рус» с участием А. Колобова и ВТБ Капитала. В 2022 году головная компания прекратила корпоративную поддержку, сеть продолжает работу: 919 ресторанов на июнь 2026 года | Шут | ✅ | [45][46][50][51][60][61] |
-| t2 (Tele2 Россия) | Путь от дискаунтера («Всегда дешевле») к слогану «Tele2. Другие правила» (2017–2024). С 04.09.2024 бренд называется t2, слоган — «t2. Другие правила. Новый уровень» | Славный малый | ✅ | [47][62] |
-| Евросеть (1997–2020) | Слоган «Евросеть, Евросеть — цены просто… (обалдеть)!». Акции «Разденься за телефон», «Мисс грудь», «Секс за мобилу». После слияния со «Связным» бренд упразднён, последние точки закрылись в сентябре 2020 года | Шут | ⚠ | [59] |
-| Reebok Россия, кампания «Ни в какие рамки» (2019) | Попытка бунта Активиста. Слоган «Пересядь с иглы мужского одобрения на мужское лицо» удалён через несколько часов, Reebok назвала кампанию не соответствующей стандартам бренда. Это антипример | Герой | ⚠ | [33][34] |
+| Тинькофф (2006 — 2010-е; с 2024 — Т-Банк) | Банк без отделений, вся работа онлайн. Основан в ноябре 2006 года, с 05.06.2024 называется «Т-Банк». В 2022 году доля основателя продана «Интерросу». По оценке fdrv.pro, бунтарство «размылось» | Magician (Маг), со временем дрейф к Правителю | ✅ | [44][45][46][48][49][52] |
+| Burger King Россия | В разборах провокационные послания названы фирменным приёмом бренда. В РФ с 20.01.2010; мастер-франчайзи — «Бургер Рус» с участием А. Колобова и ВТБ Капитала. В 2022 году головная компания прекратила корпоративную поддержку, сеть продолжает работу: 919 ресторанов на июнь 2026 года | Jester (Шут) | ✅ | [45][46][50][51][60][61] |
+| t2 (Tele2 Россия) | Путь от дискаунтера («Всегда дешевле») к слогану «Tele2. Другие правила» (2017–2024). С 04.09.2024 бренд называется t2, слоган — «t2. Другие правила. Новый уровень» | Regular Guy/Gal, Everyman (Славный малый) | ✅ (источники расходятся: у Plenum t2 — Hero (Герой)) | [44][47][62] |
+| Евросеть (1997–2020) | Слоган «Евросеть, Евросеть — цены просто… (обалдеть)!». Акции «Разденься за телефон», «Мисс грудь», «Секс за мобилу». После слияния со «Связным» бренд упразднён, последние точки закрылись в сентябре 2020 года | Jester (Шут) | ⚠ | [59] |
+| Reebok Россия, кампания «Ни в какие рамки» (2019) | Попытка бунта Активиста. Слоган «Пересядь с иглы мужского одобрения на мужское лицо» удалён через несколько часов, Reebok назвала кампанию не соответствующей стандартам бренда. Это антипример | Hero (Герой) | ⚠ | [33][34] |
 
 Примечания к таблице:
 - **Yota.** awwwake относит бренд к Бунтарям [47], но конкретных бунтарских кампаний в найденных источниках нет.
@@ -328,23 +331,23 @@ Mark & Pearson пишут, что изображения Бунтаря быва
 ### 8.3 Личные бренды — англоязычные
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Ричард Брэнсон | Разбор hr-mar: «Ричард Брэнсон против скучного бизнеса». Танк на Таймс-сквер (1998), иск к British Airways, телешоу «The Rebel Billionaire» (2004), полёт Virgin Galactic 11.07.2021 | Искатель, Шут | ✅ | [25][28][48] |
-| Ye (Kanye West) | The Desmond Company называет его среди фигур Outlaw. 25.10.2022 adidas прекратил партнёрство Yeezy и назвал его высказывания "unacceptable, hateful and dangerous" («неприемлемыми, полными ненависти и опасными»). Ожидаемый ущерб для adidas — до $250 млн. Пример тени архетипа | Творец | ✅ | [5][40] |
-| Madonna | Выступление «Like a Virgin» на MTV VMA (1984). В 1989 году Pepsi сняла рекламу и прекратила спонсорство после клипа «Like a Prayer». Книга «Sex» (1992), "continual reinvention" («постоянное переизобретение себя») | Любовник, Творец | ⚠ | [41] |
-| Banksy | Анонимность. «Girl with Balloon» самоуничтожилась после продажи за £1,042 млн (2018) и как «Love Is in the Bin» перепродана за £18,58 млн (2021). Dismaland (2015). Фраза "copyright is for losers" («копирайт — для неудачников»), при этом в 2020 году EUIPO признал его заявку на товарный знак недобросовестной | Шут, Творец | ⚠ | [42] |
-| Илон Маск (спорно) | 27.10.2022 купил Twitter примерно за $44 млрд и в 2023 году переименовал в X; в 2025 году фактически руководил DOGE. Википедия называет его "a polarizing figure" («поляризующая фигура»). Бренд Tesla «Школа Продашь!» относит к Бунтарям | Маг, Правитель | ⚠ | [43][51] |
+| Ричард Брэнсон | Разбор hr-mar: «Ричард Брэнсон против скучного бизнеса». Танк на Таймс-сквер (1998), иск к British Airways, телешоу «The Rebel Billionaire» (2004), полёт Virgin Galactic 11.07.2021. Kaye Putnam включает его в «Real-life Mavericks» | Explorer (Искатель), Jester (Шут) | ✅ | [25][28][48][65] |
+| Ye (Kanye West) | The Desmond Company называет его среди фигур Outlaw. 25.10.2022 adidas прекратил партнёрство Yeezy и назвал его высказывания "unacceptable, hateful and dangerous" («неприемлемыми, полными ненависти и опасными»). Ожидаемый ущерб для adidas — до $250 млн. Пример тени архетипа | Creator (Творец) | ✅ | [5][40] |
+| Madonna | Марк и Пирсон: меняет образы, «but she is always the outrageous Rebel» [1, с. 2]. Выступление «Like a Virgin» на MTV VMA (1984). В 1989 году Pepsi сняла рекламу и прекратила спонсорство после клипа «Like a Prayer». Книга «Sex» (1992), "continual reinvention" («постоянное переизобретение себя») | Lover (Любовник), Creator (Творец) | ✅ | [1][41] |
+| Banksy | Анонимность. «Girl with Balloon» самоуничтожилась после продажи за £1,042 млн (2018) и как «Love Is in the Bin» перепродана за £18,58 млн (2021). Dismaland (2015). Фраза "copyright is for losers" («копирайт — для неудачников»), при этом в 2020 году EUIPO признал его заявку на товарный знак недобросовестной | Jester (Шут), Creator (Творец) | ⚠ | [42] |
+| Илон Маск (спорно) | 27.10.2022 купил Twitter примерно за $44 млрд и в 2023 году переименовал в X; в 2025 году фактически руководил DOGE. Википедия называет его "a polarizing figure" («поляризующая фигура»). Бренд Tesla «Школа Продашь!» относит к Бунтарям | Magician (Маг), Ruler (Правитель) | ⚠ | [43][51] |
 
 ### 8.4 Личные бренды — русскоязычные
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Олег Тиньков | Провокационная публичная манера, конфликты в Instagram с блогерами и компаниями. Книга «Я такой как все» (2010). Налоговое дело в США урегулировано выплатой $509 млн (2021), в октябре 2022 года вышел из гражданства РФ. **16.02.2024 Минюст РФ внёс его в реестр иностранных агентов** | Искатель | ⚠ | [52] |
-| Павел Дуров | В 2011 году отказал ФСБ в блокировке сообществ ВК. 27.05.2012 бросал из окна офиса самолётики из купюр. В 2014 году ушёл из ВК и уехал из РФ; в 2015 году заявил, что Telegram не передаст третьим лицам ключи шифрования. **Франция:** задержан 24.08.2024; 28.08.2024 предъявлены обвинения, судебный контроль; в марте 2025 года разрешён выезд. **РФ:** 29.07.2026 СМИ сообщили об обвинении в содействии терроризму и объявлении в розыск. По ru.wikipedia, 30.07.2026 он также внесён в перечень Росфинмониторинга (⚠ первичным источником не подтверждено) | Искатель, Маг | ⚠ | [53][54] |
-| Артемий Лебедев | ЖЖ с 2001 года, рубрика «Бизнес-линч» с публичной критикой чужого дизайна (закрыта в 2019). Иск «Аэрофлота» (2011). YouTube-канал заблокирован в 2023 году. С 10.10.2023 — директор по дизайну «ВКонтакте». На Украине: запрет въезда (2017), санкции (2023), СБУ объявила ему подозрение (2023) | Шут, Творец | ⚠ | [56] |
-| Сергей Шнуров | «Ленинград» (с 1997): сатира и обсценная лексика, концерты запрещались в ряде городов. Затем сопредседатель «Партии Роста» (с 2020), генпродюсер RTVI (2020–2022) | Шут | ⚠ | [55] |
-| Ксения Собчак | Путь от «Дома-2» к митингам 2011–2012 годов и выдвижению в президенты в 2018 году как «против всех» (1,68%). Шоу «Осторожно, Собчак» (2019). **В октябре 2022 года проходила подозреваемой по делу о вымогательстве у главы «Ростеха»;** её коллеги по делу осуждены в 2024 году | Шут, Любовник | ⚠ | [57] |
-| Евгений Чичваркин | Сооснователь «Евросети» (1997) с её эпатажными акциями. Уголовное дело 2009 года прекращено в 2011-м. **03.06.2022 Минюст РФ внёс его в реестр иностранных агентов** | Шут | ⚠ | [58][59] |
+| Олег Тиньков | Провокационная публичная манера, конфликты в Instagram с блогерами и компаниями. Книга «Я такой как все» (2010). Налоговое дело в США урегулировано выплатой $509 млн (2021), в октябре 2022 года вышел из гражданства РФ. **16.02.2024 Минюст РФ внёс его в реестр иностранных агентов** (по ru.wikipedia). И. Булыгина упоминает его как Бунтаря, без разбора | Explorer (Искатель) | ✅ | [52][67] |
+| Павел Дуров | В 2011 году отказал ФСБ в блокировке сообществ ВК. 27.05.2012 бросал из окна офиса самолётики из купюр. В 2014 году ушёл из ВК и уехал из РФ; в 2015 году заявил, что Telegram не передаст третьим лицам ключи шифрования. **Франция:** задержан 24.08.2024; 28.08.2024 предъявлены обвинения, судебный контроль; в марте 2025 года разрешён выезд. **РФ:** 29.07.2026 ФСБ сообщила об обвинении в содействии террористической деятельности (ч. 1.1 ст. 205.1 УК РФ) и о том, что он объявляется в международный розыск [68]; 30.07.2026 внесён в перечень террористов и экстремистов Росфинмониторинга [69] | Explorer (Искатель), Magician (Маг) | ⚠ | [53][54][68][69] |
+| Артемий Лебедев | ЖЖ с 2001 года, рубрика «Бизнес-линч» с публичной критикой чужого дизайна (закрыта в 2019). Иск «Аэрофлота» (2011). YouTube-канал заблокирован в 2023 году. С 10.10.2023 — директор по дизайну «ВКонтакте». На Украине: запрет въезда (2017), санкции (2023), СБУ объявила ему подозрение (2023). SberBusiness.live относит его к Творцу, «у которого также ярко выражен Бунтарь» | Creator (Творец) — ведущий по [66]; Jester (Шут) | ✅ (как выраженный вторичный) | [56][66] |
+| Сергей Шнуров | «Ленинград» (с 1997): сатира и обсценная лексика, концерты запрещались в ряде городов. Затем сопредседатель «Партии Роста» (с 2020), генпродюсер RTVI (2020–2022) | Jester (Шут) | ⚠ | [55] |
+| Ксения Собчак | Путь от «Дома-2» к митингам 2011–2012 годов и выдвижению в президенты в 2018 году как «против всех» (1,68%). Шоу «Осторожно, Собчак» (2019). В октябре 2022 года РБК со ссылкой на ТАСС и RT сообщил, что её подозревают по делу о вымогательстве (п. «б» ч. 3 ст. 163 УК РФ); потерпевший — должностное лицо «Ростеха» [70]. В 02.2024 по делу осуждены трое фигурантов, в том числе её коммерческий директор; в 09.2024 Мосгорсуд смягчил им сроки. Сведений о приговоре самой Собчак в источнике нет [57] | Jester (Шут), Lover (Любовник) | ⚠ | [57][70] |
+| Евгений Чичваркин | Сооснователь «Евросети» (1997) с её эпатажными акциями. Уголовное дело 2009 года прекращено в 2011-м. **03.06.2022 Минюст РФ внёс его в реестр иностранных агентов** | Jester (Шут) | ⚠ | [58][59] |
 
-О Тинькове: «Школа Продашь!» называет «Тинькова» в списке Бунтарей, но неясно, бренд это или персона [51]. Поэтому статус ⚠. Подробнее о личных брендах — в файле [личные бренды](../06-personal-brands.md).
+О Тинькове: «Школа Продашь!» называет «Тинькова» в списке Бунтарей, но неясно, бренд это или персона [51]. Прямую атрибуцию персоне даёт И. Булыгина, но без разбора [67]. Подробнее о личных брендах — в файле [личные бренды](../06-personal-brands.md).
 
 ## 9. Сочетания с другими архетипами
 Пропорции вида 70/20/10 — эвристики отдельных практиков, академического стандарта нет. Подробнее — в файле [сочетания](../03-combinations.md). Здесь проценты не назначаем.
@@ -352,13 +355,13 @@ Mark & Pearson пишут, что изображения Бунтаря быва
 ### 9.1 Рабочие пары
 | Пара | Как работает | Пример | Статус |
 |---|---|---|---|
-| Бунтарь + [Шут](09-jester.md) | юмор снимает агрессию и расширяет аудиторию | Liquid Death [24], Burger King [50], Шнуров [55] | ⚠ |
-| Бунтарь + [Творец](11-creator.md) | бунт ради создания нового. Творец формально стоит в противоположном квадранте, «Стабильность и контроль», но созидание даёт разрушению цель | Apple «Think different»: "constructive, independent Outlaw" [1, с. 20][13] | ⚠ |
-| Бунтарь + [Искатель](02-explorer.md) | свобода, дорога, побег из системы | Harley [1, с. 134], Брэнсон [28] | ⚠ |
-| Бунтарь + [Герой](04-hero.md) | бунт как борьба за ценность. Риск: Герою нужно восхищение, Бунтарю достаточно страха [1, с. 124] | Nike «Dream Crazy» [29]; Hands Remember — fdrv видит здесь «микс архетипов Героя и Бунтаря» [49] | ⚠ / ✅ [49] |
-| Бунтарь + [Маг](06-magician.md) | разрушить старое и показать трансформацию | Tesla, Маск [43][51]; Apple [1] | ⚠ |
-| Бунтарь + [Любовник](08-lover.md) | нарушение границ приличия, телесность | Calvin Klein [1, с. 125], Diesel [21], Madonna [41] | ⚠ |
-| Бунтарь + [Заботливый](10-caregiver.md) (редкая) | забота плюс позиция против индустрии | TheAct: fdrv называет это «осознанной многослойностью» [49] | ✅ [49] |
+| Outlaw (Бунтарь) + [Jester (Шут)](09-jester.md) | юмор снимает агрессию и расширяет аудиторию | Liquid Death [24], Burger King [50], Шнуров [55] | ⚠ |
+| Outlaw (Бунтарь) + [Creator (Творец)](11-creator.md) | бунт ради создания нового. Творец формально стоит в противоположном квадранте, «Стабильность и контроль», но созидание даёт разрушению цель | Apple «Think different»: "constructive, independent Outlaw" [1, с. 20][13] | ⚠ |
+| Outlaw (Бунтарь) + [Explorer (Искатель)](02-explorer.md) | свобода, дорога, побег из системы | Harley [1, с. 134], Брэнсон [28] | ⚠ |
+| Outlaw (Бунтарь) + [Hero (Герой)](04-hero.md) | бунт как борьба за ценность. Риск: Герою нужно восхищение, Бунтарю достаточно страха [1, с. 124] | Nike «Dream Crazy» [29]; Hands Remember — fdrv видит здесь «микс архетипов Героя и Бунтаря» [49] | ⚠ / ✅ [49] |
+| Outlaw (Бунтарь) + [Magician (Маг)](06-magician.md) | разрушить старое и показать трансформацию | Tesla, Маск [43][51]; Apple [1] | ⚠ |
+| Outlaw (Бунтарь) + [Lover (Любовник)](08-lover.md) | нарушение границ приличия, телесность | Calvin Klein [1, с. 125], Diesel [21], Madonna [41] | ⚠ |
+| Outlaw (Бунтарь) + [Caregiver (Заботливый / Служитель / Опекун)](10-caregiver.md) (редкая) | забота плюс позиция против индустрии | TheAct: fdrv называет это «осознанной многослойностью» [49] | ✅ [49] |
 
 ### 9.2 Триады (наша интерпретация ⚠)
 - **Apple:** Бунтарь (1984) → Творец («Think different») → Маг (продуктовая «магия»). Ведущий архетип со временем сменился [1][11][13].
@@ -436,65 +439,73 @@ Mark & Pearson пишут, что изображения Бунтаря быва
 Контекст законодательства и практики — в файле [русскоязычный рынок](../07-russian-market.md).
 
 ## 11. Источники
-1. Mark M., Pearson C. S. — «The Hero and the Outlaw: Building Extraordinary Brands Through the Power of Archetypes» (2001), McGraw-Hill; гл. 8 «The Outlaw», с. 123–139, а также с. 10, 13, 20, 41. Текст сверен по электронной копии. https://www.amazon.com/Hero-Outlaw-Building-Extraordinary-Archetypes/dp/0071364153 [П]
-2. Hartwell M., Chen J. C. — «Archetypes in Branding: A Toolkit for Creatives and Strategists» (2012), Adams Media, ISBN 9781440308185. https://www.simonandschuster.ca/authors/Margaret-Hartwell/2137770734 [П]
-3. SlideShare — «Archetypes in Branding» (презентация курса по книге Hartwell & Chen; семейство Rebel). https://www.slideshare.net/slideshow/archetypes-in-branding/49975573 [В]
-4. Spirituality & Practice — обзор книги C. Pearson «Awakening the Heroes Within» (1991). https://www.spiritualityandpractice.com/book-reviews/view/7073/awakening-the-heroes-within [В]
-5. The Desmond Company — «The Outlaw» (б. г.). https://www.thedesmondcompany.com/the-outlaw [Ш]
-6. Ebaq Design — «Outlaw Archetype» (б. г.). https://www.ebaqdesign.com/blog/outlaw-archetype [Ш]
-7. Astute — «Brand Archetypes: The Rebel» (б. г.). https://astute.co/brand-archetypes-the-rebel/ [Ш]
-8. The Opposite of Should — «The Outlaw Brand Archetype» (б. г.). https://www.theoppositeofshould.com/outlaw-brand-archetype [В]
-9. Moran K. / Nielsen Norman Group — «The Four Dimensions of Tone of Voice» (2016). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [Ш]
-10. Федеральный закон от 13.03.2006 № 38-ФЗ «О рекламе», ст. 5 (КонсультантПлюс). https://www.consultant.ru/document/cons_doc_LAW_58968/f67f81c57fdcdacc2643d19d59369f7e185e1156/ [П]
-11. Wikipedia — «1984 (advertisement)» (ред. 2026). https://en.wikipedia.org/wiki/1984_(advertisement) [В]
-12. Mental Floss — «How Apple's '1984' Super Bowl Ad Was Almost Canceled» (б. г.). https://www.mentalfloss.com/article/29867/how-apples-1984-ad-was-almost-canceled [В]
-13. Wikipedia — «Think different» (ред. 2026). https://en.wikipedia.org/wiki/Think_different [В]
-14. Wikipedia — «George Lois» (ред. 2026). https://en.wikipedia.org/wiki/George_Lois [В]
-15. Phaidon — «The creative brilliance of George Lois» (б. г.). https://www.phaidon.com/en-us/blogs/stories/the-creative-brilliance-of-george-lois [В]
-16. Salisbury Post — «Post Back: What do you think of Harley-Davidson's new slogan?» (2008). https://www.salisburypost.com/?p=26031 [В]
-17. RideApart — «Opinion: Harley's Screw It Ad Campaign Blows It» (б. г.). https://www.rideapart.com/features/259163/harley-launches-aposscrew-itapos-campaign-blows-it-instead/ [В]
-18. Marketing (Canada) — «Harley-Davidson unveils crowdsourced ad» (б. г.). https://marketingmag.ca/news/marketer-news/harley-davidson-unveils-crowdsourced-ad-22732 [Ш]
-19. Wikipedia — «Harley-Davidson» (ред. 2026). https://en.wikipedia.org/wiki/Harley-Davidson [В]
-20. Campaign — «Anomaly's Be Stupid lands Outdoor Grand Prix» (2010). https://www.campaignlive.co.uk/article/anomalys-stupid-lands-outdoor-grand-prix/1011675 [Ш]
-21. FashionUnited — «Be Stupid Diesel ads banned by ASA» (2010). https://fashionunited.uk/v1/fashion/be-stupid-diesel-ads-banned-by-asa/2010070910352 [Ш]
-22. Campaign Asia — «Santo scoops global Diesel ad account» (2010). https://www.campaignasia.com/article/santo-scoops-global-diesel-ad-account/3dj9ahc4h5dnt80imo3dvnrto3 [Ш]
-23. Business Wire — «Liquid Death closes $67 million in strategic financing… at $1.4 billion valuation» (2024). https://www.businesswire.com/news/home/20240310837019/en/Liquid-Death-closes-67-million-in-strategic-financing-including-top-distributors-at-1.4-billion-valuation [П]
-24. Wikipedia — «Liquid Death» (ред. 2026). https://en.wikipedia.org/wiki/Liquid_Death [В]
-25. Virgin.com — Richard Branson, «Fun times in New York's Square» (блог, б. г.). https://www.virgin.com/branson-family/richard-branson-blog/fun-times-in-new-yorks-square [П]
-26. Inc. — «Sir Richard Branson: "I fired the gun and the Coke sign exploded."» (б. г.). https://www.inc.com/eric-schurenberg/sir-richard-branson-i-fired-the-gun-and-the-coke-sign-exploded.html [Ш]
-27. Wikipedia — «Virgin Cola» (ред. 2026). https://en.wikipedia.org/wiki/Virgin_Cola [В]
-28. Wikipedia — «Richard Branson» (ред. 2026). https://en.wikipedia.org/wiki/Richard_Branson [В]
-29. Wikipedia — «Dream Crazy» (ред. 2026). https://en.wikipedia.org/wiki/Dream_Crazy [В]
-30. Wikipedia — «Colin Kaepernick» (ред. 2026). https://en.wikipedia.org/wiki/Colin_Kaepernick [В]
-31. CBS News — «Pepsi pulls Kendall Jenner protest ad after uproar» (2017). https://www.cbsnews.com/amp/news/pepsi-pulls-kendall-jenner-protest-ad-after-uproar/ [Ш]
-32. BeverageDaily — «Pepsi pulls Kendall Jenner ad, admitting it 'missed the mark'» (2017). https://beveragedaily.com/Article/2017/04/06/Pepsi-pulls-Kendall-Jenner-ad-admitting-it-missed-the-mark [Ш]
-33. Сноб — «В Reebok слоган „Пересядь с иглы мужского одобрения на мужское лицо“ назвали „не соответствующим стандартам“ бренда. Разработчика рекламы уволили» (2019). https://snob.ru/news/172255/ [Ш]
-34. Meduza — «„Пересядь с иглы царского угнетения на броневик“. Только мемы (ироничные!) — про феминистскую рекламу Reebok» (2019). https://meduza.io/shapito/2019/02/08/peresyad-s-igly-tsarskogo-ugneteniya-na-bronevik-tolko-memy-ironichnye-pro-feministskuyu-reklamu-reebok [Ш]
-35. Википедия — «Reebok» (ред. 2026). https://ru.wikipedia.org/wiki/Reebok [В]
-36. NPR / KPBS — «Vice Media, once worth $5.7 billion, files for bankruptcy» (2023). https://www.kpbs.org/news/news/economy/2023/05/15/vice-media-once-worth-5-7-billion-files-for-bankruptcy [Ш]
-37. Fortune — «Vice Media bankruptcy» (2023). https://fortune.com/2023/05/15/vice-media-bankruptcy [Ш]
-38. Wikipedia — «The Rebel Sell» (Heath J., Potter A., 2004). https://en.wikipedia.org/wiki/The_Rebel_Sell [В]
-39. Wikipedia — «Thomas Frank (political commentator)» (о книге «The Conquest of Cool», 1997). https://en.wikipedia.org/wiki/Thomas_Frank_(political_commentator) [В]
-40. Wikipedia — «Adidas Yeezy» (ред. 2026). https://en.wikipedia.org/wiki/Adidas_Yeezy [В]
-41. Wikipedia — «Madonna» (ред. 2026). https://en.wikipedia.org/wiki/Madonna [В]
-42. Wikipedia — «Banksy» (ред. 2026). https://en.wikipedia.org/wiki/Banksy [В]
-43. Wikipedia — «Elon Musk» (ред. 2026). https://en.wikipedia.org/wiki/Elon_Musk [В]
-44. Крячко А. (Plenum) / dsgners.ru — «Архетипы в маркетинге на примере диджитальных российских брендов» (2024). https://dsgners.ru/Plenum/5317-arhetipyi-v-marketinge-na-primere-didjitalnyih-brendov [Ш]
-45. Студия «ИСКРА» / dsgners.ru — «12 архетипов бренда в маркетинге: описания, примеры» (2025). https://dsgners.ru/iskra_st/10964-12-arhetipov-brenda-v-marketinge-opisaniya-primeryi [Ш]
-46. Craftum — «Архетипы бренда — 12 основных архетипов бренда» (б. г.). https://craftum.com/blog/arhetipy-brenda/ [В]
-47. awwwake — «12 основных архетипов бренда — что означают, из чего состоят, примеры» (б. г.). https://awwwake.ru/journal/arhetipy_junga [В]
-48. hr-mar.ru — «Архетип Бунтарь в маркетинге: образ, ценности и примеры» (б. г.). https://hr-mar.ru/blog/articles/arkhetipy-v-marketinge-buntar/ [В]
-49. fdrv.pro — «12 архетипов бренда: описание и примеры» (б. г.). https://fdrv.pro/blog/arhetipy-v-brendinge [В]
-50. Rookee — «Архетипы брендов — что это и как использовать» (б. г.). https://rookee.ru/blog/chto-takoe-arhetip-brenda/ [В]
-51. Солнцева А. / «Школа Продашь!» — «Как продают разные архетипы» (2025). https://prodasch.ru/blog/idealnii-otdel-prodazh/kak-prodayut-raznye-arkhetipy/ [В]
-52. Википедия — «Тиньков, Олег Юрьевич» (ред. 2026). https://ru.wikipedia.org/wiki/Тиньков,_Олег_Юрьевич [В]
-53. Википедия — «Дуров, Павел Валерьевич» (ред. 2026; ссылается на ТАСС от 29.07.2026). https://ru.wikipedia.org/wiki/Дуров,_Павел_Валерьевич [В]
-54. Wikipedia — «Pavel Durov» (ред. 2026; ссылается на пресс-релиз Tribunal de Paris от 28.08.2024, BBC, El País и AP). https://en.wikipedia.org/wiki/Pavel_Durov [В]
-55. Википедия — «Шнуров, Сергей Владимирович» (ред. 2026). https://ru.wikipedia.org/wiki/Шнуров,_Сергей_Владимирович [В]
-56. Википедия — «Лебедев, Артемий Андреевич» (ред. 2026). https://ru.wikipedia.org/wiki/Лебедев,_Артемий_Андреевич [В]
-57. Википедия — «Собчак, Ксения Анатольевна» (ред. 2026). https://ru.wikipedia.org/wiki/Собчак,_Ксения_Анатольевна [В]
-58. Википедия — «Чичваркин, Евгений Александрович» (ред. 2026). https://ru.wikipedia.org/wiki/Чичваркин,_Евгений_Александрович [В]
-59. Википедия — «Евросеть» (ред. 2026). https://ru.wikipedia.org/wiki/Евросеть [В]
-60. Википедия — «Burger King» (ред. 2026). https://ru.wikipedia.org/wiki/Burger_King [В]
-61. Wikipedia — «Burger King» (ред. 2026). https://en.wikipedia.org/wiki/Burger_King [В]
-62. Википедия — «Tele2 Россия» (ред. 2026). https://ru.wikipedia.org/wiki/Tele2_Россия [В]
+1. Mark, M., Pearson, C. S. *The Hero and the Outlaw*. McGraw-Hill, 2001, гл. 8 «The Outlaw», с. 123–139 [первоисточник]. С экземпляром владельца сверены: с. 2 (Мадонна), 9–10 (Levi's), 13 (рис. 1.1), 14 (оси), 123 (девиз), 124 (врезка полей и «also known as»), 125 (Calvin Klein), 129 («Levels of the Outlaw»), 131 (Hard Candy), 135–136 (Apple), 197 (подзаголовок в главе о Шуте). Остальные страницы (20, 41, 125–128, 133–134, 138–139) — из заметок октября, ⚠ страница не сверена с экземпляром владельца. Русские переводы: «Герой и бунтарь. Создание бренда с помощью архетипов». СПб.: Питер, 2005, серия «Маркетинг для профессионалов», 336 с., ISBN 5-94723-616-8; «Герой и бунтарь. Как использовать архетипы на пользу бизнесу и творчеству» / пер. А. Д. Сайфуллиной. М.: Бомбора, 2023, ISBN 978-5-04-172815-1 (переиздание — 512 с., ISBN 978-5-04-246600-7)
+2. Hartwell M., Chen J. C. — «Archetypes in Branding: A Toolkit for Creatives and Strategists» (2012), HOW Books (F+W Media), ISBN 9781440308185. https://www.simonandschuster.ca/authors/Margaret-Hartwell/2137770734 [первоисточник]
+3. SlideShare — «Archetypes in Branding» (презентация курса по книге Hartwell & Chen; семейство Rebel). https://www.slideshare.net/slideshow/archetypes-in-branding/49975573 [популярный]
+4. Spirituality & Practice — обзор книги C. Pearson «Awakening the Heroes Within» (1991). https://www.spiritualityandpractice.com/book-reviews/view/7073/awakening-the-heroes-within [популярный]
+5. The Desmond Company — «The Outlaw» (б. г.). https://www.thedesmondcompany.com/the-outlaw [профессиональный]
+6. Ebaq Design — «Outlaw Archetype» (б. г.). https://www.ebaqdesign.com/blog/outlaw-archetype [профессиональный]
+7. Astute — «Brand Archetypes: The Rebel» (б. г.). https://astute.co/brand-archetypes-the-rebel/ [профессиональный]
+8. The Opposite of Should — «The Outlaw Brand Archetype» (б. г.). https://www.theoppositeofshould.com/outlaw-brand-archetype [популярный]
+9. Moran K. / Nielsen Norman Group — «The Four Dimensions of Tone of Voice» (2016). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [профессиональный]
+10. Федеральный закон от 13.03.2006 № 38-ФЗ «О рекламе», ст. 5 (КонсультантПлюс). https://www.consultant.ru/document/cons_doc_LAW_58968/f67f81c57fdcdacc2643d19d59369f7e185e1156/ [первоисточник]
+11. Wikipedia — «1984 (advertisement)» (ред. 2026). https://en.wikipedia.org/wiki/1984_(advertisement) [популярный]
+12. Mental Floss — «How Apple's '1984' Super Bowl Ad Was Almost Canceled» (б. г.). https://www.mentalfloss.com/article/29867/how-apples-1984-ad-was-almost-canceled [популярный]
+13. Wikipedia — «Think different» (ред. 2026). https://en.wikipedia.org/wiki/Think_different [популярный]
+14. Wikipedia — «George Lois» (ред. 2026). https://en.wikipedia.org/wiki/George_Lois [популярный]
+15. Phaidon — «The creative brilliance of George Lois» (б. г.). https://www.phaidon.com/en-us/blogs/stories/the-creative-brilliance-of-george-lois [популярный]
+16. Salisbury Post — «Post Back: What do you think of Harley-Davidson's new slogan?» (2008). https://www.salisburypost.com/?p=26031 [популярный]
+17. RideApart — «Opinion: Harley's Screw It Ad Campaign Blows It» (б. г.). https://www.rideapart.com/features/259163/harley-launches-aposscrew-itapos-campaign-blows-it-instead/ [популярный]
+18. Marketing (Canada) — «Harley-Davidson unveils crowdsourced ad» (б. г.). https://marketingmag.ca/news/marketer-news/harley-davidson-unveils-crowdsourced-ad-22732 [профессиональный]
+19. Wikipedia — «Harley-Davidson» (ред. 2026). https://en.wikipedia.org/wiki/Harley-Davidson [популярный]
+20. Campaign — «Anomaly's Be Stupid lands Outdoor Grand Prix» (2010). https://www.campaignlive.co.uk/article/anomalys-stupid-lands-outdoor-grand-prix/1011675 [профессиональный]
+21. FashionUnited — «Be Stupid Diesel ads banned by ASA» (2010). https://fashionunited.uk/v1/fashion/be-stupid-diesel-ads-banned-by-asa/2010070910352 [профессиональный]
+22. Campaign Asia — «Santo scoops global Diesel ad account» (2010). https://www.campaignasia.com/article/santo-scoops-global-diesel-ad-account/3dj9ahc4h5dnt80imo3dvnrto3 [профессиональный]
+23. Business Wire — «Liquid Death closes $67 million in strategic financing… at $1.4 billion valuation» (2024). https://www.businesswire.com/news/home/20240310837019/en/Liquid-Death-closes-67-million-in-strategic-financing-including-top-distributors-at-1.4-billion-valuation [первоисточник]
+24. Wikipedia — «Liquid Death» (ред. 2026). https://en.wikipedia.org/wiki/Liquid_Death [популярный]
+25. Virgin.com — Richard Branson, «Fun times in New York's Square» (блог, б. г.). https://www.virgin.com/branson-family/richard-branson-blog/fun-times-in-new-yorks-square [первоисточник]
+26. Inc. — «Sir Richard Branson: "I fired the gun and the Coke sign exploded."» (б. г.). https://www.inc.com/eric-schurenberg/sir-richard-branson-i-fired-the-gun-and-the-coke-sign-exploded.html [профессиональный]
+27. Wikipedia — «Virgin Cola» (ред. 2026). https://en.wikipedia.org/wiki/Virgin_Cola [популярный]
+28. Wikipedia — «Richard Branson» (ред. 2026). https://en.wikipedia.org/wiki/Richard_Branson [популярный]
+29. Wikipedia — «Dream Crazy» (ред. 2026). https://en.wikipedia.org/wiki/Dream_Crazy [популярный]
+30. Wikipedia — «Colin Kaepernick» (ред. 2026). https://en.wikipedia.org/wiki/Colin_Kaepernick [популярный]
+31. CBS News — «Pepsi pulls Kendall Jenner protest ad after uproar» (2017). https://www.cbsnews.com/amp/news/pepsi-pulls-kendall-jenner-protest-ad-after-uproar/ [профессиональный]
+32. BeverageDaily — «Pepsi pulls Kendall Jenner ad, admitting it 'missed the mark'» (2017). https://beveragedaily.com/Article/2017/04/06/Pepsi-pulls-Kendall-Jenner-ad-admitting-it-missed-the-mark [профессиональный]
+33. Сноб — «В Reebok слоган „Пересядь с иглы мужского одобрения на мужское лицо“ назвали „не соответствующим стандартам“ бренда. Разработчика рекламы уволили» (2019). https://snob.ru/news/172255/ [профессиональный]
+34. Meduza — «„Пересядь с иглы царского угнетения на броневик“. Только мемы (ироничные!) — про феминистскую рекламу Reebok» (2019). https://meduza.io/shapito/2019/02/08/peresyad-s-igly-tsarskogo-ugneteniya-na-bronevik-tolko-memy-ironichnye-pro-feministskuyu-reklamu-reebok [профессиональный]
+35. Википедия — «Reebok» (ред. 2026). https://ru.wikipedia.org/wiki/Reebok [популярный]
+36. NPR / KPBS — «Vice Media, once worth $5.7 billion, files for bankruptcy» (2023). https://www.kpbs.org/news/news/economy/2023/05/15/vice-media-once-worth-5-7-billion-files-for-bankruptcy [профессиональный]
+37. Fortune — «Vice Media bankruptcy» (2023). https://fortune.com/2023/05/15/vice-media-bankruptcy [профессиональный]
+38. Wikipedia — «The Rebel Sell» (Heath J., Potter A., 2004). https://en.wikipedia.org/wiki/The_Rebel_Sell [популярный]
+39. Wikipedia — «Thomas Frank (political commentator)» (о книге «The Conquest of Cool», 1997). https://en.wikipedia.org/wiki/Thomas_Frank_(political_commentator) [популярный]
+40. Wikipedia — «Adidas Yeezy» (ред. 2026). https://en.wikipedia.org/wiki/Adidas_Yeezy [популярный]
+41. Wikipedia — «Madonna» (ред. 2026). https://en.wikipedia.org/wiki/Madonna [популярный]
+42. Wikipedia — «Banksy» (ред. 2026). https://en.wikipedia.org/wiki/Banksy [популярный]
+43. Wikipedia — «Elon Musk» (ред. 2026). https://en.wikipedia.org/wiki/Elon_Musk [популярный]
+44. Крячко А. (Plenum) / dsgners.ru — «Архетипы в маркетинге на примере диджитальных российских брендов» (2024). https://dsgners.ru/Plenum/5317-arhetipyi-v-marketinge-na-primere-didjitalnyih-brendov [профессиональный]
+45. Студия «ИСКРА» / dsgners.ru — «12 архетипов бренда в маркетинге: описания, примеры» (2025). https://dsgners.ru/iskra_st/10964-12-arhetipov-brenda-v-marketinge-opisaniya-primeryi [профессиональный]
+46. Craftum — «Архетипы бренда — 12 основных архетипов бренда» (б. г.). https://craftum.com/blog/arhetipy-brenda/ [популярный]
+47. awwwake — «12 основных архетипов бренда — что означают, из чего состоят, примеры» (б. г.). https://awwwake.ru/journal/arhetipy_junga [популярный]
+48. hr-mar.ru — «Архетип Бунтарь в маркетинге: образ, ценности и примеры» (б. г.). https://hr-mar.ru/blog/articles/arkhetipy-v-marketinge-buntar/ [популярный]
+49. fdrv.pro — «12 архетипов бренда: описание и примеры» (б. г.). https://fdrv.pro/blog/arhetipy-v-brendinge [популярный]
+50. Rookee — «Архетипы брендов — что это и как использовать» (б. г.). https://rookee.ru/blog/chto-takoe-arhetip-brenda/ [популярный]
+51. Солнцева А. / «Школа Продашь!» — «Как продают разные архетипы» (2025). https://prodasch.ru/blog/idealnii-otdel-prodazh/kak-prodayut-raznye-arkhetipy/ [популярный]
+52. Википедия — «Тиньков, Олег Юрьевич» (ред. 2026). https://ru.wikipedia.org/wiki/Тиньков,_Олег_Юрьевич [популярный]
+53. Википедия — «Дуров, Павел Валерьевич» (ред. 2026; события 2026 года — со ссылками на «Медузу» и 78.ru). https://ru.wikipedia.org/wiki/Дуров,_Павел_Валерьевич [популярный]
+54. Wikipedia — «Pavel Durov» (ред. 2026; ссылается на пресс-релиз Tribunal de Paris от 28.08.2024, BBC, El País и AP). https://en.wikipedia.org/wiki/Pavel_Durov [популярный]
+55. Википедия — «Шнуров, Сергей Владимирович» (ред. 2026). https://ru.wikipedia.org/wiki/Шнуров,_Сергей_Владимирович [популярный]
+56. Википедия — «Лебедев, Артемий Андреевич» (ред. 2026). https://ru.wikipedia.org/wiki/Лебедев,_Артемий_Андреевич [популярный]
+57. Википедия — «Собчак, Ксения Анатольевна» (ред. 2026). https://ru.wikipedia.org/wiki/Собчак,_Ксения_Анатольевна [популярный]
+58. Википедия — «Чичваркин, Евгений Александрович» (ред. 2026). https://ru.wikipedia.org/wiki/Чичваркин,_Евгений_Александрович [популярный]
+59. Википедия — «Евросеть» (ред. 2026). https://ru.wikipedia.org/wiki/Евросеть [популярный]
+60. Википедия — «Burger King» (ред. 2026). https://ru.wikipedia.org/wiki/Burger_King [популярный]
+61. Wikipedia — «Burger King» (ред. 2026). https://en.wikipedia.org/wiki/Burger_King [популярный]
+62. Википедия — «Tele2 Россия» (ред. 2026). https://ru.wikipedia.org/wiki/Tele2_Россия [популярный]
+63. Golden C. — «The 12 Common Archetypes» (сайт автора, дата не указана; перепечатка — jaced.com, 08.01.2014). http://www.treeoflifecounseling.life/essays/the_12_common_archetypes.html [популярный]
+64. Pearson C. S. — «The Pearson 12-Archetype System: Human Development and Evolution», carolspearson.com. https://www.carolspearson.com/about/the-pearson-12-archetype-system-human-development-and-evolution [первоисточник]
+65. Putnam K. — «The Maverick», kayeputnam.com (© 2026). https://kayeputnam.com/brand-archetypes/maverick [профессиональный]
+66. Карпова Е. / SberBusiness.live — «Искатель, Шут или Мудрец: как использовать архетипы в бизнесе» (24.06.2024). https://sberbusiness.live/publications/archetype [популярный]
+67. Булыгина И. / TenChat — «Не текстом единым живут блогеры: TenChat прошёл вебинар „Блогинг через архетипы“» (≈09.2025). https://tenchat.ru/media/3757216-ne-tekstom-yedinym-zhivut-blogery-tenchat-proshel-vebinar-bloging-cherez-arkhetipy [популярный]
+68. Meduza — «ФСБ обвинила Павла Дурова в содействии терроризму, его объявят в международный розыск» (29.07.2026; со ссылкой на «Интерфакс»). https://meduza.io/news/2026/07/29/fsb-obvinila-pavla-durova-v-sodeystvii-terrorizmu-ego-ob-yavyat-v-mezhdunarodnyy-rozysk [профессиональный]
+69. Meduza — «Павла Дурова внесли в перечень террористов и экстремистов Росфинмониторинга» (30.07.2026); то же в тот день сообщали РБК, «Интерфакс», «Ведомости», «Коммерсантъ». https://meduza.io/news/2026/07/30/pavla-durova-vnesli-v-perechen-terroristov-i-ekstremistov-rosfinmonitoringa [профессиональный]
+70. РБК — «ТАСС и RT узнали, что Собчак стала подозреваемой по делу о вымогательстве» (26.10.2022). https://www.rbc.ru/society/26/10/2022/635948f49a794741059d274c [профессиональный]
