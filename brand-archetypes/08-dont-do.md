@@ -22,14 +22,14 @@
 
 | Архетип | Файл | Кейсы в разделе 10 |
 |---|---|---|
-| Innocent (Невинный / Простодушный / Дитя) | [01-innocent.md](02-archetypes/01-innocent.md) | файл в работе |
+| Innocent (Невинный / Простодушный / Дитя) | [01-innocent.md](02-archetypes/01-innocent.md) | New Coke, Innocent Drinks, Dove, ИИ-ремейк Coca-Cola 2024, Johnson's Baby |
 | Explorer (Искатель) | [02-explorer.md](02-archetypes/02-explorer.md) | The North Face и Википедия, Man vs. Wild, Jeep Cherokee, Patagonia, Virginia Slims |
 | Sage (Мудрец) | [03-sage.md](02-archetypes/03-sage.md) | Arthur Andersen, The Economist, IBM Watson Health, McKinsey, Харари, Курпатов |
 | Hero (Герой) | [04-hero.md](02-archetypes/04-hero.md) | Calico, Nike, Gatorade, «Army of ONE», Писториус, Under Armour |
 | Outlaw (Бунтарь) | [05-outlaw.md](02-archetypes/05-outlaw.md) | Pepsi 2017, Reebok Россия, Diesel, Liquid Death, Virgin Cola, adidas × Ye, Vice |
 | Magician (Маг) | [06-magician.md](02-archetypes/06-magician.md) | электромобиль Dyson, TON, «Марафон желаний», «The Secret» |
 | Regular Guy/Gal, Everyman (Славный малый) | [07-everyman.md](02-archetypes/07-everyman.md) | Gap, Bud Light, «ВкусВилл», Saturn, Levi's |
-| Lover (Любовник) | [08-lover.md](02-archetypes/08-lover.md) | файл в работе |
+| Lover (Любовник) | [08-lover.md](02-archetypes/08-lover.md) | Victoria's Secret, Calvin Klein, Dolce & Gabbana, «Мотив», «ВкусВилл» |
 | Jester (Шут) | [09-jester.md](02-archetypes/09-jester.md) | Burger King UK, Burger King Россия, Paddy Power, Mint Mobile, M&M's |
 | Caregiver (Заботливый / Служитель / Опекун) | [10-caregiver.md](02-archetypes/10-caregiver.md) | Peloton, Nestlé, TOMS, Johnson & Johnson, Pampers |
 | Creator (Творец) | [11-creator.md](02-archetypes/11-creator.md) | LEGO, Apple «Crush!», Adobe, Etsy |
@@ -209,9 +209,9 @@
 - **Урок.** Прежде чем менять ключевой визуальный актив, проверьте узнаваемость на полке с реальными покупателями.
 
 #### 4.1.5. Jaguar, «Copy Nothing» (2024) — ✅ (архетип 2001 года), диагноз ⚠
-- **Что сделали.** 19.11.2024 марка показала ролик с новым логотипом и айдентикой, но без автомобиля. Теглайн — «Copy Nothing» («Ничего не копируй»), стиль — «exuberant modernism» («буйный модернизм»). 04.12.2024 на Miami Art Week представили концепт Type 00. Перезапуск как электрической марки намечен на 2026 год [20].
-- **Реакция и последствия.** Мнения разделились. Среди критиков — Илон Маск, Стивен Колберт и Найджел Фарадж, звучали обвинения в «going woke». Другие называли кампанию «genius» [20]. Продажи 2025 года упали на 97,5%, но Википедия связывает это с остановкой выпуска моделей, а не с кампанией [20]. Gerry McGovern руководил редизайном; в 03.2026 JLR подтвердила его уход [21].
-- **Диагноз.** В 2001 году Марк и Пирсон писали: «Jaguar is, overall, a Lover brand» («Jaguar в целом — бренд Любовника») [1, гл. 15] ✅. Оценка: бренд резко прыгнул к Творцу и Бунтарю без продукта на рынке. Здесь сошлись обещание без подкрепления (§2.3) и резкая смена (§2.8). Окончательный итог спорный: рынок оценит кампанию после выхода автомобилей ⚠.
+- **Что сделали.** 19.11.2024 марка показала ролик с новым логотипом и айдентикой, но без автомобиля. Теглайн — «Copy Nothing» («Ничего не копируй»), стиль — «exuberant modernism» («буйный модернизм»). В начале декабря 2024 года на Miami Art Week представили концепт Type 00: пресс-релиз JLR датирован 03.12.2024 [67], в Википедии стоит 04.12 [20]. Перезапуск как электрической марки намечен на 2026 год [20].
+- **Реакция и последствия.** Мнения разделились. Среди критиков — Илон Маск, Стивен Колберт и Найджел Фарадж, звучали обвинения в «going woke». Другие называли кампанию «genius» [20]. Цифра −97,5% относится к одному месяцу: в апреле 2025 года Jaguar зарегистрировал в Европе 49 машин против 1961 годом ранее (данные ACEA в пересказе Motor1) [68]. Википедия обобщает её до «продаж 2025 года» и связывает падение с остановкой выпуска моделей, а не с кампанией [20]. Gerry McGovern руководил редизайном; в 03.2026 JLR подтвердила его уход [21].
+- **Диагноз.** В 2001 году Марк и Пирсон писали: «Jaguar is, overall, a Lover brand» («Jaguar в целом — бренд Любовника») [1, гл. 15 ⚠ глава не сверена с экземпляром владельца: в справочной базе фраза отмечена и при проверке главы о Любовнике, и главы о Правителе] ✅. Оценка: бренд резко прыгнул к Творцу и Бунтарю без продукта на рынке. Здесь сошлись обещание без подкрепления (§2.3) и резкая смена (§2.8). Окончательный итог спорный: рынок оценит кампанию после выхода автомобилей ⚠.
 - **Урок.** Новый архетип показывайте вместе с продуктом, который его доказывает.
 
 #### 4.1.6. Cracker Barrel, логотип (2025) — ⚠
@@ -227,7 +227,7 @@
 
 #### 4.1.7. Peloton, «The Gift That Gives Back» (2019) — ⚠
 - **Что сделали.** В ноябре 2019 года вышел ролик: муж дарит жене велотренажёр, она год ведёт видеодневник и говорит, что «didn't realize how much this would change me» («не представляла, насколько это меня изменит») [26].
-- **Реакция и последствия.** Зрители прочитали сюжет так, будто муж недоволен её внешностью [26]. 04.12.2019 акции падали внутри дня до −10% [25]. The Guardian в заголовке писал о потере $1,5 млрд стоимости [26]. Peloton ответил, что ролик рассказывает о «fitness and wellness journey» («пути к фитнесу и здоровью») [26]. Aviation Gin выпустил пародию с той же актрисой [26].
+- **Реакция и последствия.** Зрители прочитали сюжет так, будто муж недоволен её внешностью [26]. По Bloomberg в перепечатке Fortune от 04.12.2019, акции падали внутри дня до −10%, сильнее всего за два месяца [25]. The Guardian в заголовке писал о потере $1,5 млрд стоимости [26]. Peloton ответил, что ролик рассказывает о «fitness and wellness journey» («пути к фитнесу и здоровью») [26]. Aviation Gin выпустил пародию с той же актрисой [26].
 - **Диагноз.** Сюжет заботы-подарка обернулся контролем — это ловушка Заботливого «entrapment of others» («закабаление других») [1, с. 210]. Подробно — [10-caregiver.md](02-archetypes/10-caregiver.md), §10.
 - **Урок.** Проверьте, кто в сюжете герой и кто принимает решение.
 
@@ -470,7 +470,7 @@
 3. Golden, C. — «The 12 Common Archetypes» (перепечатка jaced.com, 2014). http://www.treeoflifecounseling.life/essays/the_12_common_archetypes.html [популярный]
 4. Stikkelorum, R. (Verve), The Brand Identity — «Verve's Roman Stikkelorum candidly explores the shortcomings of brand archetypes and golden circles» (2023). https://the-brandidentity.com/insight/verves-roman-stikkelorum-candidly-explores-the-shortcomings-of-brand-archetypes-and-golden-circles [профессиональный]
 5. Яппарова И., vc.ru — «Что не так с архетипами?» (2024). https://vc.ru/1129215-chto-ne-tak-s-arhetipami [профессиональный]
-6. Студия Deza, Sostav — «Архетипы в брендинге: удочка или крючок?» (2025). https://www.sostav.ru/blogs/283812/65584 [популярный]
+6. Студия Deza, Sostav — «Архетипы в брендинге: удочка или крючок?» (2025). https://www.sostav.ru/blogs/283812/65584 [профессиональный]
 7. Соколова Е. («Опыт бренда»), Sostav — «Архетип бренда. Как не превратить маркетинг в астрологию» (2026). https://www.sostav.ru/blogs/288649/93766 [профессиональный]
 8. Дяченко А., Sostav — «О личном бренде, CJM, бренд-архетипах и айдентике» (2023). https://www.sostav.ru/blogs/261743/41286 [профессиональный]
 9. Пилиповец О., MyBusiness.by — «Архетипы основателя и бизнеса» (2026). https://mybusiness.by/2026/tpost/archetypes-founder-business [популярный]
@@ -497,9 +497,9 @@
 30. CBS News — «H&M stores in South Africa stormed over monkey hoodie» (2018). https://www.cbsnews.com/news/h-m-stores-south-africa-stormed-over-monkey-hoodie [профессиональный]
 31. Wikipedia — «H&M» (2026). https://en.wikipedia.org/wiki/H%26M [популярный]
 32. hr-mar.ru — «Архетипы в маркетинге. Славный малый» (2026). https://hr-mar.ru/blog/articles/arkhetipy-v-marketinge-slavnyy-malyy/ [популярный]
-33. Громов А., Inc. Russia — «"Не просто имидж, а характер": как понять, к какому из 12 архетипов относится ваш бренд» (2025). https://incrussia.ru/share/12-arheyipov/ [популярный]
-34. Фёдоров М. — «12 архетипов бренда: описание и примеры», fdrv.pro (дата не указана). https://fdrv.pro/blog/arhetipy-v-brendinge [популярный]
-35. Gromov Branding — «Архетипы бренда: полный гайд с примерами российских и мировых компаний» (дата не указана). https://gromovbranding.ru/branding-blog/arhetipy-brenda-polnyy-gayd-primerami-rossiyskih-mirovyh [популярный]
+33. Громов А., Inc. Russia — «"Не просто имидж, а характер": как понять, к какому из 12 архетипов относится ваш бренд» (2025). https://incrussia.ru/share/12-arheyipov/ [профессиональный]
+34. Фёдоров М. — «12 архетипов бренда: описание и примеры», fdrv.pro (дата не указана). https://fdrv.pro/blog/arhetipy-v-brendinge [профессиональный]
+35. Gromov Branding — «Архетипы бренда: полный гайд с примерами российских и мировых компаний» (дата не указана). https://gromovbranding.ru/branding-blog/arhetipy-brenda-polnyy-gayd-primerami-rossiyskih-mirovyh [профессиональный]
 36. Крячко А. (Plenum), dsgners.ru — «Архетипы в маркетинге на примере диджитальных российских брендов» (2024). https://dsgners.ru/Plenum/5317-arhetipyi-v-marketinge-na-primere-didjitalnyih-brendov [профессиональный]
 37. Sostav — «Reebok назвал скандальную российскую рекламу несоответствующей стандартам бренда» (2019). https://www.sostav.ru/publication/reebok-nazval-skandalnuyu-rossijskuyu-reklamu-nesootvetstvuyushchej-standartam-brenda-35634.html [профессиональный]
 38. «Ведомости» — о кампании #нивкакиерамки (2019). https://www.vedomosti.ru/business/news/2019/02/11/793813-nivkakieramki [профессиональный]
@@ -531,3 +531,5 @@
 64. Wikipedia — «Goop (company)» (2026). https://en.wikipedia.org/wiki/Goop_(company) [популярный]
 65. Булыгина И., TenChat — «Блогинг через архетипы: как решить ключевую проблему общения и быть услышанным» (2025). https://tenchat.ru/media/3750005-bloging-cherez-arkhetipy-kak-reshit-klyuchevuyu-problemu-obscheniya-i-byt-uslyshannym [популярный]
 66. On Branding Podcast (Ebaq Design), эп. 17, гость Kaye Putnam (дата не указана). https://ebaqdesign.com/podcast/archetypes-branding [профессиональный]
+67. JLR Media — «Jaguar arrives at Miami Art Week», пресс-релиз (03.12.2024). https://media.jlr.com/jaguar/en-us/news/2024/12/jaguar-arrives-miami-art-week [первоисточник]
+68. Motor1 — «New Jaguar Registrations Were Hilariously Low Last Month» (05.2025; данные ACEA за 04.2025). https://www.motor1.com/news/760854/jaguar-terrible-registration-numbers/ [профессиональный]

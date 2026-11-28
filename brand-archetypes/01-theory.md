@@ -550,7 +550,7 @@
 24. Carol S. Pearson — «PMAI re-release» (05.2020). https://www.carolspearson.com/wp-imort-2/pmai-re-release [первоисточник]
 25. Blandin K., Marr H. K., Pearson C. S. — «PMAI Manual», CAPT (2021). https://cdn.prod.website-files.com/5fc7fbb375805cc285353295/65d8ffa286160b97014347f7_PMAI_Manual_2021-1.pdf [первоисточник]
 26. StoryWell — «Purchase the PMAI»; главная страница. https://www.storywell.com/purchase-the-pmai.htm ; https://www.storywell.com/ [первоисточник]
-27. Open Library (данные Библиотеки Конгресса) — Pearson C. S., Marr H. K. «PMAI Manual» (CAPT, 2003); «Introduction to Archetypes» (CAPT, 2002). https://openlibrary.org/books/OL11503426M ; https://openlibrary.org/books/OL20009488M [профессиональный]
+27. Open Library (данные Библиотеки Конгресса) — Pearson C. S., Marr H. K. «PMAI Manual» (CAPT, 2003); «Introduction to Archetypes» (CAPT, 2002). (библиографическая запись, без ссылки на копию) [профессиональный]
 28. Литрес — Пирсон К. «Пробуждение внутреннего героя. 12 архетипов…», МИФ, пер. А. Багрянцевой (2024), ознакомительный фрагмент. https://www.litres.ru/book/carol-s-pearson-2/probuzhdenie-vnutrennego-geroya-12-arhetipov-kotorye-pom-70498927/chitat-onlayn/ [первоисточник]
 
 **Марк и Пирсон и русские переводы**

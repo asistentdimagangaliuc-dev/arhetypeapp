@@ -57,12 +57,12 @@
 - *Качественная часть.* Марк и Пирсон советуют этнографию («spending time with the target customer in his or her environment» — проводить время с клиентом в его среде), визуальные проективные методики и лэддеринг: подъём от атрибутов продукта к ценностям [1].
 - *Проективный вопрос.* Пример из книги: «If salty snacks were a film star, who would they be?» («Если бы солёные снеки были кинозвездой, кем бы они были?») [1].
 - *Количественная часть.* Анкета 3.3 в режимах «как есть глазами клиентов» и «как видит команда», плюс выбор прилагательных из 5.2.
-- *Итог.* Ответ на шаг «Know Your Customer»: какие мотивы по осям «принадлежность — независимость» и «стабильность — мастерство» (см. [01-theory.md](01-theory.md)) актуальны для вашего сегмента и его жизненного этапа [1].
+- *Итог.* Ответ на шаг «Know Your Customer»: какие мотивы по осям Belonging/People ↔ Independence/Self-Actualization и Stability/Control ↔ Risk/Mastery [1, с. 14] (см. [01-theory.md](01-theory.md)) актуальны для вашего сегмента и его жизненного этапа [1].
 
 **Этап 3. Воркшоп.** Сценарий — в 3.2. Ключевое правило: решение по архетипу принимает ЛПР лично, в комнате. Делегированное решение потом не исполняется.
 
 **Этап 4. Выбор триады.**
-- *Позиция первоисточника.* Марк и Пирсон рекомендуют «identifying the most appropriate and effective single archetype for your brand» («найти один наиболее подходящий и действенный архетип для бренда») [1]. Схема «ведущий + вторичный + акцентный» — позднейшая практика консультантов. Её авторство и пропорции разобраны в [03-combinations.md](03-combinations.md); академического стандарта пропорций нет.
+- *Позиция первоисточника.* Марк и Пирсон рекомендуют «identifying the most appropriate and effective single archetype for your brand» («найти один наиболее подходящий и действенный архетип для бренда») [1, с. 300]; норма — «one—and only one—archetype» [1, с. 42]. Пара «primary / secondary» у них — результат измерения BAV [1, с. 26], а во времени меняется уровень архетипа, а не сам архетип [1, с. 300, 304]. Хартвелл и Чен допускают 2–3 архетипа: «ядро» плюс «крылья» [5, гл. 6]. Схема «ведущий + вторичный + акцентный» — позднейшая практика консультантов. Её авторство и пропорции разобраны в [03-combinations.md](03-combinations.md); академического стандарта пропорций нет.
 - *Порядок выбора.* Сначала ведущий архетип, затем вторичный: он поддерживает ведущего, а не спорит с ним. Акцентный — последним, это «специя» в одной-двух точках.
 - *Проверки перед решением:*
   - правда продукта (шаг «Substance» [1]);
@@ -109,10 +109,10 @@
 - **Стандартизированной анкеты в книге нет.** В доступном нам тексте нет ни опросника, ни приложения с ним. Есть пятиступенчатый метод (гл. 16 «The Artichoke») с вопросами к каждому шагу, исследовательские техники и диагностические вопросы для организаций (гл. 20) [1].
   - Пример вопроса из гл. 20: «If this were a setting for a play or movie, what would it be called?» («Если бы это было место действия пьесы или фильма, как бы оно называлось?»).
   - Ещё вопросы оттуда же: что люди больше всего ценят в организации и что в ней трудно [1].
-- **Количественная часть — BAV.** Young & Rubicam BrandAsset Valuator, по книге: «75 investigations conducted in 33 countries», «over 120,000 consumers» (75 исследований в 33 странах, более 120 000 потребителей).
+- **Количественная часть — BAV.** Young & Rubicam BrandAsset Valuator, по книге: «75 investigations conducted in 33 countries» (75 исследований в 33 странах; по журналу сверки с экземпляром владельца — также более 13 000 брендов, с. 26). Цифра «over 120,000 consumers» ⚠ с экземпляром владельца не сверена; в пересказе Researchscape (2011) — более 120 000 респондентов.
   - Архетип вычисляется по весам «some 48 descriptive attributes» — около 48 описательных атрибутов.
   - Оценки нормируются внутри бренда и между брендами («Scores are normalized within and across brands»).
-  - Каждый бренд получает процентиль по каждому архетипу [1].
+  - Каждый бренд получает процентиль по каждому архетипу [1, с. 26].
   - Методика доступна только через владельца данных BAV.
 - **Вывод для практика.** Фраза «анкета из книги Марк и Пирсон» неточна. Анкета для людей — это PMAI. Для бренда берите метод из книги и стройте собственные инструменты: анкету 3.3 и прилагательные 5.2.
 
@@ -122,7 +122,7 @@
 - **Отчёты.** Core Report и Expanded Report; результаты сохраняются в личном кабинете, специалисты могут заказывать пакеты прохождений [2].
 - **Цена.** На доступных страницах не указана [2][4]. В Buros за $15 продаётся рецензия на тест, а не сам тест [3].
 - **Достоверность.** Автор называет PMAI «the world's first scientifically validated archetype assessment tool» («первым в мире научно валидированным инструментом оценки архетипов»). Издание 2020 года опирается на данные пользователей с 2003 года, но коэффициентов надёжности на странице нет [2]. Независимая рецензия вышла в The Sixteenth Mental Measurements Yearbook [3]; её текст мы не получили.
-- **Число пунктов.** На официальных страницах не указано. Неофициальный «тест на 12 архетипов» на psychiatry-test.ru содержит 72 вопроса со шкалой из пяти пунктов, но PMAI не называет [14]. ⚠ Соответствие оригиналу не подтверждено.
+- **Число пунктов и психометрика.** На страницах продажи не указаны, но есть в руководстве PMAI (2021): 72 пункта, по 6 на каждую из 12 шкал, 5-балльная шкала Ликерта; процентили по базе более 13 000 записей в отчёте не показываются числами; результат — 3 «внутренних союзника», 8 «сундук», 1 «слепое пятно»; альфы шкал около 0,58–0,82, тест-ретест не проводился [45]. Неофициальный «тест на 12 архетипов» на psychiatry-test.ru тоже содержит 72 вопроса со шкалой из пяти пунктов, но PMAI не называет [14]. ⚠ Соответствие содержания оригиналу не подтверждено.
 - **Русский язык.** Официальной русской версии мы не нашли. Psytests.org публикует свой перевод (2023) Heroic Myth Index (Pearson, 1991) и PMAI [13]; статус лицензии неизвестен.
 - **Как применять в брендинге:**
   - для личного бренда — как вход в разговор об архетипе человека, см. [06-personal-brands.md](06-personal-brands.md);
@@ -134,7 +134,7 @@
 - **Авторы.** Маргарет Хартвелл — автор и исследователь, Джошуа Чен — сокреативный директор и продюсер. Издатель — HOW Books (по странице Credits) [5].
 - **Доступность на 15.10.2026.** Физическая колода в магазине авторов — «Out of Stock», цифровые изображения карт — $399 [5]. Книга продаётся у книжных ритейлеров, прайс-цена $45 (по сводке листингов; ISBN 9781440308185).
 - **Как использовать.** Обзор BrandKnew называет комплект «highly participatory approach to brand development» — подходом к разработке бренда с высокой вовлечённостью участников [6]. На практике это сортировка карт на воркшопе: «мы / точно не мы / хотим стать» (упражнение 3 в 3.2).
-- **Подархетипы.** Структура из 60 карт обсуждается в [01-theory.md](01-theory.md). На сайте авторов она не раскрыта.
+- **Подархетипы.** Структура из 60 карт обсуждается в [01-theory.md](01-theory.md). На сайте авторов она не раскрыта, но в книге (сверено по экземпляру владельца) это 12 семейств по 5 архетипов; правило смешивания — «ядро + крылья», 2–3 архетипа на бренд [5, гл. 6].
 - **Достоверность.** Это фасилитационный инструмент, не тест.
 - **Если колоды нет**, сделайте 12 своих карт формата A6. На каждой: канон RU + EN; девиз из файла архетипа в [02-archetypes/](02-archetypes/); 3 прилагательных из словаря 5.2; 3 изображения без логотипов брендов, чтобы не подталкивать участников; «тень» одним словом (см. [08-dont-do.md](08-dont-do.md)).
 
@@ -170,7 +170,7 @@
 
 | Методика | Кто | Суть | Что взять в работу | Оговорки |
 |---|---|---|---|---|
-| Архетипическая идентичность в BAV | M. Mark вместе с Young & Rubicam [1] | опрос потребителей по ~48 атрибутам → процентиль бренда по каждому архетипу; «чёткость» — отставание второго архетипа от первого на 10%+ [1] | идею порога чёткости (см. 3.3 и 5.3) | данные и веса проприетарные |
+| Архетипическая идентичность в BAV | M. Mark вместе с Young & Rubicam [1, с. 26] | опрос потребителей по ~48 атрибутам → процентиль бренда по каждому архетипу; «чёткость» — отставание второго архетипа от первого на 10%+ [1, с. 30] | идею порога чёткости (см. 3.3 и 5.3) | данные и веса проприетарные |
 | Пятишаговый метод «Artichoke» | Марк и Пирсон [1] | биография → правда продукта → конкуренты → клиент → «brand bank» | структуру аудита и воркшопа | качественный метод |
 | Колода из 60 карт | Hartwell & Chen [5] | соучастная сортировка образов | упражнение 3 воркшопа | физическая колода закончилась |
 | PMAI + IBM-KCIS | Pearson, CAPT [2] | личность + культура организации | соответствие бренда и культуры (гл. 20 у Марк и Пирсон [1]) | платно, на английском |
@@ -338,20 +338,20 @@
 
 **Ключ подсчёта**
 
-| Архетип | Утверждения | Мотивационная ось |
+| Архетип | Утверждения | Мотивационная ось (подписи по книге, с. 14) |
 |---|---|---|
-| Простодушный | 1, 16, 31 | Независимость и самореализация |
-| Искатель | 5, 20, 35 | Независимость и самореализация |
-| Мудрец | 9, 13, 28 | Независимость и самореализация |
-| Герой | 2, 17, 32 | Риск и мастерство |
-| Бунтарь | 6, 21, 36 | Риск и мастерство |
-| Маг | 10, 24, 27 | Риск и мастерство |
-| Славный малый | 3, 18, 33 | Принадлежность и наслаждение |
-| Любовник | 7, 22, 25 | Принадлежность и наслаждение |
-| Шут | 11, 14, 29 | Принадлежность и наслаждение |
-| Заботливый | 4, 19, 34 | Стабильность и контроль |
-| Творец | 8, 23, 26 | Стабильность и контроль |
-| Правитель | 12, 15, 30 | Стабильность и контроль |
+| Innocent (Невинный / Простодушный / Дитя) | 1, 16, 31 | Independence/Self-Actualization |
+| Explorer (Искатель) | 5, 20, 35 | Independence/Self-Actualization |
+| Sage (Мудрец) | 9, 13, 28 | Independence/Self-Actualization |
+| Hero (Герой) | 2, 17, 32 | Risk/Mastery |
+| Outlaw (Бунтарь) | 6, 21, 36 | Risk/Mastery |
+| Magician (Маг) | 10, 24, 27 | Risk/Mastery |
+| Regular Guy/Gal, Everyman (Славный малый) | 3, 18, 33 | Belonging/People |
+| Lover (Любовник) | 7, 22, 25 | Belonging/People |
+| Jester (Шут) | 11, 14, 29 | Belonging/People |
+| Caregiver (Заботливый / Служитель / Опекун) | 4, 19, 34 | Stability/Control |
+| Creator (Творец) | 8, 23, 26 | Stability/Control |
+| Ruler (Правитель) | 12, 15, 30 | Stability/Control |
 
 **Расчёт:**
 1. **Сырой балл архетипа.** S = сумма трёх ответов (от 3 до 15).
@@ -656,18 +656,18 @@
 
 | Архетип | Сюжет / действие | Свет и настроение палитры | Композиция | Избегать |
 |---|---|---|---|---|
-| Простодушный | простые радости, утро, открытая улыбка | мягкий дневной свет, светлые тона, много воздуха | фронтально, симметрия | приторность, стоковая «идеальность» |
-| Искатель | человек в пути, вполоборота к горизонту | естественный свет, золотой час, землистые тона | общий план, горизонт | открытки, селфи-позы |
-| Мудрец | изучение, книги, данные, разговор | ровный нейтральный свет, сдержанная палитра | упорядоченно, крупные детали | клише «доска с формулами» |
-| Герой | усилие, преодоление, момент рывка | контрастный направленный свет | нижний ракурс, диагонали | милитаризм без повода, победа без усилия |
-| Бунтарь | жест несогласия, нарушенный порядок, город | жёсткий свет, высокий контраст | неровный кадр, зерно, обрезка | насилие, вандализм, оскорбительные символы |
-| Маг | момент превращения «до/после», свечение | драматичный свет, глубокие тона, блики | центральный объект, глубина | дешёвые «искры», чудо без механики |
-| Славный малый | обычные люди, кухня, двор, компания | бытовой естественный свет, тёплые нейтральные | на уровне глаз, репортажно | карикатурная «народность», глянец |
-| Любовник | близость, прикосновение, фактуры | тёплый мягкий свет, глубокие тёплые тона | крупный план, малая глубина резкости | объективация, вульгарность |
-| Шут | неожиданная ситуация, абсурдная деталь | яркий ровный свет, насыщенные цвета | смещённая композиция, гипербола | унижение, шутки над уязвимыми |
-| Заботливый | помощь руками, укрывание, поддержка | тёплый мягкий свет | двое в кадре, близкая дистанция | жалость, беспомощный клиент |
-| Творец | руки в работе, процесс, материалы | свет мастерской, натуральные фактуры | вид сверху, детали инструментов | «творческий хаос» без результата |
-| Правитель | порядок, архитектура, безупречные детали | ровный холодный свет, тёмные глубокие тона | симметрия, центр, простор | высокомерие, роскошь ради роскоши |
+| Innocent (Невинный / Простодушный / Дитя) | простые радости, утро, открытая улыбка | мягкий дневной свет, светлые тона, много воздуха | фронтально, симметрия | приторность, стоковая «идеальность» |
+| Explorer (Искатель) | человек в пути, вполоборота к горизонту | естественный свет, золотой час, землистые тона | общий план, горизонт | открытки, селфи-позы |
+| Sage (Мудрец) | изучение, книги, данные, разговор | ровный нейтральный свет, сдержанная палитра | упорядоченно, крупные детали | клише «доска с формулами» |
+| Hero (Герой) | усилие, преодоление, момент рывка | контрастный направленный свет | нижний ракурс, диагонали | милитаризм без повода, победа без усилия |
+| Outlaw (Бунтарь) | жест несогласия, нарушенный порядок, город | жёсткий свет, высокий контраст | неровный кадр, зерно, обрезка | насилие, вандализм, оскорбительные символы |
+| Magician (Маг) | момент превращения «до/после», свечение | драматичный свет, глубокие тона, блики | центральный объект, глубина | дешёвые «искры», чудо без механики |
+| Regular Guy/Gal, Everyman (Славный малый) | обычные люди, кухня, двор, компания | бытовой естественный свет, тёплые нейтральные | на уровне глаз, репортажно | карикатурная «народность», глянец |
+| Lover (Любовник) | близость, прикосновение, фактуры | тёплый мягкий свет, глубокие тёплые тона | крупный план, малая глубина резкости | объективация, вульгарность |
+| Jester (Шут) | неожиданная ситуация, абсурдная деталь | яркий ровный свет, насыщенные цвета | смещённая композиция, гипербола | унижение, шутки над уязвимыми |
+| Caregiver (Заботливый / Служитель / Опекун) | помощь руками, укрывание, поддержка | тёплый мягкий свет | двое в кадре, близкая дистанция | жалость, беспомощный клиент |
+| Creator (Творец) | руки в работе, процесс, материалы | свет мастерской, натуральные фактуры | вид сверху, детали инструментов | «творческий хаос» без результата |
+| Ruler (Правитель) | порядок, архитектура, безупречные детали | ровный холодный свет, тёмные глубокие тона | симметрия, центр, простор | высокомерие, роскошь ради роскоши |
 
 **Midjourney** (англоязычный промпт). Синтаксис параметров меняется между версиями; сверяйте с официальной документацией docs.midjourney.com: в ходе проверки она была недоступна. Наличие функции Style Reference подтверждено [32].
 
@@ -781,18 +781,18 @@
 
 | Архетип | Прилагательные |
 |---|---|
-| Простодушный | честный, простой, светлый |
-| Искатель | свободный, любопытный, независимый |
-| Мудрец | экспертный, вдумчивый, объективный |
-| Герой | смелый, целеустремлённый, сильный |
-| Бунтарь | дерзкий, непокорный, провокационный |
-| Маг | вдохновляющий, преображающий, удивительный |
-| Славный малый | свой, практичный, дружелюбный |
-| Любовник | чувственный, страстный, изысканный |
-| Шут | весёлый, остроумный, озорной |
-| Заботливый | участливый, поддерживающий, бережный |
-| Творец | креативный, оригинальный, мастерский |
-| Правитель | статусный, авторитетный, безупречный |
+| Innocent (Невинный / Простодушный / Дитя) | честный, простой, светлый |
+| Explorer (Искатель) | свободный, любопытный, независимый |
+| Sage (Мудрец) | экспертный, вдумчивый, объективный |
+| Hero (Герой) | смелый, целеустремлённый, сильный |
+| Outlaw (Бунтарь) | дерзкий, непокорный, провокационный |
+| Magician (Маг) | вдохновляющий, преображающий, удивительный |
+| Regular Guy/Gal, Everyman (Славный малый) | свой, практичный, дружелюбный |
+| Lover (Любовник) | чувственный, страстный, изысканный |
+| Jester (Шут) | весёлый, остроумный, озорной |
+| Caregiver (Заботливый / Служитель / Опекун) | участливый, поддерживающий, бережный |
+| Creator (Творец) | креативный, оригинальный, мастерский |
+| Ruler (Правитель) | статусный, авторитетный, безупречный |
 
 ### 5.3 Индексы (формулы проекта)
 
@@ -871,8 +871,8 @@
 
 | Источник | Что показал | Ограничения |
 |---|---|---|
-| Марк и Пирсон, анализ BAV (Young & Rubicam) [1] | 50 «известных и уважаемых» брендов, 1993–1999. Две равные группы: «чёткие» (второй архетип ниже первого на 10%+) и «размытые» (в пределах 10%). «The MVA of those brands strongly aligned with a single archetype rose by 97% more than the MVA of confused brands» — MVA брендов, чётко связанных с одним архетипом, вырос на 97% больше, чем у размытых. EVA «чётких» рос на 66% быстрее [1] | корреляция; выборка сильных брендов; алгоритм и данные проприетарные; не рецензировалось; связь автора с Y&R. «На 97% больше» — относительное сравнение групп, а не рост стоимости на 97% |
-| BAV как база | 75 исследований в 33 странах, >120 000 потребителей, ~48 атрибутов (по книге) [1] | данные на 2001 год |
+| Марк и Пирсон, анализ BAV (Young & Rubicam) [1, с. 30] | 50 «известных и уважаемых» брендов, 1993–1999. Две равные группы: «чёткие» (второй архетип ниже первого на 10%+) и «размытые» (в пределах 10%). «The MVA of those brands strongly aligned with a single archetype rose by 97% more than the MVA of confused brands» — MVA брендов, чётко связанных с одним архетипом, вырос на 97% больше, чем у размытых. EVA «чётких» рос на 66% быстрее [1] | корреляция; выборка сильных брендов; алгоритм и данные проприетарные; не рецензировалось; связь автора с Y&R. «На 97% больше» — относительное сравнение групп, а не рост стоимости на 97% |
+| BAV как база | 75 исследований в 33 странах, ~48 атрибутов (по книге, с. 26); «>120 000 потребителей» ⚠ не сверено с экземпляром владельца [1] | данные на 2001 год |
 | PMAI [2][3] | заявлена научная валидация; рецензия в 16-м MMY | измеряет личность, не бренд; текст рецензии не получен |
 | Шкала Аакер (1997) [18] | валидированная 5-факторная шкала брендовой личности | архетипов в ней нет; только якорь |
 | NN/g (2016/2023) [17] | 4 измерения тона и метод проверки тона на пользователях | не про архетипы, но годится для ToV-слоя |
@@ -952,47 +952,48 @@
 
 ## Источники
 
-1. Mark M., Pearson C. S. — «The Hero and the Outlaw: Building Extraordinary Brands Through the Power of Archetypes». New York: McGraw-Hill (2001). Гл. 2 (BAV, с. 26–30), 16, 18–21; текст сверен по цифровой копии, URL издателя не проверялся [П]
-2. Carol S. Pearson — «Archetypal Assessments: Pearson-Marr Archetype Indicator®» (сайт автора, б. г.). https://carolspearson.com/about/archetypal-assessment-pearson-marr-archetype-indicator-r [П]
-3. Buros Center for Testing, University of Nebraska–Lincoln — «Pearson-Marr Archetype Indicator®» (карточка рецензии, The Sixteenth Mental Measurements Yearbook). https://marketplace.unl.edu/buros/pearson-marr-archetype-indicatorr.html [Ш]
-4. StoryWell (CAPT) — главная страница: PMAI, покупка и прохождение (2026). https://www.storywell.com/ [П]
-5. Hartwell M., Chen J. C. — сайт «Archetypes in Branding: A Toolkit for Creatives and Strategists»: главная, Credits, Shop (2012–2026). http://www.archetypesinbranding.com/ ; http://www.archetypesinbranding.com/the-book ; http://www.archetypesinbranding.com/shop [П]
-6. BrandKnew — «Archetypes in Branding: A Toolkit for Creatives and Strategists» (обзор, 2018). https://www.brandknewmag.com/book-review/archetypes-in-branding-a-toolkit-for-creatives-and-strategists/ [В]
-7. Kaye Putnam — «Brand Archetype Quiz» (2026). https://kayeputnam.com/quiz/ [Ш]
-8. IDRlabs — «Archetype Test» (б. г.). https://www.idrlabs.com/archetype/test.php [В]
-9. Алина Адт — «Тест на архетипы личности и бренда: Бренд-Личность» (б. г.). https://alinaadt.ru/archetypes [Ш]
-10. Brandme Academy — «Тест на архетип» (2026). https://archetypes.brandme.academy/ [Ш]
-11. Trofimov & Brands — «Тест на архетип бренда» (б. г.). https://trofimovstudio.com/brand [Ш]
-12. Ника Зебра — «Тот самый тест на 12 архетипов» (б. г.; по описанию в поисковой выдаче). https://nikazebra.ru/test [В]
-13. Psytests.org — «Тест на 12 архетипов» (перевод 2023). https://psytests.org/typo/hero.html [В]
-14. Psychiatry-test.ru — «Тест на 12 архетипов личности онлайн» (б. г.). https://psychiatry-test.ru/test/test-na-12-arhetipov/ [В]
-15. «Ясно» (slozhno.live) — «Тест на архетип личности по Юнгу и Пирсон» (б. г.; по описанию в поисковой выдаче). https://slozhno.live/tests/arhetip/ [В]
-16. Kokoc — «Архетипы бренда: что это + примеры 12 образов бренда» (б. г.; по описанию в поисковой выдаче). https://kokoc.com/blog/arhetipy-brenda/ [В]
-17. Moran K. / Nielsen Norman Group — «The Four Dimensions of Tone of Voice» (2016, обновлено 2023). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [Ш]
-18. Aaker J. — «Dimensions of Brand Personality», Journal of Marketing Research 34: 347–356 (1997). https://www.gsb.stanford.edu/faculty-research/publications/dimensions-brand-personality [П]
-19. Wikipedia — «Positioning (marketing)» (шаблон позиционирования со ссылкой на G. Moore, «Crossing the Chasm», 1991) (2026). https://en.wikipedia.org/wiki/Positioning_(marketing) [В]
-20. Wikipedia — «Clotaire Rapaille» (2026). https://en.wikipedia.org/wiki/Clotaire_Rapaille [В]
-21. Popsters — сервис аналитики контента в соцсетях (2026). https://popsters.ru/ [П]
-22. Brand Analytics — система мониторинга и анализа соцмедиа и СМИ (2026). https://brandanalytics.ru/ [П]
-23. «Медиалогия» — мониторинг СМИ и соцмедиа (2026). https://www.mlg.ru/ [П]
-24. YouScan — «AI-powered Social Listening for Deep Consumer Insights» (2026). https://youscan.io/ [П]
-25. Brandwatch — платформа consumer intelligence и social listening (2026). https://www.brandwatch.com/ [П]
-26. Google Ads Help — «About Brand Lift» (2026). https://support.google.com/google-ads/answer/9049825 [П]
-27. IPA — Binet L., Field P. «The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies» (2013). https://ipa.co.uk/knowledge/publications-reports/the-long-and-the-short-of-it-balancing-short-and-long-term-marketing-strategies [Ш]
-28. Википедия — «YandexGPT» (Alice AI) (2026). https://ru.wikipedia.org/wiki/YandexGPT [В]
-29. Википедия — «GigaChat» (2026). https://ru.wikipedia.org/wiki/GigaChat [В]
-30. Kandinsky Lab — «Kandinsky 5.0», репозиторий GitHub (2025–2026). https://github.com/ai-forever/Kandinsky-5 [П]
-31. Википедия — «Шедеврум» (2026). https://ru.wikipedia.org/wiki/Шедеврум [В]
-32. Wikipedia — «Midjourney» (2026). https://en.wikipedia.org/wiki/Midjourney [В]
-33. Anthropic — «Prompting best practices» (документация Claude, 2026). https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices [П]
-34. U.S. Copyright Office — «Copyright and Artificial Intelligence, Part 2: Copyrightability» (29.01.2025). https://www.copyright.gov/ai/ [П]
-35. EU Artificial Intelligence Act — «Article 50: Transparency Obligations for Providers and Deployers of Certain AI Systems» (текст регламента, 2024; применяется с 02.08.2026). https://artificialintelligenceact.eu/article/50/ [П]
-36. КонсультантПлюс — Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных» (ред. 2026). https://www.consultant.ru/document/cons_doc_LAW_61801/ [П]
-37. Википедия — «Miro (RealtimeBoard)» (со ссылками на rb.ru 11.03.2022, РБК 14.08.2024, «Коммерсантъ» 21.08.2024) (2026). https://ru.wikipedia.org/wiki/Miro_(RealtimeBoard) [В]
-38. Википедия — «Canva» (со ссылками на «Коммерсантъ» и BFM.ru) (2026). https://ru.wikipedia.org/wiki/Canva [В]
-39. Wikipedia — «Figma» (2026). https://en.wikipedia.org/wiki/Figma [В]
-40. Wikipedia — «Notion (productivity software)» (2026). https://en.wikipedia.org/wiki/Notion_(productivity_software) [В]
-41. «Холст» — онлайн-доска (2026). https://holst.so/ [П]
-42. Penpot — open-source платформа для дизайна (2026). https://penpot.app/ [П]
-43. TEAMLY (QSOFT) — платформа базы знаний (2026). https://teamly.ru/ [П]
-44. Википедия — «Т-Банк» (2026). https://ru.wikipedia.org/wiki/Т-Банк [В]
+1. Mark, M., Pearson, C. S. *The Hero and the Outlaw: Building Extraordinary Brands Through the Power of Archetypes*. McGraw-Hill, 2001 [первоисточник]. Сверено с журналом чтения экземпляра владельца: оси — с. 14; гл. 2, BAV — с. 26 (метод, primary / secondary), с. 30 (правило 10 %, 97 % / 66 %); «one—and only one» — с. 42; гл. 16 «The Artichoke» — с. 265–285; гл. 17 — с. 286–304 (смена уровня архетипа — с. 300, 304); гл. 18 (March of Dimes) — с. 305–314; гл. 20 — с. 344–356; гл. 21 — с. 357–375. ⚠ Точные страницы цитат внутри глав 16, 18, 20, 21 не сверены с экземпляром владельца.
+2. Carol S. Pearson — «Archetypal Assessments: Pearson-Marr Archetype Indicator®» (сайт автора, б. г.). https://carolspearson.com/about/archetypal-assessment-pearson-marr-archetype-indicator-r [первоисточник]
+3. Buros Center for Testing, University of Nebraska–Lincoln — «Pearson-Marr Archetype Indicator®» (карточка рецензии, The Sixteenth Mental Measurements Yearbook). https://marketplace.unl.edu/buros/pearson-marr-archetype-indicatorr.html [профессиональный]
+4. StoryWell (CAPT) — главная страница: PMAI, покупка и прохождение (2026). https://www.storywell.com/ [первоисточник]
+5. Hartwell M., Chen J. C. *Archetypes in Branding: A Toolkit for Creatives and Strategists*. HOW Books, 2012, гл. 6 (правило «core / dominant + wings», 2–3 архетипа; сверено по экземпляру владельца в справочной базе исследования); сайт книги: главная, Credits, Shop (2012–2026). http://www.archetypesinbranding.com/ ; http://www.archetypesinbranding.com/the-book ; http://www.archetypesinbranding.com/shop [первоисточник]
+6. BrandKnew — «Archetypes in Branding: A Toolkit for Creatives and Strategists» (обзор, 2018). https://www.brandknewmag.com/book-review/archetypes-in-branding-a-toolkit-for-creatives-and-strategists/ [популярный]
+7. Kaye Putnam — «Brand Archetype Quiz» (2026). https://kayeputnam.com/quiz/ [профессиональный]
+8. IDRlabs — «Archetype Test» (б. г.). https://www.idrlabs.com/archetype/test.php [популярный]
+9. Алина Адт — «Тест на архетипы личности и бренда: Бренд-Личность» (б. г.). https://alinaadt.ru/archetypes [профессиональный]
+10. Brandme Academy — «Тест на архетип» (2026). https://archetypes.brandme.academy/ [профессиональный]
+11. Trofimov & Brands — «Тест на архетип бренда» (б. г.). https://trofimovstudio.com/brand [профессиональный]
+12. Ника Зебра — «Тот самый тест на 12 архетипов» (б. г.; по описанию в поисковой выдаче). https://nikazebra.ru/test [популярный]
+13. Psytests.org — «Тест на 12 архетипов» (перевод 2023). https://psytests.org/typo/hero.html [популярный]
+14. Psychiatry-test.ru — «Тест на 12 архетипов личности онлайн» (б. г.). https://psychiatry-test.ru/test/test-na-12-arhetipov/ [популярный]
+15. «Ясно» (slozhno.live) — «Тест на архетип личности по Юнгу и Пирсон» (б. г.; по описанию в поисковой выдаче). https://slozhno.live/tests/arhetip/ [популярный]
+16. Kokoc — «Архетипы бренда: что это + примеры 12 образов бренда» (б. г.; по описанию в поисковой выдаче). https://kokoc.com/blog/arhetipy-brenda/ [популярный]
+17. Moran K. / Nielsen Norman Group — «The Four Dimensions of Tone of Voice» (2016, обновлено 2023). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [профессиональный]
+18. Aaker J. — «Dimensions of Brand Personality», Journal of Marketing Research 34: 347–356 (1997). https://www.gsb.stanford.edu/faculty-research/publications/dimensions-brand-personality [первоисточник]
+19. Wikipedia — «Positioning (marketing)» (шаблон позиционирования со ссылкой на G. Moore, «Crossing the Chasm», 1991) (2026). https://en.wikipedia.org/wiki/Positioning_(marketing) [популярный]
+20. Wikipedia — «Clotaire Rapaille» (2026). https://en.wikipedia.org/wiki/Clotaire_Rapaille [популярный]
+21. Popsters — сервис аналитики контента в соцсетях (2026). https://popsters.ru/ [первоисточник]
+22. Brand Analytics — система мониторинга и анализа соцмедиа и СМИ (2026). https://brandanalytics.ru/ [первоисточник]
+23. «Медиалогия» — мониторинг СМИ и соцмедиа (2026). https://www.mlg.ru/ [первоисточник]
+24. YouScan — «AI-powered Social Listening for Deep Consumer Insights» (2026). https://youscan.io/ [первоисточник]
+25. Brandwatch — платформа consumer intelligence и social listening (2026). https://www.brandwatch.com/ [первоисточник]
+26. Google Ads Help — «About Brand Lift» (2026). https://support.google.com/google-ads/answer/9049825 [первоисточник]
+27. IPA — Binet L., Field P. «The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies» (2013). https://ipa.co.uk/knowledge/publications-reports/the-long-and-the-short-of-it-balancing-short-and-long-term-marketing-strategies [профессиональный]
+28. Википедия — «YandexGPT» (Alice AI) (2026). https://ru.wikipedia.org/wiki/YandexGPT [популярный]
+29. Википедия — «GigaChat» (2026). https://ru.wikipedia.org/wiki/GigaChat [популярный]
+30. Kandinsky Lab — «Kandinsky 5.0», репозиторий GitHub (2025–2026). https://github.com/ai-forever/Kandinsky-5 [первоисточник]
+31. Википедия — «Шедеврум» (2026). https://ru.wikipedia.org/wiki/Шедеврум [популярный]
+32. Wikipedia — «Midjourney» (2026). https://en.wikipedia.org/wiki/Midjourney [популярный]
+33. Anthropic — «Prompting best practices» (документация Claude, 2026). https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices [первоисточник]
+34. U.S. Copyright Office — «Copyright and Artificial Intelligence, Part 2: Copyrightability» (29.01.2025). https://www.copyright.gov/ai/ [первоисточник]
+35. EU Artificial Intelligence Act — «Article 50: Transparency Obligations for Providers and Deployers of Certain AI Systems» (текст регламента, 2024; применяется с 02.08.2026). https://artificialintelligenceact.eu/article/50/ [первоисточник]
+36. КонсультантПлюс — Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных» (ред. 2026). https://www.consultant.ru/document/cons_doc_LAW_61801/ [первоисточник]
+37. Википедия — «Miro (RealtimeBoard)» (со ссылками на rb.ru 11.03.2022, РБК 14.08.2024, «Коммерсантъ» 21.08.2024) (2026). https://ru.wikipedia.org/wiki/Miro_(RealtimeBoard) [популярный]
+38. Википедия — «Canva» (со ссылками на «Коммерсантъ» и BFM.ru) (2026). https://ru.wikipedia.org/wiki/Canva [популярный]
+39. Wikipedia — «Figma» (2026). https://en.wikipedia.org/wiki/Figma [популярный]
+40. Wikipedia — «Notion (productivity software)» (2026). https://en.wikipedia.org/wiki/Notion_(productivity_software) [популярный]
+41. «Холст» — онлайн-доска (2026). https://holst.so/ [первоисточник]
+42. Penpot — open-source платформа для дизайна (2026). https://penpot.app/ [первоисточник]
+43. TEAMLY (QSOFT) — платформа базы знаний (2026). https://teamly.ru/ [первоисточник]
+44. Википедия — «Т-Банк» (2026). https://ru.wikipedia.org/wiki/Т-Банк [популярный]
+45. Blandin K., Marr H. K., Pearson C. S. — «PMAI Manual» (CAPT, 2021), гл. 2–5: 72 пункта, процентили, категории 3 / 8 / 1, надёжность шкал. https://cdn.prod.website-files.com/5fc7fbb375805cc285353295/65d8ffa286160b97014347f7_PMAI_Manual_2021-1.pdf [первоисточник]

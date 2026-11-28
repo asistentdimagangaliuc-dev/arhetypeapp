@@ -13,7 +13,7 @@
 ### Cited Findings
 - Пять шагов (Figure 6.1): Step One «Searching for Brand Soul» — работать как «biographer», вопросы «Who created it, and why? What was going on in the broader culture at the time?»; Step Two «Searching for Brand Substance» — «Is the brand's role functional or value expressive for its users?»; Step Three «Finding the Competitive Leverage» — «Have any brands stumbled into archetypal territory? If so, which archetypes?», «How well are the competitors supporting and living up to their archetypes?», «Is everyone in the category expressing the same one or two archetypes?»; Step Four «Know Your Customer»; Step Five «Staying on Course» — «brand bank»: каждое действие «deposits» или «withdraws» смысл — Mark & Pearson, The Hero and the Outlaw, McGraw-Hill 2001, гл. 16 (текст сверен по цифровой копии: https://silo.pub/the-hero-and-the-outlaw-building-extraordinary-brands-through-the-power-of-archetypes.html — неофициальная копия, в «Источники» главы не выносится)
 - Исследовательские техники: этнография («spending time with the target customer in his or her environment»), «Visually based projective techniques often prove useful», лэддеринг от атрибутов к ценностям, проективный вопрос «If salty snacks were a film star, who would they be?» — там же, гл. 16, 19
-- «Our approach recommends identifying the most appropriate and effective single archetype for your brand.» — там же, гл. 19
+- «Our approach recommends identifying the most appropriate and effective single archetype for your brand.» — там же, гл. 17, с. 300 (исправлено 28.11.2026: было «гл. 19»; с. 300 входит в гл. 17, с. 286–304, по журналу B)
 - Стратегия и суть бренда «should be well thought out and articulated in writing, so that it can be passed on to all of the stakeholders»; нужна «infrastructure in place to communicate that meaning to all stakeholders» — там же, гл. 16
 - «Brands are trusted to the degree that everything they do is consistent.» Аудит должен охватывать логотип, слоган, дизайн продукта, упаковку, выкладку, сайт — там же, гл. 18 (кейс March of Dimes)
 - March of Dimes: набор «One Voice», чтобы сотрудники на местах усвоили словарь Героя — там же, гл. 18
@@ -155,3 +155,26 @@
 
 ### Gaps
 - Отраслевых норм частоты пересмотра архетипа не найдено. Сроки в главе даны как рекомендации проекта.
+
+## Сверка с B (партия 3), 28.11.2026
+
+Сверено с журналом покрытия книги и `03-blends.md` B (PMAI, Hartwell & Chen). Веб-поисков — 0.
+
+**Mark & Pearson**
+- Источник [1] был помечен «текст сверен по цифровой копии»; URL не было. Переоформлен библиографически, со страницами по журналу B: оси с. 14; BAV с. 26 и 30; «one—and only one» с. 42; гл. 16 с. 265–285; гл. 17 с. 286–304; гл. 18 с. 305–314; гл. 20 с. 344–356; гл. 21 с. 357–375. Точные страницы цитат внутри глав 16, 18, 20, 21 помечены ⚠.
+- В заметках цитата «identifying the most appropriate and effective single archetype…» была отнесена к гл. 19. По журналу B с. 300 — это гл. 17. Исправлено.
+- Этап 4: к позиции «один архетип» добавлено по B: «one—and only one» (с. 42), primary / secondary как результат BAV (с. 26), смена уровня во времени (с. 300, 304) и позиция Хартвелл и Чена «ядро + крылья», 2–3 архетипа (гл. 6).
+- BAV: страницы 26 и 30 добавлены в 4 места. «Over 120,000 consumers» в журнале B не встречается (там — «13 000+ брендов», с. 26; 120 000 респондентов у Researchscape, 2011). Поставлен ⚠.
+- Оси в анкете 3.3 и на этапе 2 приведены к книжным подписям (с. 14).
+
+**PMAI и Hartwell & Chen (по B)**
+- «Число пунктов на официальных страницах не указано» дополнено данными руководства PMAI 2021: 72 пункта, по 6 на шкалу, шкала Ликерта из 5 пунктов, процентили скрыты, категории 3 / 8 / 1, альфы около 0,58–0,82, без тест-ретеста. Источник [45]. Совпадение «72 вопроса» у psychiatry-test.ru отмечено, соответствие содержания осталось ⚠.
+- Hartwell & Chen: «структура на сайте не раскрыта» дополнено данными книги — 12 семейств по 5, правило «ядро + крылья» (гл. 6). Источник [5] дополнен библиографией книги.
+
+**Пропорции.** Своих схем в главе нет, только ссылки на 03 и правило «роли, а не проценты». Расхождений нет.
+
+**Атрибуции ✅/⚠.** Глава методическая, примеров с маркерами нет. Изменений нет.
+
+**Факты.** Т-Банк (Википедия, WebFetch 28.11.2026): 05.06.2024 — переименование, 02.2024 — щит с «Т», в статье есть указание, что банк объявил о ребрендинге после внесения О. Тинькова в реестр иноагентов (последовательность событий, а не причина). Совпадает с текстом. Статус взят из Википедии, новых проверок не было.
+
+**Нормализация.** EN (RU / RU) — 36 ячеек первого столбца. Метки [П] / [Ш] / [В] заменены на полные. Добавлен источник 45. Ссылки на 01, 02-archetypes/, 03–08 ведут на существующие файлы.

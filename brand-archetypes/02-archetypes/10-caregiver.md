@@ -345,7 +345,7 @@
 ## 11. Источники
 
 1. Mark, M., Pearson, C. S. *The Hero and the Outlaw*. McGraw-Hill, 2001, гл. 13 «The Caregiver», с. 209–226 [первоисточник]. С экземпляром владельца сверены: с. 14 (оси), 18 (рис. 1.4), 209 (девиз и примеры), 210 (врезка полей), 215 («Levels of the Caregiver»), 274–275 (Dove и Ivory). ⚠ Страницы не сверены с экземпляром владельца: 33, 40, 83, 226, 270–277 (кроме 274–275), 302–303, 309–315, 345–346, 351, 366 и рис. 7.6–7.7
-2. Hartwell M., Chen J. C. — «Archetypes in Branding: A Toolkit for Creatives and Strategists», HOW Books (2012). https://openlibrary.org/isbn/9781440308185 [первоисточник]
+2. Hartwell M., Chen J. C. — «Archetypes in Branding: A Toolkit for Creatives and Strategists», HOW Books (2012). ISBN 9781440308185 [первоисточник]
 3. Weekly Brand Strategist — «Week 66: Archetypes» (б. г.). https://weeklybrandstrategist.substack.com/p/week-66-archetypes [популярный]
 4. Ebaq Design — «The Caregiver Archetype in 2026: 10 Branding Examples» (2026). https://www.ebaqdesign.com/blog/caregiver-archetype [профессиональный]
 5. Moran K., Nielsen Norman Group — «The Four Dimensions of Tone of Voice» (2016). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [профессиональный]
