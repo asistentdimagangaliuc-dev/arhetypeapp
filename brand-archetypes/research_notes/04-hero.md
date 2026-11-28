@@ -246,3 +246,29 @@
 - «Army of ONE» Лунц критиковал за противоречие командной работе — [Wikipedia](https://en.wikipedia.org/wiki/Be_All_You_Can_Be)
 - Gatorade снял claim «12× быстрее воды» — [Wikipedia](https://en.wikipedia.org/wiki/Gatorade)
 - Under Armour, 2017: высказывание CEO поставило под вопрос лояльность амбассадоров — [Wikipedia](https://en.wikipedia.org/wiki/Under_Armour)
+
+## Сверка с B (партия 3), 28.11.2026
+
+Книга в октябре читалась по скану archive.org. Сверено с карточкой B `02-cards/04-hero.md` и журналом `_notes/books/the-hero-and-the-outlaw-coverage.md`.
+
+**Поля и страницы Mark & Pearson**
+- Поля врезки совпадают с B: Desire, Goal, Fear «weakness, vulnerability, "wimping out"», Strategy, Trap, Gifts — с. 106–107; синонимы и «Levels» — с. 107. Страницы добавлены в файл.
+- **«being a "chicken"».** У К. Голдена это поле Greatest fear **Героя**: «weakness, vulnerability, being a "chicken"». Проверено по перепечатке с указанием автора (writerswrite.co.za); jaced.com и оригинал недоступны (блокировка и 503). В книге этого нет. Карточка B `04-hero.md` права. Журнал покрытия B (п. 8) и карточка B `07-regular-guy.md` ошибочно относят фразу к Славному малому (Weakness). У Голдена поле Weakness Славного малого — «losing one's own self in an effort to blend in…». В наш файл добавлена пометка о происхождении популярной версии, источник [48].
+- Источник [1]: удалён URL archive.org. Исправлены страницы: March of Dimes — с. 308–315 → **гл. 18, с. 305–314**; Y&R BAV — с. 28 → **гл. 2, с. 26, 30**. Nike — с. 109 подтверждена по B, а с. 108, 110–111 и 300 помечены ⚠. U.S. Army и FedEx (с. 111–113) — ⚠.
+- Ось: «Risk & Mastery» → книжная Risk/Mastery (с. 14), часть III — с. 101.
+- Hartwell & Chen: состав семейства Hero (Athlete, Liberator, Rescuer, Warrior) подтверждён по книге (журнал B, гл. 5). Фраза «текст книги не проверен» исправлена.
+- В этих заметках 13 ссылок на archive.org превращены в текстовые ссылки без URL.
+
+**Атрибуции ✅/⚠**
+- Повышены до ✅ по B: Under Armour (Kaye Putnam «strength and performance», также WEDEX, ClickUp) — источник [44]; Серена Уильямс (Ebaq: среди амбассадоров Nike-Героя) — источник [47].
+- Понижений нет.
+
+**Спорные факты (веб)**
+- **Under Armour «I Will What I Want» и Droga5 — подтверждено.** Пресс-релиз Under Armour на PR Newswire от 31.07.2014: «Under Armour worked with NYC-based creative agency Droga5»; Мисти Коупленд в главном ролике. Оба ⚠ сняты, источник [45].
+- **Nike «Dream Crazy»: 31 % или 27 %.** Верны обе цифры, но они про разное:
+  - +31 % онлайн-продаж — данные Edison Trends (электронные чеки) с воскресенья перед Днём труда по вторник после; годом ранее рост был +17 %. Источник — NBC News, 10.09.2018 [46].
+  - +27 % онлайн-заказов г/г — Википедия (Nike, Inc.), источник цифры там не назван; по выдаче поиска, это окно Bloomberg «воскресенье — среда» ⚠.
+  - В файле теперь указаны обе цифры с окнами. Формулировка «акции −2,2 % **за неделю**» исправлена: у Википедии просто «stock price fell 2.2%», срока там нет.
+- Проверено и совпадает (Википедия): Серена Уильямс вернулась в 2026 г. (в статье раздел «2026: Return to tennis»); Гоггинс «In 2026… reenlisted in the US Air Force at the age of 51»; Роналду — «over 980 official senior career goals», пять «Золотых мячей», «led Al-Nassr to the league title in 2026».
+- Нормализация: H1 → «# Hero (Герой)». Первое упоминание, ссылки, столбец вторичного архетипа, таблицы §9.1–9.3 приведены к «EN (RU)». Метки заменены (43 замены).
+- Веб-поисков по этому файлу — 3 (Edison Trends, Under Armour, Голден).

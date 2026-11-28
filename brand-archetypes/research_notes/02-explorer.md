@@ -145,7 +145,7 @@
 
 **Выборочная проверка фактов (веб)**
 - «Go Anywhere, Do Anything.®» (Jeep) подтверждён официальной историей бренда (jeep.com.au/history.html; бренд возводит слоган к 1940-м). ⚠ снят, добавлен источник [42].
-- «Belong Anywhere» (Airbnb) подтверждён: пост Брайана Чески «Belong Anywhere» на Medium от 16.07.2014; знак Bélo (DesignStudio, по Design Week). Добавлен в строку Airbnb, источник [43].
+- «Belong Anywhere» (Airbnb) подтверждён: пост Брайана Чески «Belong Anywhere» на Medium от 16.07.2014; знак Bélo (DesignStudio — по выдаче поиска, Design Week). Добавлен в строку Airbnb, источник [43].
 - «Be a Hero» (GoPro): Campaign India 07.10.2013 называет так ролик GoPro, источник [44]. Статус постоянного слогана (в логотипе, #BeAHero) подтверждают только блоги, поэтому ⚠.
 - REI #OptOutside (Retail Dive, 21.06.2016): Promo & Activation Grand Prix и Gold Lion, One Show Best of Show, более 175 организаций, веб-продажи +26 %. Метрика «1,4 млн» — это «hits», а не упоминания; формулировка уточнена. Titanium Grand Prix — по заголовку Adweek [12].
 - S7: Серебряный лев Film 2015 («#ХОЧУТУДАГДЕ»), бронза Outdoor 2014, OK Go 2016, кампания о лесах 08.2019, рейсы отменены 05.03.2022, oneworld приостановлен 19.04.2022 — совпадает с Википедией.
