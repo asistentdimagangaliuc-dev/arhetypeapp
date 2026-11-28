@@ -1,12 +1,12 @@
-# Правитель (Ruler)
+# Ruler (Правитель)
 
 **Коротко**
-- Правитель (Ruler) продаёт **контроль, порядок и статус**. Базовое желание — контроль, страх — хаос и свержение, ловушка — авторитарность и неспособность делегировать [1][2][3]. Архетип стоит на оси «Стабильность и контроль» (Stability & Control) вместе с [Заботливым](10-caregiver.md) и [Творцом](11-creator.md).
+- Ruler (Правитель) продаёт **контроль, порядок и статус**. Базовое желание — контроль, страх — хаос и свержение, ловушка — властность и авторитарность («being bossy, authoritarian») [1, с. 245]. Популярное «неумение делегировать» — из списка К. Голдена, в книге его нет [55]. Архетип стоит на полюсе «Стабильность и контроль» (Stability/Control, по книге с. 14) вместе с [Заботливым](10-caregiver.md) и [Творцом](11-creator.md).
 - Подходит лидерам категории, премиуму и люксу, финансам, B2B и институтам с регулирующей или защитной ролью. Ещё один случай — бренд, которому нужно отстроиться от «народного» конкурента [2][9]. Не подходит челленджерам без доказательств лидерства.
 - Главный механизм — **передать власть клиенту**: «This sense of power is often transferred to the Ruler's customers» («это ощущение власти часто передаётся клиентам Правителя») [10]. Бренд — эталон, клиент — тот, кто управляет, или член закрытого круга.
 - Голос: серьёзный, формальный, сдержанный. Правитель заявляет, а не уговаривает: «не говорит о цене — только о превосходстве» [18], «не кричит, он вещает» [12]. Лидерство подтверждают фактами — фактами наследия, стандарта, гарантии. В РФ сравнительные утверждения регулирует ст. 5 закона «О рекламе» [54].
 - Визуал: сдержанная тёмная палитра с металлом, классические антиквы, симметрия и строгая сетка. Используются гербы, печати, монограммы, архитектура [11][7]. Реальные образцы — эмблема Cadillac из фамильного герба, звезда Mercedes (товарный знак с 1909 года), герб British Airways [28][22][26].
-- Контент Правителя — thought leadership и институциональный голос: письма руководителя (Баффет пишет акционерам с 1970 года), ежегодные индексы и отчёты (Microsoft Work Trend Index), меценатство, премии, клубные привилегии [48][34][24][25].
+- Контент Правителя — thought leadership и институциональный голос: письма руководителя (Баффет писал годовые письма акционерам с 1970 года до объявленного в 11.2025 ухода от годового отчёта), ежегодные индексы и отчёты (Microsoft Work Trend Index), меценатство, премии, клубные привилегии [48][60][34][24][25].
 - **Культурная развилка.** В англоязычной среде Правитель — это монархия и корпоративный стандарт: королевские ордера, «Standard of the World». В русскоязычной он почти всегда читается как **государство**: в разборах его примеры — «Газпром», ВТБ, Роснефть, то есть компании с госучастием [12][13][11]. Отсюда двойной риск: санкции и образ «чиновника».
 - Тень архетипа — высокомерие, монополизм, культ символов власти. Реальные провалы: ЦУМ с плакатом «Кто не в PRADA, тот лох!» (2007, ФАС), «Poolside» от Cadillac (2014), отказ British Airways от национального флага на хвостах (1997) [42][30][26].
 
@@ -14,16 +14,17 @@
 
 | Параметр | Содержание | Источник |
 |---|---|---|
-| Мотив / базовое желание | Контроль (Control); в пересказах также «власть» | [2][3] |
-| Цель | «Create a prosperous, successful family, company, or community» («создать процветающую, успешную семью, компанию или сообщество») | [2] |
-| Страх | Хаос, свержение (being overthrown), незначительность | [2][3][5] |
-| Стратегия | «Establish superiority; grow authority and audience» («утвердить превосходство; наращивать авторитет и аудиторию»); «Exert leadership» («проявлять лидерство») | [2][9] |
-| Дар | Ответственность, лидерство, естественный авторитет | [2][3] |
-| Ловушка / тень | «Being too controlling; unable to delegate» («слишком много контроля, неумение делегировать»). Властность, авторитарность, тирания, манипуляция «ради блага группы» | [2][3] |
-| Девиз | «Power isn't everything. It's the only thing.» («Власть — не всё. Она — единственное, что важно.»). Так девиз дают практические пересказы; в тексте книги не сверено. Русские пересказы: «Власть — это ответственность» [12], «всё под контролем» [15] | [5] |
-| Ось | Стабильность и контроль (Stability & Control), напряжение с осью «Риск и мастерство» | бриф, см. [../01-theory.md](../01-theory.md) |
+| Мотив / базовое желание | Desire: «control» — контроль. В пересказах также «власть» [2][3] | [1, с. 245] |
+| Цель | Goal: «create a prosperous, successful family, company, or community» («создать процветающую, успешную семью, компанию или сообщество») | [1, с. 245] |
+| Стратегия | Strategy: «exert leadership» («проявлять лидерство»). Практики добавляют «Establish superiority; grow authority and audience» («утвердить превосходство; наращивать авторитет и аудиторию») [9] | [1, с. 245]; [9] |
+| Страх | Fear: «chaos, being overthrown» — хаос, свержение. Практики добавляют незначительность [5] | [1, с. 245]; [5] |
+| Ловушка | Trap: «being bossy, authoritarian» — властность, авторитарность. Популярное «unable to delegate» («неумение делегировать») взято из списка К. Голдена (2014), в книге его нет | [1, с. 245]; [55] |
+| Дар | Gift: «responsibility, leadership» — ответственность, лидерство. В пересказах — естественный авторитет [3] | [1, с. 245] |
+| Тень | По врезке «Levels of the Ruler»: «Tyrannical or manipulative behaviors» — тирания и манипуляция | [1, с. 246] |
+| Девиз | «Power isn't everything. It's the only thing.» («Власть — не всё. Она — единственное, что важно.») — девиз в начале главы 15. Русские пересказы: «Власть — это ответственность» [12], «всё под контролем» [15] | [1, с. 244] |
+| Ось | Stability/Control (подпись по книге, с. 14), напряжение с полюсом Risk/Mastery («Риск и мастерство») | [1, с. 14]; см. [../01-theory.md](../01-theory.md) |
 
-**Уровни зрелости** (Марк и Пирсон в пересказе [2][3]):
+**Уровни зрелости** (врезка «Levels of the Ruler» [1, с. 246]; зов — «lack of resources, order, or harmony»):
 1. Отвечать за состояние собственной жизни.
 2. Быть лидером в семье, группе, организации или на работе.
 3. Быть лидером в сообществе, отрасли или обществе.
@@ -32,7 +33,7 @@
 
 **Русские варианты названия:** Правитель (канон), Лидер, Король, Властитель. В русском издании Марк и Пирсон («Герой и бунтарь») архетип называется «Правитель» [12].
 
-**Подархетипы.** Hartwell & Chen, «Archetypes in Branding» (2012) [4]. В семье Правителя, кроме него самого, четыре фигуры. Колода карт группирует их как «Sovereign // Ambassador / Judge / Patriarch / Ruler». Пересказы расходятся в том, как называть саму семью: Ruler или Sovereign [5][8].
+**Подархетипы.** Hartwell & Chen, «Archetypes in Branding» (2012) [4]. В семье Правителя, кроме него самого, четыре фигуры. Колода карт группирует их как «Sovereign // Ambassador / Judge / Patriarch / Ruler». Пересказы расходятся в том, как называть саму семью: Ruler или Sovereign [5][8]. По слайдам самой Хартвелл (2014) семья называется Sovereign, а Ruler — один из четырёх её членов наряду с Ambassador, Judge и Patriarch [4]; таблица ниже следует разбору Ebaq, где на месте Ruler стоит Sovereign [5].
 
 | Подархетип | Суть (по пересказам) | Примеры из пересказов | Русская проекция (⚠ наша) |
 |---|---|---|---|
@@ -97,7 +98,7 @@
 - **Клиент:** тот, кто управляет своей жизнью или компанией. Либо член закрытого круга: American Express называет клиентов «Cardmember», есть кампания Ogilvy «Are You a Cardmember?» (2007) [25].
 - **Ошибка:** сделать клиента подданным. Правитель возвышает клиента, а не себя за его счёт. Сравните с провалом ЦУМа в §10.
 
-### 3.4 Культурная специфика: как «Правитель» читается в русскоязычном и англоязычном пространстве
+### 3.4 Культурная специфика: как Ruler («Правитель») читается в русскоязычном и англоязычном пространстве
 
 | Аспект | Англоязычное пространство | Русскоязычное пространство |
 |---|---|---|
@@ -210,7 +211,7 @@
 **Контент-столпы:**
 | Столп | Что публиковать | Пример |
 |---|---|---|
-| 1. Позиция лидера (thought leadership) | Письма руководителя, ежегодные доклады и индексы, прогнозы отрасли, ответы на большие вопросы | Письма Баффета акционерам — с 1970 года, архив 1977–2024 [48][49]; ежегодные письма Даймона [50]; Work Trend Index [34] |
+| 1. Позиция лидера (thought leadership) | Письма руководителя, ежегодные доклады и индексы, прогнозы отрасли, ответы на большие вопросы | Письма Баффета акционерам — с 1970 года, архив 1977–2024 [48][49]; в 11.2025 он объявил, что больше не пишет годовой отчёт, и оставил только письмо ко Дню благодарения [60]; ежегодные письма Даймона [50]; Work Trend Index [34] |
 | 2. Стандарт и контроль качества | Как устроены испытания, сертификаты, «почему мы отказали поставщику» | Dewar Trophy Cadillac [28] |
 | 3. Наследие и институт | Архив, даты, люди, здания, реставрации | Указ 1870 года («Абрау-Дюрсо») [43]; здание ЦУМа 1908 года [42] |
 | 4. Патронаж | Премии, гранты, попечительство | Rolex Awards for Enterprise (с 1976) [24]; культурные программы ВТБ [39] |
@@ -244,60 +245,62 @@
 ### 8.1 Глобальные бренды (англоязычное пространство)
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Mercedes-Benz | Слоган «The Best or Nothing» («Лучшее или ничего»); звезда — товарный знак с 1909 года; «German luxury automotive brand» («немецкий люксовый автомобильный бренд»). С 01.02.2022 концерн Daimler называется Mercedes-Benz Group AG: имя флагманской марки стало именем компании [23]. В РФ после 2022 года остановил экспорт и производство [36] | Творец (инженерия) ⚠ | ✅ | [9][12][13][17][19][21][22] |
-| Rolex | Амбассадоры с 1927 года (Глейтце), хронометраж Le Mans (с 2001) и Ф1 (2013–2024), Rolex Awards (с 1976); владелец — фонд Вильсдорфа; финансы не раскрывает (контроль информации). Статус в РФ после 2022 года не проверен | Герой (достижения) ⚠ | ✅ | [11][12][18][19][24] |
-| Microsoft | Миссия «empower every person and every organization…» («дать каждому человеку и каждой организации…»); антимонопольное дело 1998–2004 — тень доминирования; 04.03.2022 приостановила продажи в РФ | Маг (ИИ, Copilot) ⚠ | ✅ | [9][12][6][33][35][36] |
-| American Express | «Don't leave home without it» (1975, Ogilvy & Mather); Centurion (1999); Centurion Lounge (2013); клиенты — «Cardmember»; в 2022 году ушла из РФ и Беларуси | Заботливый (сервис) ⚠ | ✅ | [10][2][8][25] |
-| British Airways | «The World's Favourite Airline» (1983–2001); герб с девизом «To Fly. To Serve.»; Union flag на хвостах; «Flower Duet» | Любовник (эстетика, музыка) ⚠ | ✅ | [15][26] |
-| Cadillac | «Standard of the World» после Dewar Trophy 1908; эмблема по фамильному гербу; «The Penalty of Leadership» (1915) | Герой ⚠ | ✅ | [15][28][29] |
-| Hugo Boss | Boss — «upscale business and leisure wear» («деловая и повседневная одежда верхнего сегмента»), Boss Black — костюмы; группа ставит целью «elevate the desirability» («повышать желанность») BOSS и HUGO. Статус в РФ после 2022 года не проверен | Любовник ⚠ | ✅ | [16][14][6][31][32] |
+| Mercedes-Benz | Слоган «The Best or Nothing» («Лучшее или ничего»); звезда — товарный знак с 1909 года; «German luxury automotive brand» («немецкий люксовый автомобильный бренд»). С 01.02.2022 концерн Daimler называется Mercedes-Benz Group AG: имя флагманской марки стало именем компании [23]. В РФ после 2022 года остановил экспорт и производство [36] | Creator (Творец) (инженерия) ⚠ | ✅ | [9][12][13][17][19][21][22] |
+| Rolex | Амбассадоры с 1927 года (Глейтце), хронометраж Le Mans (с 2001) и Ф1 (2013–2024), Rolex Awards (с 1976); владелец — фонд Вильсдорфа; финансы не раскрывает (контроль информации). Статус в РФ после 2022 года не проверен | Hero (Герой) (достижения) ⚠ | ✅ | [11][12][18][19][24] |
+| Microsoft | Миссия «empower every person and every organization…» («дать каждому человеку и каждой организации…»); антимонопольное дело 1998–2004 — тень доминирования; 04.03.2022 приостановила продажи в РФ | Magician (Маг) (ИИ, Copilot) ⚠ | ✅ | [9][12][6][33][35][36] |
+| American Express | «Don't leave home without it» (1975, Ogilvy & Mather); Centurion (1999); Centurion Lounge (2013); клиенты — «Cardmember»; в 2022 году ушла из РФ и Беларуси | Caregiver (Заботливый) (сервис) ⚠ | ✅ | [10][2][8][25] |
+| British Airways | «The World's Favourite Airline» (1983–2001); герб с девизом «To Fly. To Serve.»; Union flag на хвостах; «Flower Duet» | Lover (Любовник) (эстетика, музыка) ⚠ | ✅ | [15][26] |
+| Cadillac | «Standard of the World» после Dewar Trophy 1908; эмблема по фамильному гербу; «The Penalty of Leadership» (1915) | Hero (Герой) ⚠ | ✅ | [15][28][29] |
+| Hugo Boss | Boss — «upscale business and leisure wear» («деловая и повседневная одежда верхнего сегмента»), Boss Black — костюмы; группа ставит целью «elevate the desirability» («повышать желанность») BOSS и HUGO. Статус в РФ после 2022 года не проверен | Lover (Любовник) ⚠ | ✅ | [16][14][6][31][32] |
+
+Марк и Пирсон включают в перечень Ruler brands Microsoft, IBM, American Express и Cadillac (гл. 15; ⚠ страница не сверена с экземпляром владельца) [1].
 
 ### 8.2 Русскоязычные бренды
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| «Газпром» | Государству принадлежит больше 50%; штаб-квартира — «Лахта центр» (462 м); спонсор Лиги чемпионов УЕФА с 2012 года, контракт разорван 28.02.2022; владеет «Зенитом». Разборы: «символ государственной мощи», «государственного масштаба» | Патриарх-подтип; Заботливый (тепло, газ) ⚠ | ✅ | [12][13][40] |
-| ВТБ | Государству принадлежит 74,4%; системно значимый банк (2022); титульный спонсор Единой лиги ВТБ (с 2008) и «ВТБ Арены»; попечитель крупнейших музеев; под санкциями с 2014 года, отключён от SWIFT в 2022-м | Заботливый (меценатство) ⚠ | ✅ | [12][18][39] |
-| Сбер | ФНБ принадлежит 50% + 1 акция; системно значимый банк. С 2020 года зонтичный бренд «Сбер» (Landor & Fitch), экосистема, GigaChat (публичный доступ с 05.09.2023). Под санкциями США с 2022 года. [16] относит Сбербанк к **Славному малому**: классификация спорная | Маг + Заботливый ⚠ | ⚠ | [37][16] |
-| «Аэрофлот» | Крылатый серп и молот — «узнаваемый символ»; ребрендинг (ливрея и униформа, 2003); Росимуществу принадлежит 73,7%; 4 звезды Skytrax (2016); SkyTeam приостановлен в 2022 году; слоган «Расправь крылья!» | Посол-подтип; Искатель ⚠ | ⚠ | [41] |
-| ЦУМ (Москва) | Неоготическое здание Р. Клейна (1908); история с 1857 года («Мюр и Мерилиз»); с 2002 года принадлежит Mercury; позиционируется как магазин люкса. Антикейс 2007 года — см. §10 | Любовник ⚠ | ⚠ | [42] |
-| «Абрау-Дюрсо» | Удельное имение по указу Александра II (1870); первое шампанское — 1896 год; поставлялось в основном царскому двору; «самый известный российский бренд шампанского в премиальном сегменте» | Творец (виноделие), Любовник ⚠ | ⚠ | [43] |
-| Halyk Bank (Казахстан) | «Kazakhstan's largest bank with a 35% market share» («крупнейший банк Казахстана с долей рынка 35%»); основан в 1923 году; полное название — «Народный сберегательный банк Казахстана» | Славный малый (имя «народный») ⚠ | ⚠ | [44] |
+| «Газпром» | Государству принадлежит больше 50%; штаб-квартира — «Лахта центр» (462 м); спонсор Лиги чемпионов УЕФА с 2012 года, контракт разорван 28.02.2022; владеет «Зенитом». Разборы: «символ государственной мощи», «государственного масштаба» | Патриарх-подтип; Caregiver (Заботливый) (тепло, газ) ⚠ | ✅ | [12][13][40] |
+| ВТБ | Государству принадлежит 74,4%; системно значимый банк (2022); титульный спонсор Единой лиги ВТБ (с 2008) и «ВТБ Арены»; попечитель крупнейших музеев; под санкциями с 2014 года, отключён от SWIFT в 2022-м | Caregiver (Заботливый) (меценатство) ⚠ | ✅ | [12][18][39] |
+| Сбер | ФНБ принадлежит 50% + 1 акция; системно значимый банк. С 2020 года зонтичный бренд «Сбер» (Landor & Fitch), экосистема, GigaChat (публичный доступ с 05.09.2023). Под санкциями США с 2022 года. [16] относит Сбербанк к **Славному малому**: классификация спорная | Magician (Маг) + Caregiver (Заботливый) ⚠ | ⚠ | [37][16] |
+| «Аэрофлот» | Крылатый серп и молот — «узнаваемый символ»; ребрендинг (ливрея и униформа, 2003); Росимуществу принадлежит 73,7%; 4 звезды Skytrax (2016); SkyTeam приостановлен в 2022 году; слоган «Расправь крылья!» | Посол-подтип; Explorer (Искатель) ⚠ | ⚠ | [41] |
+| ЦУМ (Москва) | Неоготическое здание Р. Клейна (1908); история с 1857 года («Мюр и Мерилиз»); с 2002 года принадлежит Mercury; позиционируется как магазин люкса. Антикейс 2007 года — см. §10 | Lover (Любовник) ⚠ | ⚠ | [42] |
+| «Абрау-Дюрсо» | Удельное имение по указу Александра II (1870); первое шампанское — 1896 год; поставлялось в основном царскому двору; «самый известный российский бренд шампанского в премиальном сегменте» | Creator (Творец) (виноделие), Lover (Любовник) ⚠ | ⚠ | [43] |
+| Halyk Bank (Казахстан) | «Kazakhstan's largest bank with a 35% market share» («крупнейший банк Казахстана с долей рынка 35%»); основан в 1923 году; полное название — «Народный сберегательный банк Казахстана» | Everyman (Славный малый) (имя «народный») ⚠ | ⚠ | [44] |
 
 Ещё российские примеры Правителя в разборах: Роснефть, Росбанк и зубная паста PRESIDENT [11]. Фактура по ним в этом исследовании не собиралась.
 
 ### 8.3 Личные бренды — англоязычные
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Опра Уинфри | Пример подархетипа Посол (Ambassador) в семье Правителя: «a powerful woman of authority» («влиятельная женщина с авторитетом») | Заботливый, Маг ⚠ | ✅ | [6] |
-| Королева Елизавета II | Правила 70 лет и 214 дней (1952–2022) — дольше всех британских монархов; интервью давала редко; через систему королевских ордеров власть монарха работает как знак качества для брендов. [6] приводит Royal Family как пример бренда-Правителя | Заботливый (служение) ⚠ | ⚠ | [46][45][6] |
-| Анна Винтур | Главный редактор американского Vogue с 1988 по 2025 год, сейчас global chief content officer Vogue; председатель Met Gala с 1990-х; прозвище «Nuclear Wintour» за жёсткий контроль; DBE (2017), CH (2023); фирменные каре и тёмные очки | Творец ⚠ | ⚠ | [47] |
-| Уоррен Баффет | Письма акционерам с 1970 года как институт; прозвище «Oracle / Sage of Omaha» (основной архетип скорее [Мудрец](03-sage.md)); Грег Абель — CEO Berkshire с 01.01.2026. По Википедии, в сентябре 2026 года Баффет ушёл и с поста председателя (требует сверки) | Мудрец (основной?) ⚠ | ⚠ | [48][49] |
-| Джейми Даймон | Глава JPMorgan Chase с 2005/2006 года (даты в источнике расходятся); ежегодные письма акционерам с позицией по экономике и политике; Time 100 (2006, 2008, 2009, 2011) | Мудрец ⚠ | ⚠ | [50] |
+| Опра Уинфри | Пример подархетипа Посол (Ambassador) в семье Правителя: «a powerful woman of authority» («влиятельная женщина с авторитетом»). У Марк и Пирсон Опра разобрана в главе о Мудреце (гл. 6, с. 88–100) [1] — спорная атрибуция | Caregiver (Заботливый), Magician (Маг) ⚠ | ✅ | [6] |
+| Королева Елизавета II | Правила 70 лет и 214 дней (1952–2022) — дольше всех британских монархов; интервью давала редко; через систему королевских ордеров власть монарха работает как знак качества для брендов. [6] приводит Royal Family как пример бренда-Правителя | Caregiver (Заботливый) (служение) ⚠ | ⚠ | [46][45][6] |
+| Анна Винтур | Главный редактор американского Vogue с 1988 по 2025 год, сейчас global chief content officer Vogue; председатель Met Gala с 1990-х; прозвище «Nuclear Wintour» за жёсткий контроль; DBE (2017), CH (2023); фирменные каре и тёмные очки | Creator (Творец) ⚠ | ⚠ | [47] |
+| Уоррен Баффет | Годовые письма акционерам с 1970 года как институт; с 11.2025 — только письмо ко Дню благодарения [60]; прозвище «Oracle / Sage of Omaha» (основной архетип скорее [Мудрец](03-sage.md)); Грег Абель — CEO Berkshire с 01.01.2026. 18.09.2026 Баффет передал пост председателя сыну Говарду, стал почётным председателем (chairman emeritus) и остался в совете директоров [56]. Kaye Putnam называет его среди «Real-life Royals» [57] | Sage (Мудрец) (основной?) ⚠ | ✅ | [48][49][56][57][60] |
+| Джейми Даймон | Глава JPMorgan Chase с 2005/2006 года (даты в источнике расходятся); ежегодные письма акционерам с позицией по экономике и политике; Time 100 (2006, 2008, 2009, 2011) | Sage (Мудрец) ⚠ | ⚠ | [50] |
 
 ### 8.4 Личные бренды — русскоязычные
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Герман Греф | Глава Сбербанка с 28.11.2007, министр экономического развития и торговли в 2000–2007 годах; лицо трансформации Сбера; в 2020 году Brand Finance поставила его на 3-е место среди глав крупнейших банков мира по влиянию на бренд. **Под санкциями** Канады, США, Великобритании, ЕС и других стран с 2022 года | Маг (технологии) ⚠ | ⚠ | [38] |
-| Эльвира Набиуллина | Председатель Банка России с 24.06.2013; броши на заседаниях — признанное ею средство коммуникации (2021); Euromoney (2015), Forbes 100. **Под санкциями** Канады (04.2022), США и Великобритании (09.2022) и других стран | Мудрец ⚠ | ⚠ | [51] |
-| Тина Канделаки | Генпродюсер «Матч ТВ» (2015–2021); руководитель в «Газпром-медиа Развлекательное телевидение» (с 2021) и директор ТНТ (с 2022); проект «Железные леди» (НТВ, 2013). **Под санкциями** США (2022), Канады (2022), ЕС (2024) и других стран. 06.03.2022 Генпрокуратура Украины предъявила ей обвинение, сама Канделаки его отрицает | Мудрец («Самый умный», «Умнее всех») ⚠ | ⚠ | [52] |
-| Эвелина Хромченко | Главный редактор русского L'Officiel с 1998 года (13 лет); ведущая «Модного приговора» с 2007 года — подархетип Судья; озвучила Миранду Пристли в «Дьявол носит Prada» (2006) и «Дьявол носит Prada 2» (2026) — русский голос «Винтур-образа»; книга «Russian Style» (Assouline, 2009) | Творец, Мудрец ⚠ | ⚠ | [53] |
+| Герман Греф | Глава Сбербанка с 28.11.2007, министр экономического развития и торговли в 2000–2007 годах; лицо трансформации Сбера; в 2020 году Brand Finance поставила его на 3-е место среди глав крупнейших банков мира по влиянию на бренд. **Под санкциями** Канады, США, Великобритании, ЕС и других стран с 2022 года | Magician (Маг) (технологии) ⚠ | ⚠ | [38] |
+| Эльвира Набиуллина | Председатель Банка России с 24.06.2013; броши на заседаниях — признанное ею средство коммуникации (2021); Euromoney (2015), Forbes 100. **Под санкциями** Канады (04.2022), США и Великобритании (09.2022) и других стран | Sage (Мудрец) ⚠ | ⚠ | [51] |
+| Тина Канделаки | Генпродюсер «Матч ТВ» (2015–2021); руководитель в «Газпром-медиа Развлекательное телевидение» (с 2021) и директор ТНТ (с 2022); проект «Железные леди» (НТВ, 2013). **Под санкциями** США (2022), Канады (2022), ЕС (2024) и других стран. 06.03.2022 Генпрокуратура Украины предъявила ей обвинение, сама Канделаки его отрицает | Sage (Мудрец) («Самый умный», «Умнее всех») ⚠ | ⚠ | [52] |
+| Эвелина Хромченко | Главный редактор русского L'Officiel с 1998 года (13 лет); ведущая «Модного приговора» с 2007 года — подархетип Судья; озвучила Миранду Пристли в «Дьявол носит Prada» (2006) и «Дьявол носит Prada 2» (2026) — русский голос «Винтур-образа»; книга «Russian Style» (Assouline, 2009) | Creator (Творец), Sage (Мудрец) ⚠ | ⚠ | [53] |
 
 Юридически значимые статусы указаны фактом. Ни одна из этих персон по найденным источникам не внесена в реестр иноагентов РФ. Санкции перечислены по Википедии на 10.2026.
 
 ## 9. Сочетания с другими архетипами
 
-Пропорции (70/20/10 и т. п.) — авторские практики, академического стандарта нет. См. [../03-combinations.md](../03-combinations.md).
+Пропорции — авторские эвристики, академического стандарта нет. Самые цитируемые доли принадлежат Iconic Fox: 70/30 (2018) [58] и 60–70/20–30/5–10 (2025) [59]. У Марк и Пирсон для бренда норма — «one—and only one—archetype» [1, с. 42]. См. [../03-combinations.md](../03-combinations.md).
 
 **Типичные пары** (примеры ⚠ — наша интерпретация, если не указан источник):
 | Пара | Как работает | Пример |
 |---|---|---|
-| Правитель + [Мудрец](03-sage.md) | Власть через знание: аналитика, прогнозы, «мы знаем лучше» | McKinsey как Правитель [10]; Баффет; Microsoft Work Trend Index [34] |
-| Правитель + [Заботливый](10-caregiver.md) | Подтип Патриарх: власть ради защиты; банки, страхование, госсервисы | ВТБ и меценатство [39]; Сбер-экосистема [37] |
-| Правитель + [Любовник](08-lover.md) | Люкс: статус плюс чувственность материала | British Airways с «Flower Duet» [26]; ЦУМ [42] |
-| Правитель + [Герой](04-hero.md) | Статус как награда за достижения | Амбассадоры Rolex [24]; Cadillac и Dewar Trophy [28] |
-| Правитель + [Творец](11-creator.md) | Стандарт через мастерство и инженерию | Mercedes-Benz [21]; «Абрау-Дюрсо» [43] |
-| Правитель + [Маг](06-magician.md) | Лидер, который сам меняет реальность технологиями | Microsoft и Copilot [33]; Сбер и GigaChat [37] |
-| Правитель + [Искатель](02-explorer.md) | Глобальный масштаб, «весь мир — наша территория» | «Аэрофлот», «Расправь крылья!» [41] |
+| Ruler (Правитель) + [Sage (Мудрец)](03-sage.md) | Власть через знание: аналитика, прогнозы, «мы знаем лучше» | McKinsey как Правитель [10]; Баффет; Microsoft Work Trend Index [34] |
+| Ruler (Правитель) + [Caregiver (Заботливый)](10-caregiver.md) | Подтип Патриарх: власть ради защиты; банки, страхование, госсервисы | ВТБ и меценатство [39]; Сбер-экосистема [37] |
+| Ruler (Правитель) + [Lover (Любовник)](08-lover.md) | Люкс: статус плюс чувственность материала | British Airways с «Flower Duet» [26]; ЦУМ [42] |
+| Ruler (Правитель) + [Hero (Герой)](04-hero.md) | Статус как награда за достижения | Амбассадоры Rolex [24]; Cadillac и Dewar Trophy [28] |
+| Ruler (Правитель) + [Creator (Творец)](11-creator.md) | Стандарт через мастерство и инженерию | Mercedes-Benz [21]; «Абрау-Дюрсо» [43] |
+| Ruler (Правитель) + [Magician (Маг)](06-magician.md) | Лидер, который сам меняет реальность технологиями | Microsoft и Copilot [33]; Сбер и GigaChat [37] |
+| Ruler (Правитель) + [Explorer (Искатель)](02-explorer.md) | Глобальный масштаб, «весь мир — наша территория» | «Аэрофлот», «Расправь крылья!» [41] |
 
 **Триады** (⚠ наши гипотезы для проверки):
 - Сбер: Правитель → Маг → Заботливый;
@@ -346,57 +349,63 @@
 Общий список анти-паттернов по всем архетипам — [../08-dont-do.md](../08-dont-do.md).
 
 ## 11. Источники
-1. Mark M., Pearson C. S. — «The Hero and the Outlaw: Building Extraordinary Brands Through the Power of Archetypes» (2001), McGraw-Hill. https://archive.org/details/herooutlawbuildi0000mark [П]
-2. The Desmond Company — «The Ruler» (пересказ Марк и Пирсон со ссылками на с. 13, 18, 244–245, 262). https://www.thedesmondcompany.com/the-ruler [Ш]
-3. The Opposite of Should — «The Ruler Brand Archetype». https://www.theoppositeofshould.com/ruler-archetype [В]
-4. Hartwell M., Chen J. C. — «Archetypes in Branding: A Toolkit for Creatives and Strategists» (2012), Adams Media; группировка семьи по колоде — https://www.slideshare.net/slideshow/archetypes-in-branding/49975573 ; каталог — https://elib.lasalle.edu.sg/cgi-bin/spydus.exe/FULL/WPAC/BIBENQ/81461725/3115736,1 [П]
-5. Ebaq Design — «The Ruler Archetype: Branding Examples» (2026). https://ebaqdesign.com/blog/ruler-archetype [Ш]
-6. Anita T — «The Ruler Archetype In Branding». https://anitat.co/resources/ruler-archetype [Ш]
-7. Pass the Salt Studio — «Ruler Brand Archetype». https://passthesalt.studio/ruler-brand-archetype/ [Ш]
-8. Laire Digital — «Your Guide to the Sovereign Brand Archetype». https://www.lairedigital.com/blog/your-guide-to-the-sovereign-brand-archetype [Ш]
-9. Astute — «Brand Archetypes: The Ruler». https://astute.co/brand-archetypes-the-ruler [Ш]
-10. DeSantis Breindel — «Archetype Series #3: The Ruler, the Caregiver and the Creator». https://desantisbreindel.com/?p=673 [Ш]
-11. Tilda Education — «Самый полный гид по архетипам бренда с примерами». https://tilda.education/brand-archetypes [Ш]
-12. HR-маркетинг (hr-mar.ru) — «Архетипы в маркетинге. Правитель» (12.05.2026). https://hr-mar.ru/blog/articles/arkhetipy-v-marketinge-pravitel/ [В]
-13. Gromov Branding — «Архетипы бренда: полный гайд с примерами российских и мировых брендов». https://gromovbranding.ru/branding-blog/arhetipy-brenda-polnyy-gayd-primerami-rossiyskih-mirovyh [Ш]
-14. Sendsay — «Как выбрать архетип бренда». https://sendsay.ru/blog/km/arhetipy-brenda-kak-sformirovat-i-vnedrit/ [Ш]
-15. Бетева М. (TenChat) — «Архетип „Правитель“». https://tenchat.ru/media/1680080-arkhetip-pravitel [В]
-16. Обухова Г., OTVETDESIGN — «Архетипы бренда: примеры, как определить, описание». https://otvetdesign.ru/blog/arhetipy-brenda [Ш]
-17. LPgenerator — «Архетипы бренда: что это, примеры, описание». https://lpgenerator.ru/blog/chto-takoe-arhetip-brenda/ [Ш]
-18. Фёдоров М., бренд-артель (fdrv.pro) — «12 архетипов бренда: описание и примеры». https://fdrv.pro/blog/arhetipy-v-brendinge [Ш]
-19. Muhina Design — «Какие бывают архетипы брендов и как их применить в брендинге». https://www.muhinadesign.ru/kakie-byvayut-arhetipy-brendov-i-kak-ih-primenit-v-brendinge/ [Ш]
-20. Moran K., Nielsen Norman Group — «The Four Dimensions of Tone of Voice» (2016). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [Ш]
-21. Wikipedia — «Mercedes-Benz». https://en.wikipedia.org/wiki/Mercedes-Benz [В]
-22. Wikipedia (de) — «Mercedes-Benz» (звезда как товарный знак, 1909). https://de.wikipedia.org/wiki/Mercedes-Benz [В]
-23. Wikipedia — «Mercedes-Benz Group». https://en.wikipedia.org/wiki/Mercedes-Benz_Group [В]
-24. Wikipedia — «Rolex». https://en.wikipedia.org/wiki/Rolex [В]
-25. Wikipedia — «American Express». https://en.wikipedia.org/wiki/American_Express [В]
-26. Wikipedia — «British Airways». https://en.wikipedia.org/wiki/British_Airways [В]
-27. Wikipedia — «Saatchi & Saatchi». https://en.wikipedia.org/wiki/Saatchi_%26_Saatchi [В]
-28. Wikipedia — «Cadillac». https://en.wikipedia.org/wiki/Cadillac [В]
-29. Wikipedia — «Theodore MacManus». https://en.wikipedia.org/wiki/Theodore_MacManus [В]
-30. Wikipedia — «Cadillac ELR» (ролик «Poolside», 2014; цитата Ad Age). https://en.wikipedia.org/wiki/Cadillac_ELR [В]
-31. Wikipedia — «Hugo Boss». https://en.wikipedia.org/wiki/Hugo_Boss [В]
-32. Hugo Boss Group — «Strategy» (CLAIM 5 TOUCHDOWN). https://group.hugoboss.com/en/investors/strategy [П]
-33. Microsoft — «About Microsoft» (миссия). https://www.microsoft.com/en-us/about [П]
-34. Microsoft WorkLab — «Work Trend Index» (2026). https://www.microsoft.com/en-us/worklab/work-trend-index [П]
-35. Wikipedia — «United States v. Microsoft Corp.». https://en.wikipedia.org/wiki/United_States_v._Microsoft_Corp. [В]
-36. Wikipedia — «Corporate responses to the Russian invasion of Ukraine». https://en.wikipedia.org/wiki/Corporate_responses_to_the_Russian_invasion_of_Ukraine [В]
-37. Википедия — «Сбербанк России». https://ru.wikipedia.org/wiki/Сбербанк_России [В]
-38. Википедия — «Греф, Герман Оскарович». https://ru.wikipedia.org/wiki/Греф,_Герман_Оскарович [В]
-39. Википедия — «ВТБ». https://ru.wikipedia.org/wiki/ВТБ [В]
-40. Википедия — «Газпром» (статья помечена как содержащая признаки платного редактирования). https://ru.wikipedia.org/wiki/Газпром [В]
-41. Википедия — «Аэрофлот — Российские авиалинии». https://ru.wikipedia.org/wiki/Аэрофлот_—_Российские_авиалинии [В]
-42. Википедия — «ЦУМ (Москва)». https://ru.wikipedia.org/wiki/ЦУМ_(Москва) [В]
-43. Википедия — «Абрау-Дюрсо (компания)». https://ru.wikipedia.org/wiki/Абрау-Дюрсо_(компания) [В]
-44. Wikipedia — «Halyk Bank». https://en.wikipedia.org/wiki/Halyk_Bank [В]
-45. Wikipedia — «Royal warrant of appointment (United Kingdom)». https://en.wikipedia.org/wiki/Royal_warrant_of_appointment_(United_Kingdom) [В]
-46. Wikipedia — «Elizabeth II». https://en.wikipedia.org/wiki/Elizabeth_II [В]
-47. Wikipedia — «Anna Wintour». https://en.wikipedia.org/wiki/Anna_Wintour [В]
-48. Wikipedia — «Warren Buffett». https://en.wikipedia.org/wiki/Warren_Buffett [В]
-49. Berkshire Hathaway — «Letters to Shareholders» (архив 1977–2024). https://www.berkshirehathaway.com/letters/letters.html [П]
-50. Wikipedia — «Jamie Dimon». https://en.wikipedia.org/wiki/Jamie_Dimon [В]
-51. Википедия — «Набиуллина, Эльвира Сахипзадовна». https://ru.wikipedia.org/wiki/Набиуллина,_Эльвира_Сахипзадовна [В]
-52. Википедия — «Канделаки, Тина Гивиевна». https://ru.wikipedia.org/wiki/Тина_Канделаки [В]
-53. Википедия — «Хромченко, Эвелина Леонидовна». https://ru.wikipedia.org/wiki/Хромченко,_Эвелина_Леонидовна [В]
-54. Федеральный закон от 13.03.2006 № 38-ФЗ «О рекламе», ст. 5 «Общие требования к рекламе» (КонсультантПлюс). https://www.consultant.ru/document/cons_doc_LAW_58968/f67f81c57fdcdacc2643d19d59369f7e185e1156/ [П]
+1. Mark, M., Pearson, C. S. *The Hero and the Outlaw*. McGraw-Hill, 2001, гл. 15 «The Ruler», с. 244–260 [первоисточник]. С экземпляром владельца сверены: с. 14 (оси), 42 (норма «one—and only one»), 88–100 (гл. 6, Опра как пример Мудреца), 244 (начало главы с девизом), 245 (врезка полей), 246 («Levels of the Ruler»)
+2. The Desmond Company — «The Ruler» (пересказ Марк и Пирсон со ссылками на с. 13, 18, 244–245, 262). https://www.thedesmondcompany.com/the-ruler [профессиональный]
+3. The Opposite of Should — «The Ruler Brand Archetype». https://www.theoppositeofshould.com/ruler-archetype [популярный]
+4. Hartwell M., Chen J. C. — «Archetypes in Branding: A Toolkit for Creatives and Strategists» (2012), Adams Media; группировка семьи по колоде — https://www.slideshare.net/slideshow/archetypes-in-branding/49975573 ; каталог — https://elib.lasalle.edu.sg/cgi-bin/spydus.exe/FULL/WPAC/BIBENQ/81461725/3115736,1 [первоисточник]
+5. Ebaq Design — «The Ruler Archetype: Branding Examples» (2026). https://ebaqdesign.com/blog/ruler-archetype [профессиональный]
+6. Anita T — «The Ruler Archetype In Branding». https://anitat.co/resources/ruler-archetype [профессиональный]
+7. Pass the Salt Studio — «Ruler Brand Archetype». https://passthesalt.studio/ruler-brand-archetype/ [профессиональный]
+8. Laire Digital — «Your Guide to the Sovereign Brand Archetype». https://www.lairedigital.com/blog/your-guide-to-the-sovereign-brand-archetype [профессиональный]
+9. Astute — «Brand Archetypes: The Ruler». https://astute.co/brand-archetypes-the-ruler [профессиональный]
+10. DeSantis Breindel — «Archetype Series #3: The Ruler, the Caregiver and the Creator». https://desantisbreindel.com/?p=673 [профессиональный]
+11. Tilda Education — «Самый полный гид по архетипам бренда с примерами». https://tilda.education/brand-archetypes [профессиональный]
+12. HR-маркетинг (hr-mar.ru) — «Архетипы в маркетинге. Правитель» (12.05.2026). https://hr-mar.ru/blog/articles/arkhetipy-v-marketinge-pravitel/ [популярный]
+13. Gromov Branding — «Архетипы бренда: полный гайд с примерами российских и мировых брендов». https://gromovbranding.ru/branding-blog/arhetipy-brenda-polnyy-gayd-primerami-rossiyskih-mirovyh [профессиональный]
+14. Sendsay — «Как выбрать архетип бренда». https://sendsay.ru/blog/km/arhetipy-brenda-kak-sformirovat-i-vnedrit/ [профессиональный]
+15. Бетева М. (TenChat) — «Архетип „Правитель“». https://tenchat.ru/media/1680080-arkhetip-pravitel [популярный]
+16. Обухова Г., OTVETDESIGN — «Архетипы бренда: примеры, как определить, описание». https://otvetdesign.ru/blog/arhetipy-brenda [профессиональный]
+17. LPgenerator — «Архетипы бренда: что это, примеры, описание». https://lpgenerator.ru/blog/chto-takoe-arhetip-brenda/ [профессиональный]
+18. Фёдоров М., бренд-артель (fdrv.pro) — «12 архетипов бренда: описание и примеры». https://fdrv.pro/blog/arhetipy-v-brendinge [профессиональный]
+19. Muhina Design — «Какие бывают архетипы брендов и как их применить в брендинге». https://www.muhinadesign.ru/kakie-byvayut-arhetipy-brendov-i-kak-ih-primenit-v-brendinge/ [профессиональный]
+20. Moran K., Nielsen Norman Group — «The Four Dimensions of Tone of Voice» (2016). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [профессиональный]
+21. Wikipedia — «Mercedes-Benz». https://en.wikipedia.org/wiki/Mercedes-Benz [популярный]
+22. Wikipedia (de) — «Mercedes-Benz» (звезда как товарный знак, 1909). https://de.wikipedia.org/wiki/Mercedes-Benz [популярный]
+23. Wikipedia — «Mercedes-Benz Group». https://en.wikipedia.org/wiki/Mercedes-Benz_Group [популярный]
+24. Wikipedia — «Rolex». https://en.wikipedia.org/wiki/Rolex [популярный]
+25. Wikipedia — «American Express». https://en.wikipedia.org/wiki/American_Express [популярный]
+26. Wikipedia — «British Airways». https://en.wikipedia.org/wiki/British_Airways [популярный]
+27. Wikipedia — «Saatchi & Saatchi». https://en.wikipedia.org/wiki/Saatchi_%26_Saatchi [популярный]
+28. Wikipedia — «Cadillac». https://en.wikipedia.org/wiki/Cadillac [популярный]
+29. Wikipedia — «Theodore MacManus». https://en.wikipedia.org/wiki/Theodore_MacManus [популярный]
+30. Wikipedia — «Cadillac ELR» (ролик «Poolside», 2014; цитата Ad Age). https://en.wikipedia.org/wiki/Cadillac_ELR [популярный]
+31. Wikipedia — «Hugo Boss». https://en.wikipedia.org/wiki/Hugo_Boss [популярный]
+32. Hugo Boss Group — «Strategy» (CLAIM 5 TOUCHDOWN). https://group.hugoboss.com/en/investors/strategy [первоисточник]
+33. Microsoft — «About Microsoft» (миссия). https://www.microsoft.com/en-us/about [первоисточник]
+34. Microsoft WorkLab — «Work Trend Index» (2026). https://www.microsoft.com/en-us/worklab/work-trend-index [первоисточник]
+35. Wikipedia — «United States v. Microsoft Corp.». https://en.wikipedia.org/wiki/United_States_v._Microsoft_Corp. [популярный]
+36. Wikipedia — «Corporate responses to the Russian invasion of Ukraine». https://en.wikipedia.org/wiki/Corporate_responses_to_the_Russian_invasion_of_Ukraine [популярный]
+37. Википедия — «Сбербанк России». https://ru.wikipedia.org/wiki/Сбербанк_России [популярный]
+38. Википедия — «Греф, Герман Оскарович». https://ru.wikipedia.org/wiki/Греф,_Герман_Оскарович [популярный]
+39. Википедия — «ВТБ». https://ru.wikipedia.org/wiki/ВТБ [популярный]
+40. Википедия — «Газпром» (статья помечена как содержащая признаки платного редактирования). https://ru.wikipedia.org/wiki/Газпром [популярный]
+41. Википедия — «Аэрофлот — Российские авиалинии». https://ru.wikipedia.org/wiki/Аэрофлот_—_Российские_авиалинии [популярный]
+42. Википедия — «ЦУМ (Москва)». https://ru.wikipedia.org/wiki/ЦУМ_(Москва) [популярный]
+43. Википедия — «Абрау-Дюрсо (компания)». https://ru.wikipedia.org/wiki/Абрау-Дюрсо_(компания) [популярный]
+44. Wikipedia — «Halyk Bank». https://en.wikipedia.org/wiki/Halyk_Bank [популярный]
+45. Wikipedia — «Royal warrant of appointment (United Kingdom)». https://en.wikipedia.org/wiki/Royal_warrant_of_appointment_(United_Kingdom) [популярный]
+46. Wikipedia — «Elizabeth II». https://en.wikipedia.org/wiki/Elizabeth_II [популярный]
+47. Wikipedia — «Anna Wintour». https://en.wikipedia.org/wiki/Anna_Wintour [популярный]
+48. Wikipedia — «Warren Buffett». https://en.wikipedia.org/wiki/Warren_Buffett [популярный]
+49. Berkshire Hathaway — «Letters to Shareholders» (архив 1977–2024). https://www.berkshirehathaway.com/letters/letters.html [первоисточник]
+50. Wikipedia — «Jamie Dimon». https://en.wikipedia.org/wiki/Jamie_Dimon [популярный]
+51. Википедия — «Набиуллина, Эльвира Сахипзадовна». https://ru.wikipedia.org/wiki/Набиуллина,_Эльвира_Сахипзадовна [популярный]
+52. Википедия — «Канделаки, Тина Гивиевна». https://ru.wikipedia.org/wiki/Тина_Канделаки [популярный]
+53. Википедия — «Хромченко, Эвелина Леонидовна». https://ru.wikipedia.org/wiki/Хромченко,_Эвелина_Леонидовна [популярный]
+54. Федеральный закон от 13.03.2006 № 38-ФЗ «О рекламе», ст. 5 «Общие требования к рекламе» (КонсультантПлюс). https://www.consultant.ru/document/cons_doc_LAW_58968/f67f81c57fdcdacc2643d19d59369f7e185e1156/ [первоисточник]
+55. Golden C. — «The 12 Common Archetypes» (перепечатка: «The 12 Jungian Character Archetypes», jaced.com, 2014). Популярный список, на Марк и Пирсон не ссылается. https://jaced.com/2014/01/08/the-12-jungian-character-archetypes/ [популярный]
+56. AP / PBS NewsHour — «Warren Buffett steps down as Berkshire Hathaway chairman after holding the post since 1970» (18.09.2026). https://pbs.org/newshour/nation/warren-buffett-steps-down-as-berkshire-hathaway-chairman-after-holding-the-post-since-1970 [профессиональный]
+57. Putnam K. — «Brand Archetypes: Royal», kayeputnam.com (© 2026): «Real-life Royals». https://kayeputnam.com/brand-archetypes/royal [профессиональный]
+58. Houraghan S. (Iconic Fox) — «Brand Archetypes: The Definitive Guide» (2018, обн. 2025): правило 70/30. https://iconicfox.com.au/brand-archetypes/ [профессиональный]
+59. Houraghan S. (Iconic Fox) — «Can You Mix Brand Archetypes? The Complete Guide» (14.11.2025): доли 60–70 / 20–30 / 5–10. https://iconicfox.com.au/can-you-mix-brand-archetypes/ [популярный]
+60. Fortune — «Read Warren Buffett's annual Thanksgiving letter for 2025—his final one to shareholders» (27.11.2025). https://fortune.com/2025/11/27/read-warren-buffett-final-thanksgiving-annual-letter-shareholders-2025/ [профессиональный]

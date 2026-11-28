@@ -1,7 +1,7 @@
-# Шут (Jester)
+# Jester (Шут)
 
 **Коротко**
-- Шут продаёт лёгкость: разрешение не воспринимать категорию слишком серьёзно. Мотив архетипа — жить моментом и получать удовольствие, страх — скука и рутина [2][5][11]. Ось — принадлежность и наслаждение (Belonging & Enjoyment).
+- Jester (Шут) продаёт лёгкость: разрешение не воспринимать категорию слишком серьёзно. По Марк и Пирсон, базовое желание архетипа — жить моментом с полным удовольствием, страх — скука или быть скучным («boredom or being boring») [1, с. 197]. Ось — принадлежность (Belonging/People) [1, с. 14].
 - Лучше всего архетип работает в двух зонах. Первая — недорогие малорисковые «маленькие радости»: снеки, газировка, фастфуд, лёгкий алкоголь [8][17]. Вторая — скучные категории, где юмор становится отстройкой: бритвы, гели для душа, страхование, поиск авиабилетов [25][23][38][10].
 - Юмор добывает внимание и симпатию, но не доверие. По метаанализу Eisend (2009), он улучшает внимание и отношение к рекламе, но снижает доверие к источнику [16]. Поэтому Шуту почти всегда нужен вторичный архетип, который отвечает за доказательства (reason to believe).
 - Самые сильные кейсы строятся как сериал: устойчивый персонаж плюс реакция в реальном времени. Примеры: Old Spice Guy и 186 видеоответов за 2,5 дня, сова Duo и принцип «комментарии — наш бриф» [22][27].
@@ -13,21 +13,23 @@
 
 | Параметр | Содержание | Источник |
 |---|---|---|
-| Мотив, базовое желание | жить моментом и в полную силу наслаждаться жизнью («to live in the moment and with full enjoyment») | [5]; канон восходит к [1] |
-| Цель | доставлять удовольствие, поднимать настроение | [11] |
-| Страх | скука («быть скучным и застрять в рутине»), одиночество | [5][11] |
-| Стратегия | играть и смешить; находить «clever ways around obstacles» (хитрые обходные пути вокруг препятствий) | [2][5] |
-| Дар | радость, остроумие, изобретательность, «лёгкое говорение правды» (light-hearted truth-telling), сплочение через общий смех («humor can promote fellow feeling») | [2][3] |
-| Ловушка и тень | юмор, который ранит; травля; бессознательная жестокость; «грустный клоун», который прячет за юмором боль; в пределе — Джокер, которому нравится сеять хаос; репутация человека, неспособного отнестись к чему-либо серьёзно | [2][3] |
-| Девиз | «If I can't dance, I don't want to be part of your revolution» (Если я не могу танцевать, мне не нужна ваша революция). Часто приводится как девиз Шута у Марк и Пирсон, ⚠ по тексту книги не сверено. Принадлежность фразы Эмме Гольдман оспаривается: дословно она её, по-видимому, не произносила | [1], [15] |
-| Ось | принадлежность и наслаждение. В одной группе со [Славным малым](07-everyman.md) и [Любовником](08-lover.md) | [1] |
+| Мотив, базовое желание | Core desire: «to live in the moment with full enjoyment» — жить моментом и в полную силу наслаждаться жизнью | [1, с. 197]; так же [5] |
+| Цель | Goal: «to have a great time and lighten up the world» — отлично провести время и сделать мир светлее. В пересказах: доставлять удовольствие, поднимать настроение [11] | [1, с. 197] |
+| Страх | Fear: «boredom or being boring» — скука или быть скучным. Практики добавляют рутину и одиночество [5][11] | [1, с. 197] |
+| Стратегия | Strategy: «play, make jokes, be funny» — играть, шутить, быть смешным. «Clever ways around obstacles» (хитрые обходные пути) — формулировка Пирсон [2]; в книге хитрость против препятствий — второй уровень архетипа (с. 202) | [1, с. 197, 202]; [2] |
+| Дар | Gift: «joy» — радость. Пирсон добавляет остроумие, изобретательность, «лёгкое говорение правды» (light-hearted truth-telling), сплочение через общий смех («humor can promote fellow feeling») | [1, с. 197]; [2][3] |
+| Ловушка | Trap: «frittering away one's life» — растратить жизнь впустую. Популярная формулировка «frivolity, wasting time» взята из списка К. Голдена (2014), в книге её нет | [1, с. 197]; [58] |
+| Тень | По врезке «Levels of the Jester»: «self-indulgence, irresponsibility, mean-spirited pranks» — потакание себе, безответственность, злые розыгрыши. У Пирсон: юмор, который ранит; травля; бессознательная жестокость; «грустный клоун», который прячет за юмором боль; в пределе — Джокер, которому нравится сеять хаос; репутация человека, неспособного отнестись к чему-либо серьёзно | [1, с. 202]; [2][3] |
+| Уровни | Зов — «ennui, boredom»; уровень 1 — «life as a game, fun»; уровень 2 — хитрость, чтобы разыграть других и обойти препятствия; уровень 3 — «life experienced in the moment, one day at a time» | [1, с. 202] |
+| Девиз | «If I can't dance, I don't want to be part of your revolution» (Если я не могу танцевать, мне не нужна ваша революция) — девиз в заголовке главы 12, сверен по экземпляру владельца. Сами авторы в тексте главы приписывают фразу Эмме Гольдман, но дословно она её, по-видимому, не произносила [15]. Популярный «девиз» «You only live once» — из списка Голдена, не из книги [58] | [1, с. 196]; [15] |
+| Ось | принадлежность (Belonging/People, по книге с. 14; подпись «Belonging & Enjoyment» — популярный пересказ). В одной группе со [Славным малым](07-everyman.md) и [Любовником](08-lover.md) | [1, с. 14] |
 | Социальная функция | у Пирсон придворный шут должен был «puncture the inevitable pomposity of kings and queens» (прокалывать неизбежную напыщенность королей и королев) | [3] |
 
 **Русские варианты названия:** Шут (канон), Весельчак, Балагур, Трикстер. В практических разборах встречается «друг-клоун» [9].
 
 **Подархетипы.** Единой системы нет. Ниже три независимые классификации.
 
-Кэрол Пирсон, подтипы в индикаторе PMAI [2]:
+Кэрол Пирсон, подтипы на странице архетипа на её сайте [2]:
 
 | Подтип | Описание Пирсон | Брендовая проекция (⚠ наша интерпретация) |
 |---|---|---|
@@ -292,27 +294,27 @@ Hartwell & Chen, «Archetypes in Branding» (2012) [4]. Описания и пр
 
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Old Spice | «The Man Your Man Could Smell Like» (W+K, 2010), абсурдный «идеальный мужчина», обращение к женщинам; Response — 186 видео | Любовник ⚠ | ✅ | [5][6][14][21][22][23] |
-| M&M's | персонажи-конфеты Красный и Жёлтый попадают в нелепые истории; «пауза» персонажей и Майя Рудольф (2023) | Славный малый ⚠ | ✅ | [5][6][12][34] |
-| Skittles | «Taste the Rainbow»; абсурдные ролики; мюзикл на Бродвее (2019); бесцветная пачка к Прайду (2016) | Творец ⚠ | ✅ | [5][6][7][35] |
-| Dollar Shave Club | ролик за $4 500 с CEO в кадре; около 12 000 регистраций за 48 часов; продажа Unilever за $1 млрд (2016) | Бунтарь (против Gillette) ⚠ | ✅ | [5][25][26] |
-| Ben & Jerry's | шуточные названия вкусов (Cherry Garcia, 1987); активизм; конфликт с Unilever и Magnum (2025) | Бунтарь ⚠; в разборе Ebaq — пример подтипа Клоун | ✅ | [5][37] |
-| Liquid Death | вода «Murder Your Thirst»; альбом из хейт-комментариев; оценка $1,4 млрд (2024) | Бунтарь ⚠ | ✅ (Абсурдист) | [7][36] |
-| Duolingo | сова Duo в TikTok (16,8 млн подписчиков); «смерть» маскота 11.02.2025; «comment section is our social brief» | Мудрец (обучение) ⚠ | ⚠ | [27][28][29] |
-| Wendy's | прожарки в X/Twitter; #NationalRoastDay; анимированный логотип в TikTok | Бунтарь ⚠ | ⚠ | [32][33] |
-| GEICO | геккон, пещерные люди «so easy, a caveman could do it»; более $1,1 млрд на рекламу в 2012 году | Славный малый ⚠ | ⚠ | [38] |
+| Old Spice | «The Man Your Man Could Smell Like» (W+K, 2010), абсурдный «идеальный мужчина», обращение к женщинам; Response — 186 видео | Lover (Любовник) ⚠ | ✅ | [5][6][14][21][22][23] |
+| M&M's | персонажи-конфеты Красный и Жёлтый попадают в нелепые истории; «пауза» персонажей и Майя Рудольф (2023) | Everyman (Славный малый) ⚠ | ✅ | [5][6][12][34] |
+| Skittles | «Taste the Rainbow»; абсурдные ролики; мюзикл на Бродвее (2019); бесцветная пачка к Прайду (2016) | Creator (Творец) ⚠ | ✅ | [5][6][7][35] |
+| Dollar Shave Club | ролик за $4 500 с CEO в кадре; около 12 000 регистраций за 48 часов; продажа Unilever за $1 млрд (2016); в 2023 году контрольный пакет перешёл к Nexus Capital | Outlaw (Бунтарь) (против Gillette) ⚠ | ✅ | [5][25][26] |
+| Ben & Jerry's | шуточные названия вкусов (Cherry Garcia, 1987); активизм; конфликт с Unilever и Magnum (2025) | Outlaw (Бунтарь) ⚠; в разборе Ebaq — пример подтипа Клоун | ✅ | [5][37] |
+| Liquid Death | вода «Murder Your Thirst»; альбом из хейт-комментариев; оценка $1,4 млрд (2024) | Outlaw (Бунтарь) ⚠ | ✅ (Абсурдист) | [7][36] |
+| Duolingo | сова Duo в TikTok (16,8 млн подписчиков); «смерть» маскота 11.02.2025; «comment section is our social brief» | Sage (Мудрец) (обучение) ⚠ | ✅ | [27][28][29][59] |
+| Wendy's | прожарки в X/Twitter; #NationalRoastDay; анимированный логотип в TikTok | Outlaw (Бунтарь) ⚠ | ⚠ | [32][33] |
+| GEICO | геккон, пещерные люди «so easy, a caveman could do it»; более $1,1 млрд на рекламу в 2012 году | Everyman (Славный малый) ⚠ | ✅ | [38][60] |
 
 ### 8.2 Русскоязычные бренды
 
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Aviasales («Авиасейлс») | «король ситуативного маркетинга»; рубрика «Трэээшшш», мемы о курсе рубля; простой визуал. Telegram: 298 тыс. подписчиков, «стая», журнал «ПСЖР». Владелец — Go Travel Un Limited (Гонконг), штаб-квартира на Пхукете | Искатель (Craftum и «Искра» относят бренд к Искателю) | ✅ | [7][8][9][10][11][13][48][49] |
-| «ХрусTeam» | разборы называют его примером Шута; в нескольких роликах снимался Павел Воля | Славный малый ⚠ | ✅ | [11][12][53] |
-| Burger King Россия | fdrv относит к Шуту, Craftum и «Искра» — к Бунтарю. Скандал ЧМ-2018 («Вопперы» за беременность от футболистов, извинения: «too offensive»). С 2022 года головная компания не поддерживает сеть; в 2025 году юрлицо редомицилировано в РФ; 919 ресторанов (06.2026) | Бунтарь | ✅ (спорно) | [11][12][14][40][50] |
-| «Брусника» (девелопер) | вариация «Юморист»: ролик «Во всём виновата Брусника» | Славный малый ⚠ | ✅ | [7] |
-| «Ёбидоёби» | вариация «Провокатор»: «громкие креативы в архетипах Шута и Бунтаря» | Бунтарь | ✅ | [7] |
-| «Чистая линия» | вариация «Шоумен»: «весёлые ответы на ЧАВО» | Заботливый ⚠ | ✅ | [7] |
-| «М.Видео–Эльдорадо» | «постоянно удивляют аудиторию оригинальным контентом» | Славный малый ⚠ | ✅ | [13] |
+| Aviasales («Авиасейлс») | «король ситуативного маркетинга»; рубрика «Трэээшшш», мемы о курсе рубля; простой визуал. Telegram: 298 тыс. подписчиков, «стая», журнал «ПСЖР». Владелец — Go Travel Un Limited (Гонконг), штаб-квартира на Пхукете | Explorer (Искатель) (Craftum и «Искра» относят бренд к Искателю) | ✅ | [7][8][9][10][11][13][48][49] |
+| «ХрусTeam» | разборы называют его примером Шута; в нескольких роликах снимался Павел Воля | Everyman (Славный малый) ⚠ | ✅ | [11][12][53] |
+| Burger King Россия | fdrv относит к Шуту, Craftum и «Искра» — к Бунтарю. Скандал ЧМ-2018 («Вопперы» за беременность от футболистов, извинения: «too offensive»). С 2022 года головная компания не поддерживает сеть; в 2025 году юрлицо редомицилировано в РФ; 919 ресторанов (06.2026) | Outlaw (Бунтарь) | ✅ (спорно) | [11][12][14][40][50] |
+| «Брусника» (девелопер) | вариация «Юморист»: ролик «Во всём виновата Брусника» | Everyman (Славный малый) ⚠ | ✅ | [7] |
+| «Ёбидоёби» | вариация «Провокатор»: «громкие креативы в архетипах Шута и Бунтаря» | Outlaw (Бунтарь) | ✅ | [7] |
+| «Чистая линия» | вариация «Шоумен»: «весёлые ответы на ЧАВО» | Caregiver (Заботливый) ⚠ | ✅ | [7] |
+| «М.Видео–Эльдорадо» | «постоянно удивляют аудиторию оригинальным контентом» | Everyman (Славный малый) ⚠ | ✅ | [13] |
 
 Кандидаты Durex Россия, «Самокат» и «Тануки» не включены: проверенных фактов об их коммуникации собрать не удалось.
 
@@ -320,21 +322,21 @@ Hartwell & Chen, «Archetypes in Branding» (2012) [4]. Описания и пр
 
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Райан Рейнольдс (Ryan Reynolds) | Aviation Gin: доля с 02.2018; скетч с вымышленным братом-близнецом Гордоном; продажа Diageo «for up to $610 million» (2020). Mint Mobile: доля 25% с 2019 года; кампания «Winnie-the-Screwed» (2022); продажа T-Mobile за $1,3 млрд (закрыта в 05.2024) | Славный малый / Бунтарь (против дорогой связи) ⚠ | ⚠ | [43][44] |
-| Кевин Харт (Kevin Hart) | самоирония о росте («I'm 5-foot-5, like with a shoe on» — во мне метр шестьдесят пять, и это в кроссовках; 2024); медиакомпании Laugh Out Loud (2017) и Hartbeat (2022); амбассадор PokerStars (2017) | Правитель (медиаимперия) ⚠ | ⚠ | [45] |
-| Джим Керри (Jim Carrey) | эксцентрика In Living Color (1990–1994); первым из комедийных актёров получил $20 млн за «The Cable Guy» (1996); вернулся к этому персонажу в рекламе Verizon на Супербоуле (2022) | Творец ⚠ | ✅ (его Эйс Вентура назван воплощением Шута) | [5][46] |
-| Конан О'Брайен (Conan O'Brien) | самоироничный юмор (NYT); подкаст с 2018 года; Team Coco продана SiriusXM за $150 млн (2022); ведущий «Оскара» (2025); премия Марка Твена (2025); тревел-шоу «Conan O'Brien Must Go» (2024) | Искатель ⚠ | ⚠ | [47] |
-| Майкл Дубин (Michael Dubin, DSC) | основатель — лицо бренда; учился в Upright Citizens Brigade; сам снялся в запусковом ролике | Бунтарь ⚠ | ⚠ | [25][26] |
+| Райан Рейнольдс (Ryan Reynolds) | Aviation Gin: доля с 02.2018; скетч с вымышленным братом-близнецом Гордоном; продажа Diageo «for up to $610 million» (2020). Mint Mobile: доля 25% с 2019 года; кампания «Winnie-the-Screwed» (2022); продажа T-Mobile за $1,3 млрд (закрыта в 05.2024) | Everyman (Славный малый) / Outlaw (Бунтарь) (против дорогой связи) ⚠ | ⚠ | [43][44] |
+| Кевин Харт (Kevin Hart) | самоирония о росте («I'm 5-foot-5, like with a shoe on» — во мне метр шестьдесят пять, и это в кроссовках; 2024); медиакомпании Laugh Out Loud (2017) и Hartbeat (2022); амбассадор PokerStars (2017) | Ruler (Правитель) (медиаимперия) ⚠ | ⚠ | [45] |
+| Джим Керри (Jim Carrey) | эксцентрика In Living Color (1990–1994); первым из комедийных актёров получил $20 млн за «The Cable Guy» (1996); вернулся к этому персонажу в рекламе Verizon на Супербоуле (2022) | Creator (Творец) ⚠ | ✅ (его Эйс Вентура назван воплощением Шута) | [5][46] |
+| Конан О'Брайен (Conan O'Brien) | самоироничный юмор (NYT); подкаст с 2018 года; Team Coco продана SiriusXM за $150 млн (2022); ведущий «Оскара» (2025); премия Марка Твена (2025); тревел-шоу «Conan O'Brien Must Go» (2024) | Explorer (Искатель) ⚠ | ⚠ | [47] |
+| Майкл Дубин (Michael Dubin, DSC) | основатель — лицо бренда; учился в Upright Citizens Brigade; сам снялся в запусковом ролике | Outlaw (Бунтарь) ⚠ | ⚠ | [25][26] |
 
 ### 8.4 Личные бренды — русскоязычные
 
 | Бренд/персона | Как проявляется (конкретные факты) | Вторичный/акцентный архетип | Статус ✅/⚠ | Источник [n] |
 |---|---|---|---|---|
-| Иван Ургант | ведущий «Вечернего Урганта» (Первый канал) с 2012 года; последний выпуск — 21.02.2022, сообщения о закрытии Первый канал опровергал; в 2018 году вместе с «ВКонтакте» запустил игру «Клевер» | Славный малый ⚠ | ⚠ | [51] |
-| Гарик Харламов | резидент Comedy Club, соведущий (с 2015 года), креативный продюсер (с 29.07.2024); реклама «Промсвязьбанка» (2024) и кампания «С ДР, ВБ!» к 20-летию Wildberries (10.2024) | Славный малый ⚠ | ⚠ | [52] |
-| Павел Воля | в Comedy Club с 2005 года в амплуа «гламурного подонка», то есть Провокатора; реклама «Хрусteam»; в 2023 году ушёл из Comedy Club; авторское шоу на ТНТ с 16.04.2023 | Бунтарь ⚠ | ⚠ | [53] |
-| Слава Полунин | мим-театр «Лицедеи» (1968), Асисяй; «Снежное шоу» (1993; более 4000 представлений, из них более 1000 на Бродвее); народный артист РФ (2001) | Творец ⚠ | ✅ (ориентир вариации «Клоун») | [7][54] |
-| Максим Галкин | пародист и телеведущий («Кто хочет стать миллионером?», 2001–2008; «Сегодня вечером», 2017–2022). 16.09.2022 внесён Минюстом РФ в реестр иностранных агентов; иск о снятии статуса отклонён | Славный малый ⚠ | ⚠ | [55] |
+| Иван Ургант | ведущий «Вечернего Урганта» (Первый канал) с 2012 года; последний выпуск — 21.02.2022, сообщения о закрытии Первый канал опровергал; в 2018 году вместе с «ВКонтакте» запустил игру «Клевер» | Everyman (Славный малый) ⚠ | ⚠ | [51] |
+| Гарик Харламов | резидент Comedy Club, соведущий (с 2015 года), креативный продюсер (с 29.07.2024); реклама «Промсвязьбанка» (2024) и кампания «С ДР, ВБ!» к 20-летию Wildberries (10.2024) | Everyman (Славный малый) ⚠ | ⚠ | [52] |
+| Павел Воля | в Comedy Club с 2005 года в амплуа «гламурного подонка», то есть Провокатора; реклама «Хрусteam»; в 2023 году ушёл из Comedy Club; авторское шоу на ТНТ с 16.04.2023 | Outlaw (Бунтарь) ⚠ | ⚠ | [53] |
+| Слава Полунин | мим-театр «Лицедеи» (1968), Асисяй; «Снежное шоу» (1993; более 4000 представлений, из них более 1000 на Бродвее); народный артист РФ (2001) | Creator (Творец) ⚠ | ✅ (ориентир вариации «Клоун») | [7][54] |
+| Максим Галкин | пародист и телеведущий («Кто хочет стать миллионером?», 2001–2008; «Сегодня вечером», 2017–2022). 16.09.2022 внесён Минюстом РФ в реестр иностранных агентов; иск о снятии статуса отклонён | Everyman (Славный малый) ⚠ | ⚠ | [55] |
 
 ## 9. Сочетания с другими архетипами
 
@@ -344,23 +346,23 @@ Hartwell & Chen, «Archetypes in Branding» (2012) [4]. Описания и пр
 
 | Сочетание | Как работает | Примеры |
 |---|---|---|
-| Шут + [Славный малый](07-everyman.md) | та же ось принадлежности; «свой парень, который шутит»; самый безопасный вариант для массовых категорий | M&M's, ХрусTeam, GEICO, Гарик Харламов (⚠) [12][34][38][52] |
-| Шут + [Бунтарь](05-outlaw.md) | Провокатор и Сатир: смех как оружие против лидера или нормы. Высокая отдача, высокий риск | Liquid Death, «Ёбидоёби», Burger King, Dollar Shave Club [7][11][25][36] |
-| Шут + [Любовник](08-lover.md) | ирония над соблазном; разговор о теле и интиме без пошлости | Old Spice; VIZIT в разборе «Искры» [14][21] |
-| Шут + [Мудрец](03-sage.md) | знание в игровой упаковке, научпоп с мемами. Напряжение между противоположными полюсами осей снимается разделением: продукт серьёзен, соцсети смешные | Duolingo; институт, где у FOLGA тест «Какое ты животное из Google Docs» соседствует с научпопом [9][27] |
-| Шут + [Искатель](02-explorer.md) | путешествия и открытия с юмором | Aviasales, Конан О'Брайен [10][47] |
-| Шут + [Творец](11-creator.md) | абсурд как искусство; спектакль; Оборотень | Skittles, Cirque du Soleil, Слава Полунин [5][7][35] |
-| Шут + [Заботливый](10-caregiver.md) | мягкий юмор снимает тревогу в бытовых заботах; шутить нельзя в моменты боли | «Чистая линия», «Брусника» (⚠) [7] |
+| Jester (Шут) + [Everyman (Славный малый)](07-everyman.md) | та же ось принадлежности; «свой парень, который шутит»; самый безопасный вариант для массовых категорий | M&M's, ХрусTeam, GEICO, Гарик Харламов (⚠) [12][34][38][52] |
+| Jester (Шут) + [Outlaw (Бунтарь)](05-outlaw.md) | Провокатор и Сатир: смех как оружие против лидера или нормы. Высокая отдача, высокий риск | Liquid Death, «Ёбидоёби», Burger King, Dollar Shave Club [7][11][25][36] |
+| Jester (Шут) + [Lover (Любовник)](08-lover.md) | ирония над соблазном; разговор о теле и интиме без пошлости | Old Spice; VIZIT в разборе «Искры» [14][21] |
+| Jester (Шут) + [Sage (Мудрец)](03-sage.md) | знание в игровой упаковке, научпоп с мемами. Напряжение между противоположными полюсами осей снимается разделением: продукт серьёзен, соцсети смешные | Duolingo; институт, где у FOLGA тест «Какое ты животное из Google Docs» соседствует с научпопом [9][27] |
+| Jester (Шут) + [Explorer (Искатель)](02-explorer.md) | путешествия и открытия с юмором | Aviasales, Конан О'Брайен [10][47] |
+| Jester (Шут) + [Creator (Творец)](11-creator.md) | абсурд как искусство; спектакль; Оборотень | Skittles, Cirque du Soleil, Слава Полунин [5][7][35] |
+| Jester (Шут) + [Caregiver (Заботливый)](10-caregiver.md) | мягкий юмор снимает тревогу в бытовых заботах; шутить нельзя в моменты боли | «Чистая линия», «Брусника» (⚠) [7] |
 
 **Конфликтные сочетания**
 
 | Сочетание | В чём конфликт | Как жить вместе |
 |---|---|---|
-| Шут против [Правителя](12-ruler.md) | Правителю нужны статус и контроль, а миссия Шута — прокалывать напыщенность королей [3]. Дерзкий тон подрывает доверие к «серьёзному» бренду [19] | Шут живёт только в акценте, например в одном внутреннем канале, и никогда не касается денег клиента |
-| Шут против [Простодушного](01-innocent.md) | оба «светлые», но ирония Шута против искренности Простодушного; противоположные полюса оси принадлежность — независимость (по модели Марк и Пирсон) | мягкий юмор без сарказма; Развлекатель вместо Провокатора |
-| Шут против [Мудреца](03-sage.md) | истина против веселья; юмор снижает доверие к источнику [16] | разнести по слоям: доказательства — у Мудреца, внимание — у Шута (модель Duolingo) |
-| Шут против [Героя](04-hero.md) | пафос подвига против самоиронии: Шут обесценивает усилие | самоирония героя над собой допустима, высмеивание чужого усилия — нет |
-| Шут-Провокатор + Заботливый | насмешка разрушает заботу | выбрать одно: в заботливых категориях Шут — только Развлекатель |
+| Jester (Шут) против [Ruler (Правитель)](12-ruler.md) | Правителю нужны статус и контроль, а миссия Шута — прокалывать напыщенность королей [3]. Дерзкий тон подрывает доверие к «серьёзному» бренду [19] | Шут живёт только в акценте, например в одном внутреннем канале, и никогда не касается денег клиента |
+| Jester (Шут) против [Innocent (Простодушный)](01-innocent.md) | оба «светлые», но ирония Шута против искренности Простодушного; противоположные полюса оси принадлежность — независимость (по модели Марк и Пирсон) | мягкий юмор без сарказма; Развлекатель вместо Провокатора |
+| Jester (Шут) против [Sage (Мудрец)](03-sage.md) | истина против веселья; юмор снижает доверие к источнику [16] | разнести по слоям: доказательства — у Мудреца, внимание — у Шута (модель Duolingo) |
+| Jester (Шут) против [Hero (Герой)](04-hero.md) | пафос подвига против самоиронии: Шут обесценивает усилие | самоирония героя над собой допустима, высмеивание чужого усилия — нет |
+| Jester (Шут)-Провокатор + Caregiver (Заботливый) | насмешка разрушает заботу | выбрать одно: в заботливых категориях Шут — только Развлекатель |
 
 ## 10. Чего не делать
 
@@ -399,60 +401,63 @@ Hartwell & Chen, «Archetypes in Branding» (2012) [4]. Описания и пр
 
 ## 11. Источники
 
-1. Mark M., Pearson C. S. — «The Hero and the Outlaw: Building Extraordinary Brands Through the Power of Archetypes» (2001), McGraw-Hill. Книга; текст в рамках этого исследования напрямую не сверялся [П]
-2. Pearson C. S. — «Jester» (страница архетипа, подтипы PMAI). https://www.carolspearson.com/archetype-pages/jester-archetype [П]
-3. Pearson C. S. — «Need to Lighten Up? Activate Your Jester Archetype» (2018). https://carolspearson.com/wp-imort-2/june-15-2018-pearson-blog-need-to-lighten-up-activate-your-jester-archetype [П]
-4. Hartwell M. P., Chen J. C. — «Archetypes in Branding: A Toolkit for Creatives and Strategists» (2012), HOW Books. Структура семейства Шута подтверждена по вторичным сводкам. https://www.slideshare.net/margarethartwell/archetypes-in-branding [П]
-5. Dvornechuck A. (Ebaq Design) — «The Jester Archetype in 2026: 10 Branding Examples» (2026). https://www.ebaqdesign.com/blog/jester-archetype [Ш]
-6. Mika A. (Ramotion) — «Jester brand archetype» (обновлено 2026). https://ramotion.com/blog/jester-archetype [Ш]
-7. Дяченко А. — «"Искренне прошу — смейтесь надо мной": пять вариаций бренд-архетипа Шута…», блог на Sostav (2026). https://www.sostav.ru/blogs/261743/88460 [Ш]
-8. Старцева П. — «Как архетипы по Юнгу и Пирсону раскрываются в брендинге и сайтах», Skillbox Media (2024). https://skillbox.ru/media/design/archetypes-in-simple-words/ [Ш]
-9. Агентство FOLGA — «Шут успокаивающий или героизм имею? Разбираем 12 архетипов брендов», YAGLA (дата не указана). https://yagla.ru/blog/drugoe-o-marketinge/shut-uspokaivayushchiy-ili-geroizm-imeyu-razbiraem-12-arhetipov-brendov--2510u116588/ [Ш]
-10. Пыжова З. (ENDY) — «Архетипы бренда: описание, примеры, как определить и внедрить» (дата не указана). https://endylab.ru/page123569466.html [Ш]
-11. Фёдоров М. — «12 архетипов бренда: описание и примеры», fdrv.pro (дата не указана). https://fdrv.pro/blog/arhetipy-v-brendinge [Ш]
-12. Craftum — «Архетипы бренда — 12 основных архетипов бренда» (2025). https://craftum.com/blog/arhetipy-brenda/ [В]
-13. Compass — «Архетипы бренда: как выбрать и как использовать» (2024). https://getcompass.ru/blog/posts/arhetipy-brenda [В]
-14. Студия «Искра» — «12 архетипов бренда в маркетинге: описания, примеры» (2025). https://iskra.st/blog/12-arhetipov-brenda-v-marketinge-opisaniya-primery/ ; копия: https://dsgners.ru/iskra_st/10964-12-arhetipov-brenda-v-marketinge-opisaniya-primeryi [Ш]
-15. Teesside University — «With a disco ball in hand…» (о происхождении цитаты «If I can't dance…»). https://research.tees.ac.uk/en/publications/with-a-disco-ball-in-hand-12-hours-to-dismantle-the-masters-house/ [Ш]
-16. Eisend M. — «A meta-analysis of humor in advertising», Journal of the Academy of Marketing Science 37(2): 191–203 (2009). https://doi.org/10.1007/s11747-008-0096-y [П]; выводы приведены по пересказу: https://proceedings.emac-online.org/pdfs/A2021-94619.pdf [В]
-17. Journal of Consumer Marketing — обзор книги Gulas C. S., Weinberger M. G. «Humor in Advertising: A Comprehensive Analysis» (2007). https://www.emeraldinsight.com/insight/content/doi/10.1108/07363760710756039/full/html [Ш]
-18. «Applicability of Humorous print ads» (Product Color Matrix), Journal of Psychological Science, 35(3) (2012). https://jps.ecnu.edu.cn/EN/Y2012/V35/I3/694 [П]
-19. Moran K. — «The Four Dimensions of Tone of Voice», Nielsen Norman Group (2016, пересмотрено 2023). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [Ш]
-20. Федеральный закон от 13.03.2006 № 38-ФЗ «О рекламе», ст. 5, КонсультантПлюс (ред. на 10.2026). https://www.consultant.ru/document/cons_doc_LAW_58968/f67f81c57fdcdacc2643d19d59369f7e185e1156/ [П]
-21. Wikipedia — «The Man Your Man Could Smell Like». https://en.wikipedia.org/wiki/The_Man_Your_Man_Could_Smell_Like [В]
-22. D&AD — «Old Spice Response Campaign» (2011). https://www.dandad.org/work/d-ad-awards-archive/old-spice-response-campaign [Ш]
-23. Everything-PR — «Old Spice campaign case study» (ссылается на заявки Effie 2011 и One Show 2011). https://everything-pr.com/old-spice-campaign-case-study [В]
-24. Sinema.sg — «Cannes Cyber Grand Prix…: Old Spice's Responses resonate» (2011). https://sinema.sg/2011/06/25/cannes-cyber-grand-prix-trio-arcade-fire-burns-bright-old-spices-responses-resonate-rgas-tweet-pays-off [В]
-25. Pullen J. P. — «How a Dollar Shave Club's Ad Went Viral», Entrepreneur (2012). https://www.entrepreneur.com/growing-a-business/how-a-dollar-shave-clubs-ad-went-viral/224282 [Ш]
-26. Wikipedia — «Dollar Shave Club». https://en.wikipedia.org/wiki/Dollar_Shave_Club [В]
-27. Adweek — «Duolingo's Duo owl marketing strategy» (2025). https://www.adweek.com/brand-marketing/duolingo-duo-owl-marketing-strategy/ [Ш]
-28. Ad Age — «Duolingo kills off mascot Duo as marketing stunt sets off social media frenzy» (2025). https://adage.com/article/digital-marketing-ad-tech-news/duolingo-kills-mascot-duo-new-marketing-stunt/2602261 [Ш]
-29. Gaillot A.-D., Tarasova E. — «Duo Is Dead: The Data on Duolingo's Viral Campaign», Meltwater (2025). https://www.meltwater.com/en/blog/duolingo-dead-mascot-campaign [Ш]
-30. NPR — «Duolingo's owl mascot is alive after all. What did it gain from faking his death?» (2025). https://npr.org/2025/02/26/nx-s1-5309785/duolingo-owl-mascot-lives [Ш]
-31. Digiday — «How Duolingo is using its 'unhinged content' with Duo the Owl to make people laugh on TikTok» (дата не сверена). https://digiday.com/marketing/how-duolingo-is-using-its-unhinged-content-with-duo-the-owl-to-make-people-laugh-on-tiktok/ [Ш]
-32. Callahan C. — «Wendy's is on an epic roasting spree on Twitter — and no one is safe», TODAY (2021). https://www.today.com/today/amp/tdna208870 [Ш]
-33. Cannes Lions / VML — «Lights, Camera, Wendy» (кейс; цифры — самоотчёт агентства). https://www.lovethework.com/work-awards/campaigns/lights-camera-wendy-1530701 [Ш]
-34. AP / The Philadelphia Inquirer — «Mars pauses using M&Ms 'spokescandies', enlists Maya Rudolph» (2023). https://inquirer.com/business/m-ms-maya-rudolph-spokescandies-20230124.html [Ш]
-35. Wikipedia — «Skittles (confectionery)». https://en.wikipedia.org/wiki/Skittles_(confectionery) [В]
-36. Wikipedia — «Liquid Death». https://en.wikipedia.org/wiki/Liquid_Death [В]
-37. Wikipedia — «Ben & Jerry's». https://en.wikipedia.org/wiki/Ben_%26_Jerry%27s [В]
-38. Wikipedia — «GEICO». https://en.wikipedia.org/wiki/GEICO [В]
-39. Adweek — «Burger King Apologizes and Deletes Tweet That Said 'Women Belong in the Kitchen'» (2021). https://www.adweek.com/brand-marketing/burger-king-apologizes-and-deletes-tweet-that-said-women-belong-in-the-kitchen/ [Ш]
-40. AP / FOX 2 Detroit — «Burger King sorry for Russia World Cup pregnancy ad» (2018). https://www.fox2detroit.com/news/burger-king-sorry-for-russia-world-cup-pregnancy-ad [Ш]
-41. BusinessTech — «Oscar Pistorius ad the most complained about ever in Britain» (2015). https://businesstech.co.za/news/?p=80265 [Ш]
-42. Irish Examiner — «Watchdog bans Paddy Power's Pistorius advert» (2014). https://www.irishexaminer.com/news/arid-30628510.html [Ш]
-43. Wikipedia — «Mint Mobile». https://en.wikipedia.org/wiki/Mint_Mobile [В]
-44. Wikipedia — «Aviation American Gin». https://en.wikipedia.org/wiki/Aviation_American_Gin [В]
-45. Wikipedia — «Kevin Hart». https://en.wikipedia.org/wiki/Kevin_Hart [В]
-46. Wikipedia — «Jim Carrey». https://en.wikipedia.org/wiki/Jim_Carrey [В]
-47. Wikipedia — «Conan O'Brien». https://en.wikipedia.org/wiki/Conan_O%27Brien [В]
-48. Telegram-канал «Авиасейлс» (@aviasales), просмотр 15.10.2026. https://t.me/s/aviasales [П]
-49. Википедия — «Aviasales». https://ru.wikipedia.org/wiki/Aviasales [В]
-50. Википедия — «Burger King» (раздел о России). https://ru.wikipedia.org/wiki/Burger_King [В]
-51. Википедия — «Ургант, Иван Андреевич». https://ru.wikipedia.org/wiki/Ургант,_Иван_Андреевич [В]
-52. Википедия — «Харламов, Гарик». https://ru.wikipedia.org/wiki/Харламов,_Гарик [В]
-53. Википедия — «Воля, Павел Алексеевич». https://ru.wikipedia.org/wiki/Воля,_Павел_Алексеевич [В]
-54. Википедия — «Полунин, Вячеслав Иванович». https://ru.wikipedia.org/wiki/Полунин,_Вячеслав_Иванович [В]
-55. Википедия — «Галкин, Максим Александрович». https://ru.wikipedia.org/wiki/Галкин,_Максим_Александрович [В]
-56. Newshub — «Burger King pulls get pregnant by football World Cup stars and get free burgers» (2018). https://newshub.co.nz/home/world/2018/06/get-pregnant-by-world-cup-stars-and-get-free-whopper-burgers-for-life-says-burger-king.html [Ш]
-57. The Drum — «Duolingo's TikTok mastermind on its unhinged social strategy and killing its mascot» (2025). https://www.thedrum.com/news/2025/02/25/duolingo-s-tiktok-mastermind-its-unhinged-social-strategy-and-killing-its-mascot [Ш]
+1. Mark, M., Pearson, C. S. *The Hero and the Outlaw*. McGraw-Hill, 2001, с. 14 (оси), 196 (девиз), 197 (врезка полей), 202 («Levels of the Jester») [первоисточник]. Поля и страницы сверены по экземпляру владельца (2026-10-22)
+2. Pearson C. S. — «Jester» (страница архетипа, подтипы PMAI). https://www.carolspearson.com/archetype-pages/jester-archetype [первоисточник]
+3. Pearson C. S. — «Need to Lighten Up? Activate Your Jester Archetype» (2018). https://carolspearson.com/wp-imort-2/june-15-2018-pearson-blog-need-to-lighten-up-activate-your-jester-archetype [первоисточник]
+4. Hartwell M. P., Chen J. C. — «Archetypes in Branding: A Toolkit for Creatives and Strategists» (2012), HOW Books. Структура семейства Шута подтверждена по вторичным сводкам. https://www.slideshare.net/margarethartwell/archetypes-in-branding [первоисточник]
+5. Dvornechuck A. (Ebaq Design) — «The Jester Archetype in 2026: 10 Branding Examples» (2026). https://www.ebaqdesign.com/blog/jester-archetype [профессиональный]
+6. Mika A. (Ramotion) — «Jester brand archetype» (обновлено 2026). https://ramotion.com/blog/jester-archetype [профессиональный]
+7. Дяченко А. — «"Искренне прошу — смейтесь надо мной": пять вариаций бренд-архетипа Шута…», блог на Sostav (2026). https://www.sostav.ru/blogs/261743/88460 [профессиональный]
+8. Старцева П. — «Как архетипы по Юнгу и Пирсону раскрываются в брендинге и сайтах», Skillbox Media (2024). https://skillbox.ru/media/design/archetypes-in-simple-words/ [профессиональный]
+9. Агентство FOLGA — «Шут успокаивающий или героизм имею? Разбираем 12 архетипов брендов», YAGLA (дата не указана). https://yagla.ru/blog/drugoe-o-marketinge/shut-uspokaivayushchiy-ili-geroizm-imeyu-razbiraem-12-arhetipov-brendov--2510u116588/ [профессиональный]
+10. Пыжова З. (ENDY) — «Архетипы бренда: описание, примеры, как определить и внедрить» (дата не указана). https://endylab.ru/page123569466.html [профессиональный]
+11. Фёдоров М. — «12 архетипов бренда: описание и примеры», fdrv.pro (дата не указана). https://fdrv.pro/blog/arhetipy-v-brendinge [профессиональный]
+12. Craftum — «Архетипы бренда — 12 основных архетипов бренда» (2025). https://craftum.com/blog/arhetipy-brenda/ [популярный]
+13. Compass — «Архетипы бренда: как выбрать и как использовать» (2024). https://getcompass.ru/blog/posts/arhetipy-brenda [популярный]
+14. Студия «Искра» — «12 архетипов бренда в маркетинге: описания, примеры» (2025). https://iskra.st/blog/12-arhetipov-brenda-v-marketinge-opisaniya-primery/ ; копия: https://dsgners.ru/iskra_st/10964-12-arhetipov-brenda-v-marketinge-opisaniya-primeryi [профессиональный]
+15. Teesside University — «With a disco ball in hand…» (о происхождении цитаты «If I can't dance…»). https://research.tees.ac.uk/en/publications/with-a-disco-ball-in-hand-12-hours-to-dismantle-the-masters-house/ [профессиональный]
+16. Eisend M. — «A meta-analysis of humor in advertising», Journal of the Academy of Marketing Science 37(2): 191–203 (2009). https://doi.org/10.1007/s11747-008-0096-y [первоисточник]; выводы приведены по пересказу: https://proceedings.emac-online.org/pdfs/A2021-94619.pdf [популярный]
+17. Journal of Consumer Marketing — обзор книги Gulas C. S., Weinberger M. G. «Humor in Advertising: A Comprehensive Analysis» (2007). https://www.emeraldinsight.com/insight/content/doi/10.1108/07363760710756039/full/html [профессиональный]
+18. «Applicability of Humorous print ads» (Product Color Matrix), Journal of Psychological Science, 35(3) (2012). https://jps.ecnu.edu.cn/EN/Y2012/V35/I3/694 [первоисточник]
+19. Moran K. — «The Four Dimensions of Tone of Voice», Nielsen Norman Group (2016, пересмотрено 2023). https://www.nngroup.com/articles/tone-of-voice-dimensions/ [профессиональный]
+20. Федеральный закон от 13.03.2006 № 38-ФЗ «О рекламе», ст. 5, КонсультантПлюс (ред. на 10.2026). https://www.consultant.ru/document/cons_doc_LAW_58968/f67f81c57fdcdacc2643d19d59369f7e185e1156/ [первоисточник]
+21. Wikipedia — «The Man Your Man Could Smell Like». https://en.wikipedia.org/wiki/The_Man_Your_Man_Could_Smell_Like [популярный]
+22. D&AD — «Old Spice Response Campaign» (2011). https://www.dandad.org/work/d-ad-awards-archive/old-spice-response-campaign [профессиональный]
+23. Everything-PR — «Old Spice campaign case study» (ссылается на заявки Effie 2011 и One Show 2011). https://everything-pr.com/old-spice-campaign-case-study [популярный]
+24. Sinema.sg — «Cannes Cyber Grand Prix…: Old Spice's Responses resonate» (2011). https://sinema.sg/2011/06/25/cannes-cyber-grand-prix-trio-arcade-fire-burns-bright-old-spices-responses-resonate-rgas-tweet-pays-off [популярный]
+25. Pullen J. P. — «How a Dollar Shave Club's Ad Went Viral», Entrepreneur (2012). https://www.entrepreneur.com/growing-a-business/how-a-dollar-shave-clubs-ad-went-viral/224282 [профессиональный]
+26. Wikipedia — «Dollar Shave Club». https://en.wikipedia.org/wiki/Dollar_Shave_Club [популярный]
+27. Adweek — «Duolingo's Duo owl marketing strategy» (2025). https://www.adweek.com/brand-marketing/duolingo-duo-owl-marketing-strategy/ [профессиональный]
+28. Ad Age — «Duolingo kills off mascot Duo as marketing stunt sets off social media frenzy» (2025). https://adage.com/article/digital-marketing-ad-tech-news/duolingo-kills-mascot-duo-new-marketing-stunt/2602261 [профессиональный]
+29. Gaillot A.-D., Tarasova E. — «Duo Is Dead: The Data on Duolingo's Viral Campaign», Meltwater (2025). https://www.meltwater.com/en/blog/duolingo-dead-mascot-campaign [профессиональный]
+30. NPR — «Duolingo's owl mascot is alive after all. What did it gain from faking his death?» (2025). https://npr.org/2025/02/26/nx-s1-5309785/duolingo-owl-mascot-lives [профессиональный]
+31. Digiday — «How Duolingo is using its 'unhinged content' with Duo the Owl to make people laugh on TikTok» (дата не сверена). https://digiday.com/marketing/how-duolingo-is-using-its-unhinged-content-with-duo-the-owl-to-make-people-laugh-on-tiktok/ [профессиональный]
+32. Callahan C. — «Wendy's is on an epic roasting spree on Twitter — and no one is safe», TODAY (2021). https://www.today.com/today/amp/tdna208870 [профессиональный]
+33. Cannes Lions / VML — «Lights, Camera, Wendy» (кейс; цифры — самоотчёт агентства). https://www.lovethework.com/work-awards/campaigns/lights-camera-wendy-1530701 [профессиональный]
+34. AP / The Philadelphia Inquirer — «Mars pauses using M&Ms 'spokescandies', enlists Maya Rudolph» (2023). https://inquirer.com/business/m-ms-maya-rudolph-spokescandies-20230124.html [профессиональный]
+35. Wikipedia — «Skittles (confectionery)». https://en.wikipedia.org/wiki/Skittles_(confectionery) [популярный]
+36. Wikipedia — «Liquid Death». https://en.wikipedia.org/wiki/Liquid_Death [популярный]
+37. Wikipedia — «Ben & Jerry's». https://en.wikipedia.org/wiki/Ben_%26_Jerry%27s [популярный]
+38. Wikipedia — «GEICO». https://en.wikipedia.org/wiki/GEICO [популярный]
+39. Adweek — «Burger King Apologizes and Deletes Tweet That Said 'Women Belong in the Kitchen'» (2021). https://www.adweek.com/brand-marketing/burger-king-apologizes-and-deletes-tweet-that-said-women-belong-in-the-kitchen/ [профессиональный]
+40. AP / FOX 2 Detroit — «Burger King sorry for Russia World Cup pregnancy ad» (2018). https://www.fox2detroit.com/news/burger-king-sorry-for-russia-world-cup-pregnancy-ad [профессиональный]
+41. BusinessTech — «Oscar Pistorius ad the most complained about ever in Britain» (2015). https://businesstech.co.za/news/?p=80265 [профессиональный]
+42. Irish Examiner — «Watchdog bans Paddy Power's Pistorius advert» (2014). https://www.irishexaminer.com/news/arid-30628510.html [профессиональный]
+43. Wikipedia — «Mint Mobile». https://en.wikipedia.org/wiki/Mint_Mobile [популярный]
+44. Wikipedia — «Aviation American Gin». https://en.wikipedia.org/wiki/Aviation_American_Gin [популярный]
+45. Wikipedia — «Kevin Hart». https://en.wikipedia.org/wiki/Kevin_Hart [популярный]
+46. Wikipedia — «Jim Carrey». https://en.wikipedia.org/wiki/Jim_Carrey [популярный]
+47. Wikipedia — «Conan O'Brien». https://en.wikipedia.org/wiki/Conan_O%27Brien [популярный]
+48. Telegram-канал «Авиасейлс» (@aviasales), просмотр 15.10.2026. https://t.me/s/aviasales [первоисточник]
+49. Википедия — «Aviasales». https://ru.wikipedia.org/wiki/Aviasales [популярный]
+50. Википедия — «Burger King» (раздел о России). https://ru.wikipedia.org/wiki/Burger_King [популярный]
+51. Википедия — «Ургант, Иван Андреевич». https://ru.wikipedia.org/wiki/Ургант,_Иван_Андреевич [популярный]
+52. Википедия — «Харламов, Гарик». https://ru.wikipedia.org/wiki/Харламов,_Гарик [популярный]
+53. Википедия — «Воля, Павел Алексеевич». https://ru.wikipedia.org/wiki/Воля,_Павел_Алексеевич [популярный]
+54. Википедия — «Полунин, Вячеслав Иванович». https://ru.wikipedia.org/wiki/Полунин,_Вячеслав_Иванович [популярный]
+55. Википедия — «Галкин, Максим Александрович». https://ru.wikipedia.org/wiki/Галкин,_Максим_Александрович [популярный]
+56. Newshub — «Burger King pulls get pregnant by football World Cup stars and get free burgers» (2018). https://newshub.co.nz/home/world/2018/06/get-pregnant-by-world-cup-stars-and-get-free-whopper-burgers-for-life-says-burger-king.html [профессиональный]
+57. The Drum — «Duolingo's TikTok mastermind on its unhinged social strategy and killing its mascot» (2025). https://www.thedrum.com/news/2025/02/25/duolingo-s-tiktok-mastermind-its-unhinged-social-strategy-and-killing-its-mascot [профессиональный]
+58. Golden C. — «The 12 Common Archetypes» (перепечатка: «The 12 Jungian Character Archetypes», jaced.com, 2014). Популярный список, на Марк и Пирсон не ссылается; поля Weakness/Talent — не термины книги. https://jaced.com/2014/01/08/the-12-jungian-character-archetypes/ [популярный]
+59. HubSpot — «How to create a brand archetype for your business» (17.08.2026). Duolingo — пример Шута. https://blog.hubspot.com/marketing/brand-archetypes [популярный]
+60. Putnam K. — «Brand Archetypes: Entertainer», kayeputnam.com (© 2026). GEICO — пример архетипа. https://kayeputnam.com/brand-archetypes/entertainer [профессиональный]
