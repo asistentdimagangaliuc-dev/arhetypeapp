@@ -8,8 +8,8 @@
 Первоисточник (Mark & Pearson 2001, гл. 7, с. 105–122) прочитан напрямую по тексту книги. Желание: доказать свою ценность смелым и трудным действием. Страх: слабость и уязвимость, «wimping out». Ловушка: высокомерие и потребность во враге. Тень: безжалостность и одержимость победой. Подархетипы Hartwell & Chen (Athlete, Liberator, Rescuer, Warrior) подтверждены только вторичными пересказами, текст самой книги недоступен.
 
 ### Cited Findings
-- Девиз: “Where there’s a will, there’s a way.” — [Mark & Pearson 2001, с. 105](https://archive.org/details/herooutlawbuildi0000mark)
-- Desire: prove one’s worth through courageous and difficult action. Goal: exert mastery in a way that improves the world. Fear: weakness, vulnerability, “wimping out”. Strategy: become as strong, competent, and powerful as you are capable of being. Trap: arrogance, developing a need for there always to be an enemy. Gifts: competence and courage — [Mark & Pearson 2001, с. 106](https://archive.org/details/herooutlawbuildi0000mark)
+- Девиз: “Where there’s a will, there’s a way.” — Mark & Pearson 2001, с. 105
+- Desire: prove one’s worth through courageous and difficult action. Goal: exert mastery in a way that improves the world. Fear: weakness, vulnerability, “wimping out”. Strategy: become as strong, competent, and powerful as you are capable of being. Trap: arrogance, developing a need for there always to be an enemy. Gifts: competence and courage — Mark & Pearson 2001, с. 106
 - Другие имена в книге: warrior, crusader, rescuer, superhero, soldier, winning athlete, dragon slayer, competitor, team player — там же, с. 106
 - Уровни. Call: «the bully kicks sand in your face…; a challenge beckons; someone needs you to help defend him or her». L1: boundaries, competence, mastery, achievement, competition. L2: soldier, doing your duty for country, organization, community, family. L3: strength, competence and courage for something that makes a difference to you and to the world. Shadow: ruthlessness and obsessive need to win — там же, с. 107
 - Сноска 1: Пирсон в «The Hero Within» и «Awakening the Heroes Within» критиковала смешение Героя с Воином. В книге 2001 года авторы признают, что в культуре это синонимы. При этом «Warriors may simply be combative, but the Hero fights for a principle, a cause, a way of life, or a future vision» — там же, с. 106
@@ -47,7 +47,7 @@
   - differentiate from a product with follow-through problems;
   - customers identify as good, moral citizens.
 
-  — [M&P 2001, с. 121](https://archive.org/details/herooutlawbuildi0000mark)
+  — M&P 2001, с. 121
 - «When marketing to the Hero, know that you are being evaluated not only by the quality of your product… but also by the strength and ethics of your convictions» — там же, с. 122
 - Раздел «Brands as Heroic Guides and Props on the Journey»: компания даёт героизм, которого клиенту не хватает, или «reinforcements» (реклама говядины). Green Mountain Energy «portrays its customers as Heroes» — там же, с. 115–120
 - Образы: местность, требующая умения и ловкости; машины и офисы, «where things are getting done»; кони, машины, самолёты, всё быстрое; «strong colors and definitive lines and shapes». Одежда и среда функциональные, «not lavish». «Too much comfort is perceived as dangerous because it can make you soft» — там же, с. 106–107
@@ -96,14 +96,14 @@
   - возврат «Be All You Can Be» с 8.03.2023.
 
   — [Wikipedia](https://en.wikipedia.org/wiki/Be_All_You_Can_Be)
-- M&P: исследования армии показали, что молодые люди идут служить не только ради стипендий, а «out of a heroic desire to develop their discipline and character» — [M&P, с. 115](https://archive.org/details/herooutlawbuildi0000mark)
-- FedEx у M&P: слоган «when it absolutely, positively has to be there overnight». Эксперименты: пересылка пакетов с песком FedEx и конкурентом. Персонаж Spleen, скоростной менеджер — [M&P, с. 112–113](https://archive.org/details/herooutlawbuildi0000mark)
+- M&P: исследования армии показали, что молодые люди идут служить не только ради стипендий, а «out of a heroic desire to develop their discipline and character» — M&P, с. 115
+- FedEx у M&P: слоган «when it absolutely, positively has to be there overnight». Эксперименты: пересылка пакетов с песком FedEx и конкурентом. Персонаж Spleen, скоростной менеджер — M&P, с. 112–113
 - Ally & Gargano работали с FedEx с 1973 года. Фред Смит: «Had it not been for Ally & Gargano, Federal Express would probably not exist today» — [Wikipedia](https://en.wikipedia.org/wiki/Ally_%26_Gargano)
 - Gatorade «Be Like Mike»: эфир с августа 1991, новые версии в 2015 к 50-летию. Ранний claim «12 раз быстрее воды» опровергнут исследованиями и снят — [Wikipedia Gatorade](https://en.wikipedia.org/wiki/Gatorade)
 - Under Armour: первая ТВ-реклама в 2003 году, «Protect this house». Февраль 2017: заявления CEO Кевина Планка, реакция Стефена Карри и Дуэйна Джонсона, извинение в Baltimore Sun 15.02.2017 — [Wikipedia UA](https://en.wikipedia.org/wiki/Under_Armour)
 - Кампания UA с Мисти Коупленд, 2014: Adweek включил её в «10 Best Ads of 2014» как «The year’s best campaign targeting women» — [Wikipedia Misty Copeland](https://en.wikipedia.org/wiki/Misty_Copeland)
-- March of Dimes как кейс перехода к Герою, M&P «The Case of the March of Dimes» — [M&P, с. 308–315](https://archive.org/details/herooutlawbuildi0000mark)
-- M&P о Nike: «once a strong Hero brand» хорошо отработал call to adventure, special world и supreme ordeal, но не раскрыл наставника, союзников и «эликсир» — [M&P, с. 300](https://archive.org/details/herooutlawbuildi0000mark)
+- March of Dimes как кейс перехода к Герою, M&P «The Case of the March of Dimes» — M&P, с. 308–315
+- M&P о Nike: «once a strong Hero brand» хорошо отработал call to adventure, special world и supreme ordeal, но не раскрыл наставника, союзников и «эликсир» — M&P, с. 300
 
 ### Gaps
 - Не проверено, что агентство «I Will What I Want» — Droga5: страницы Droga5 вернули 404 или не содержат информации.
@@ -119,7 +119,7 @@
 ✅ по первоисточнику: Nike, FedEx, U.S. Army/Marines, Red Cross, Olympics (M&P). ✅ по вторичным источникам: Adidas, Gatorade, Duracell (Ebaq, Ramotion, Искра). Under Armour — ⚠.
 
 ### Cited Findings
-- Nike: имя богини победы. Миссия, приведённая у M&P: «to experience the emotion of competition, winning, and crushing competitors». Скандал с детским трудом. Реклама с одним свушем: «confidence or arrogance?» — [M&P, с. 108–111](https://archive.org/details/herooutlawbuildi0000mark)
+- Nike: имя богини победы. Миссия, приведённая у M&P: «to experience the emotion of competition, winning, and crushing competitors». Скандал с детским трудом. Реклама с одним свушем: «confidence or arrogance?» — M&P, с. 108–111
 - Nike в России: в начале марта 2022 приостановила онлайн-продажи, затем закрыла магазины. 12.05.2022 расторгла контракт со «Спартаком». 23.06.2022 решила полностью уйти — [ru.wikipedia Nike](https://ru.wikipedia.org/wiki/Nike)
 - Adidas в России: онлайн-продажи приостановлены в марте 2022, розница остановлена 14.03.2022. 1.03.2022 расторгнут контракт с РФС — [ru.wikipedia Adidas](https://ru.wikipedia.org/wiki/Adidas)
 - Duracell: «No other battery looks like it» / «No other battery lasts like it». Автор Ebaq считает Duracell первым, кто использовал Героя в рекламе батареек — [Ebaq](https://www.ebaqdesign.com/blog/hero-archetype). Также Герой — [Искра](https://iskra.st/blog/12-arhetipov-brenda-v-marketinge-opisaniya-primery/)
@@ -177,8 +177,8 @@
 ## 6. Личные бренды
 
 ### Cited Findings
-- Майкл Джордан у M&P — «the well-loved sports hero». Ordinary people are encouraged to «feel like Mike» — [M&P, с. 109](https://archive.org/details/herooutlawbuildi0000mark). 6 титулов NBA, Air Jordan вышли в 1984, «The Last Dance» (2020) — [Wikipedia](https://en.wikipedia.org/wiki/Michael_Jordan)
-- Героями в книге названы JFK, John Glenn, MLK, Mandela — [M&P, с. 105–108](https://archive.org/details/herooutlawbuildi0000mark)
+- Майкл Джордан у M&P — «the well-loved sports hero». Ordinary people are encouraged to «feel like Mike» — M&P, с. 109. 6 титулов NBA, Air Jordan вышли в 1984, «The Last Dance» (2020) — [Wikipedia](https://en.wikipedia.org/wiki/Michael_Jordan)
+- Героями в книге названы JFK, John Glenn, MLK, Mandela — M&P, с. 105–108
 - Серена Уильямс:
   - 23 титула Большого шлема;
   - Nike с 2004 года;
@@ -238,9 +238,9 @@
 ## 7. Провалы и анти-паттерны
 
 ### Cited Findings
-- Calico «Don’t just compete. Conquer.» с мужчиной в шлеме викинга: «Just wearing the hat makes the man look a bit silly» — [M&P, с. 115](https://archive.org/details/herooutlawbuildi0000mark)
-- Организации-Герои выжигают людей: от сотрудников ждут, что они будут «stoic performance machines» — [M&P, с. 111–112](https://archive.org/details/herooutlawbuildi0000mark)
-- Y&R BAV: индекс Героя у неназванного бренда одежды среди подростков 15–17 лет упал с 100,12 в 1997 до 33,62 в 1999. Вывод: нужно «reclaim its tough, competent, Heroic image and interpret it for a new generation» — [M&P, с. 28](https://archive.org/details/herooutlawbuildi0000mark)
+- Calico «Don’t just compete. Conquer.» с мужчиной в шлеме викинга: «Just wearing the hat makes the man look a bit silly» — M&P, с. 115
+- Организации-Герои выжигают людей: от сотрудников ждут, что они будут «stoic performance machines» — M&P, с. 111–112
+- Y&R BAV: индекс Героя у неназванного бренда одежды среди подростков 15–17 лет упал с 100,12 в 1997 до 33,62 в 1999. Вывод: нужно «reclaim its tough, competent, Heroic image and interpret it for a new generation» — M&P, с. 28
 - Nike приостановила контракт с Писториусом 21.02.2013 после обвинения в убийстве — [Wikipedia Nike, Inc.](https://en.wikipedia.org/wiki/Nike,_Inc.)
 - Протесты против потогонных фабрик Nike с 1990 года — [Wikipedia Nike, Inc.](https://en.wikipedia.org/wiki/Nike,_Inc.)
 - «Army of ONE» Лунц критиковал за противоречие командной работе — [Wikipedia](https://en.wikipedia.org/wiki/Be_All_You_Can_Be)

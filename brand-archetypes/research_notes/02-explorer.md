@@ -4,7 +4,7 @@
 
 ## 1. Первоисточник: Mark & Pearson, «The Hero and the Outlaw» (2001), гл. 5 «The Explorer», с. 71–87
 
-Текст: archive.org, полный djvu-текст (идентификатор `the-hero-and-the-outlaw-1`; также `herooutlawbuildi0000mark`) — https://archive.org/details/herooutlawbuildi0000mark
+Текст: archive.org, полный djvu-текст (идентификатор `the-hero-and-the-outlaw-1`; также `herooutlawbuildi0000mark`) — (URL скана удалён при сверке, партия 3)
 
 ### Takeaway
 Книга даёт карточку архетипа (желание, цель, страх, стратегия, ловушка, дар), уровни, тень и прямо называет Explorer-брендами Starbucks («Explorer-brand masterpiece»), Levi's, REI, Patagonia, Land's End, Jeep Wrangler, Ford Explorer, Amazon.com, The Body Shop, Rockport, Backroads.
@@ -51,7 +51,7 @@
 - Starbucks, Levi's, REI, Patagonia, Jeep, Amazon, The Body Shop можно ставить ✅ со ссылкой на книгу, но с оговоркой о дрейфе: Levi's авторы сами называют «потерявшимся», Amazon и The Body Shop сегодня позиционируются иначе.
 
 ## 2. Hartwell & Chen, «Archetypes in Branding: A Toolkit for Creatives and Strategists» (HOW Books, 2012)
-- Семейство Explorer: Explorer, Adventurer, Generalist, Pioneer, Seeker. Цитата об Adventurer: «Seeking the extraordinary in every experience, the Adventurer doesn't ask "Why?" but rather asks "Why not?"» — по индексу PDF на pdfcoffee (страница 403 при прямом заходе) и сниппету поиска; https://pdfcoffee.com/archetypesinbrandingpdf-pdf-free.html [В]
+- Семейство Explorer: Explorer, Adventurer, Generalist, Pioneer, Seeker. Цитата об Adventurer: «Seeking the extraordinary in every experience, the Adventurer doesn't ask "Why?" but rather asks "Why not?"» — по индексу PDF на pdfcoffee (страница 403 при прямом заходе) и сниппету поиска; (URL неавторизованной копии удалён при сверке, партия 3) [В]
 - Ramotion перечисляет «family members»: Explorer, Adventurer, Generalist, Pioneer, Seeker + Trailblazer (шестой — расхождение с книгой) — https://www.ramotion.com/blog/explorer-archetype/ [Ш]
 - Gap: полные дословные определения Pioneer/Generalist/Seeker из книги не получены.
 
@@ -115,3 +115,40 @@
 - Не найдено ни одного внешнего источника, прямо относящего к Искателю S7, Red Fox, Lada Niva или любую персону: в таблицах это ⚠.
 - Нет данных по СНГ, кроме сборки Niva в Казахстане и локализации Aviasales для Казахстана.
 - Лимит WebSearch исчерпан, поэтому Sostav и AdIndex по RU-кампаниям не проверены.
+
+## Сверка с B (партия 3), 28.11.2026
+
+В октябре книга читалась по скану archive.org. Все страницы сверены с карточкой B `02-cards/02-explorer.md` и журналом `_notes/books/the-hero-and-the-outlaw-coverage.md`.
+
+**Поля и страницы Mark & Pearson**
+- Поля врезки (с. 72) совпадают с B дословно. Добавлено, что поле страха во врезке называется «Greatest fear».
+- Синонимы («also may be known as»): с. 72 → **с. 73** по B. Выше в разделе 1 этих заметок тоже стоит с. 72, это ошибка скана.
+- BAV (97 % / 66 %): «гл. 1» → **гл. 2, с. 30**. Levi's: «гл. 1» → **с. 9–10**.
+- Ось: «Independence & Fulfillment» → книжная Independence/Self-Actualization (с. 14), часть II — с. 49.
+- Сверены и подтверждены по B только с. 9–10, 14, 30, 42, 49, 52, 72 (врезка), 73 (уровни, синонимы), 77 (Amazon), 81 (The Body Shop). Остальные 39 ссылок вида [1, с. N] в B не подтверждены и получили пометку ⚠: с. 51, 72 (Jeep, Ford, сеттинг, фолк), 73 (Yamaha, Starbucks), 74–76, 78–87, 128–129, 275, 277, 320–322, 350, 360, 365 и гл. 3, с. 38. Ни одна из этих страниц не противоречит B: их просто нет в B.
+- Таблица «Do No Harm» (Authenticity / Self-indulgence): страница не сверена, поставлен ⚠.
+
+**Ссылки на копии**
+- Источник [1]: удалён URL archive.org (`herooutlawbuildi0000mark`), ссылка оформлена библиографически.
+- Источник [2] (Hartwell & Chen): удалён URL pdfcoffee.com. Состав семейства Explorer (Explorer, Adventurer, Generalist, Pioneer, Seeker) подтверждён журналом B `archetypes-in-branding-coverage.md` (гл. 5, экземпляр владельца). Trailblazer в книге отсутствует.
+- Цитата об Adventurer («Seeking the extraordinary…») была получена из индекса неавторизованной копии. Она снята и заменена определением Ramotion [4]: «craves new thrills and excitement…».
+- В этих заметках URL archive.org и pdfcoffee заменены пометкой об удалении.
+
+**Атрибуции ✅/⚠**
+- Повышены до ✅ по B: Anthony Bourdain (Kaye Putnam, «Real-life Explorers») — новый источник [40]; Антон Птушкин и «Орёл и решка» (Бетева, список без аргументов) — новый источник [41].
+- Понижений нет. Starbucks, Jeep, Patagonia, REI, The North Face, National Geographic, GoPro, Airbnb, Aviasales совпадают с B или имеют собственный ✅-источник.
+
+**Нормализация**
+- H1 «# Искатель (Explorer)» → «# Explorer (Искатель)». Первое упоминание в «Коротко», ссылки на соседние архетипы, столбец «Вторичный/акцентный архетип» и таблицы §9 приведены к формату «EN (RU)».
+- Метки [П]/[Ш]/[В] → [первоисточник]/[профессиональный]/[популярный] (39 замен).
+- Цитата о сеттинге (26 слов) сокращена до 19 слов.
+
+**Выборочная проверка фактов (веб)**
+- «Go Anywhere, Do Anything.®» (Jeep) подтверждён официальной историей бренда (jeep.com.au/history.html; бренд возводит слоган к 1940-м). ⚠ снят, добавлен источник [42].
+- «Belong Anywhere» (Airbnb) подтверждён: пост Брайана Чески «Belong Anywhere» на Medium от 16.07.2014; знак Bélo (DesignStudio, по Design Week). Добавлен в строку Airbnb, источник [43].
+- «Be a Hero» (GoPro): Campaign India 07.10.2013 называет так ролик GoPro, источник [44]. Статус постоянного слогана (в логотипе, #BeAHero) подтверждают только блоги, поэтому ⚠.
+- REI #OptOutside (Retail Dive, 21.06.2016): Promo & Activation Grand Prix и Gold Lion, One Show Best of Show, более 175 организаций, веб-продажи +26 %. Метрика «1,4 млн» — это «hits», а не упоминания; формулировка уточнена. Titanium Grand Prix — по заголовку Adweek [12].
+- S7: Серебряный лев Film 2015 («#ХОЧУТУДАГДЕ»), бронза Outdoor 2014, OK Go 2016, кампания о лесах 08.2019, рейсы отменены 05.03.2022, oneworld приостановлен 19.04.2022 — совпадает с Википедией.
+- Jeep «Groundhog Day»: победитель USA Today Ad Meter (Википедия, Super Bowl LIV). Агентство по-прежнему не названо.
+- Patagonia: «The Common Threads Initiative has evolved and expanded into Our Footprint» — подтверждено сайтом бренда.
+- Поисковых запросов по этому файлу — 3 (Jeep, Airbnb, GoPro). Остальное проверено через WebFetch.
